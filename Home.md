@@ -14,7 +14,7 @@ Wiki with instructrions to build the [Upkie](https://hackaday.io/project/185729-
 
 # 1) Order parts
 
-Order parts listed in the [bill of materials](BOM.md). It is better to do this first as shipping will take some time.
+Order parts listed in the [[Bill of materials]]. It is better to do this first as shipping will take some time.
 
 # 2) 3D printing
 
@@ -24,11 +24,11 @@ Parts should be printed in PETG (which has better impact resistance than PLA) wi
 
 ## 2.1) Torso
 
-Print all torso parts from [3d\_printing/torso](3d_printing/torso).
+Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/torso).
 
 ## 2.2) Legs
 
-Print all leg parts from [3d\_printing/legs/hollow](3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](3d_printing/legs/wooden) parts instead.)
+Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/wooden) parts instead.)
 
 # 3) Assembly
 
