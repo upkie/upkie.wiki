@@ -1,5 +1,3 @@
-* Comms cable: see [CABLES.md](CABLES.md)
-* Power cable: see [CABLES.md](CABLES.md)
 * UPE: Unit Price Estimate (retrieved: February 2023)
 
 | Short name         | Part name                   | Requirements  | Quantity  | UPE (USD) | Suppliers     |
