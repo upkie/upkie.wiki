@@ -1,6 +1,6 @@
 Wiki with instructrions to build the [Upkie](https://hackaday.io/project/185729-upkie-wheeled-biped-robot) wheeled biped.
 
-## Table of contents
+# Table of contents
 
 0. [Bill of materials](https://github.com/tasts-robots/build_upkie/wiki/Bill-of-materials)
 1. [Order parts](#1-order-parts)
@@ -12,35 +12,35 @@ Wiki with instructrions to build the [Upkie](https://hackaday.io/project/185729-
 7. [Balancing test](#7-balancing-test)
 8. [Unleash the beast!](#8-unleash-the-beast)
 
-## 1) Order parts
+# 1) Order parts
 
 Order parts listed in the [bill of materials](BOM.md). It is better to do this first as shipping will take some time.
 
-## 2) 3D printing
+# 2) 3D printing
 
 3D printing project (3MF) files are provided for each part. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/).
 
 Parts should be printed in PETG (which has better impact resistance than PLA) with a 0.2 mm layer height. Infill varies from 15% to 30%, but most of these values are guesstimates that don't come from observing parts breaking after robot falls. The only exception to this is the wheel hub, where there is an explicit infill modifier on the hex coupler connector.
 
-### 2.1) Torso
+## 2.1) Torso
 
 Print all torso parts from [3d\_printing/torso](3d_printing/torso).
 
-### 2.2) Legs
+## 2.2) Legs
 
 Print all leg parts from [3d\_printing/legs/hollow](3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](3d_printing/legs/wooden) parts instead.)
 
-## 3) Assembly
+# 3) Assembly
 
 ---
 
-### 3.1) Torso
+## 3.1) Torso
 
 ... [Comments on this step](...).
 
 ---
 
-### 3.1.1) Head plate
+## 3.1.1) Head plate
 
 - Mount the Raspberry Pi to the plate using the four M2 hex spacers. USB ports should be on the side of the “USB” printed text.
 - Mount the pi3hat on top of the Pi using the four M2 screws that come with it.
@@ -52,13 +52,13 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 ---
 
-### 3.1.2) Buttocks plate
+## 3.1.2) Buttocks plate
 
 - Screw the power dist board to the buttocks plate using four M2 screws
 
 ---
 
-### 3.1.3) Complete the torso
+## 3.1.3) Complete the torso
 
 - Screw the left and right plates to the buttocks plate using M3x8 screws
 - Screw the front plate to the left and right plates using M3x8 screws
@@ -69,19 +69,19 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 ---
 
-### 3.2) Left leg
+## 3.2) Left leg
 
 ...
 
 ---
 
-### 3.3) Right leg
+## 3.3) Right leg
 
 ...
 
 ---
 
-### 3.4) Final assembly
+## 3.4) Final assembly
 
 Parts:
 
@@ -102,22 +102,22 @@ Parts:
 
 ---
 
-## 4) Raspberry Pi setup
+# 4) Raspberry Pi setup
 
 ...
 
-## 5) Power the robot up
+# 5) Power the robot up
 
 ...
 
-## 6) Motion control software
+# 6) Motion control software
 
 ...
 
-## 7) Balancing test
+# 7) Balancing test
 
 ...
 
-## 8) Unleash the beast!
+# 8) Unleash the beast!
 
 ...
