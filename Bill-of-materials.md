@@ -1,5 +1,3 @@
-# Bill of materials
-
 * Comms cable: see [CABLES.md](CABLES.md)
 * Power cable: see [CABLES.md](CABLES.md)
 * UPE: Unit Price Estimate (retrieved: February 2023)
