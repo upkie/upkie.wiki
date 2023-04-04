@@ -3,6 +3,7 @@
 | Short name         | Part name                   | Requirements  | Quantity  | UPE (USD) | Suppliers     |
 |--------------------|-----------------------------|---------------|-----------|-----------|---------------|
 | battery connector  | XT90-S connector            | -             | 1         | 1         | online retail |
+| battery spring     | battery contact spring      | -             | 2         | 0.5       | [Digi-Key](https://www.digikey.fr/en/products/detail/5205/36-5205-ND/2745874?itemSeq=376681212) |
 | dc fan             | DC FAN 24V 1.8W 60x60x15mm  | -             | 1         |           | online retail |
 | hex wrench         | 17 mm RC Hex Wrench         | -             | 1         | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
 | leg power cable    | female-female power cable   | length: 40 cm | 4         |           | |
