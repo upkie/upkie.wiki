@@ -106,7 +106,8 @@ Parts:
 
 ## 6.X) SSH configuration
 
-Add ``upkie`` to your ``~/.ssh/config`` for convenience:
+- Copy your SSH public key to ``upkie:.ssh/authorized_keys``.
+- Add ``upkie`` to your ``~/.ssh/config`` for convenience:
 
 ```
 Host upkie
