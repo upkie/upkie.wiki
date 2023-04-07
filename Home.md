@@ -98,9 +98,23 @@ Parts:
 
 ...
 
-# 6) Motion control software
+# 6) Software setup
 
 ...
+
+---
+
+## 6.X) SSH configuration
+
+Add ``upkie`` to your ``~/.ssh/config`` for convenience:
+
+```
+Host upkie
+Hostname 192.168.0.42
+User pi
+```
+
+With these settings, you can ``ssh upkie`` directly once connected to the robot's Wi-Fi access point.
 
 # 7) Balancing test
 
