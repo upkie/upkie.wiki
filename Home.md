@@ -1,17 +1,5 @@
 Wiki with instructrions to build the [Upkie](https://hackaday.io/project/185729-upkie-wheeled-biped-robot) wheeled biped.
 
-# Table of contents
-
-0. [Bill of materials](https://github.com/tasts-robots/build_upkie/wiki/Bill-of-materials)
-1. [Order parts](#1-order-parts)
-2. [3D printing](#2-3d-printing)
-3. [Assembly](#3-assembly)
-4. [Raspberry Pi setup](#4-raspberry-pi-setup)
-5. [Power the robot up](#5-power-the-robot-up)
-6. [Motion control software](#6-motion-control-software)
-7. [Balancing test](#7-balancing-test)
-8. [Unleash the beast!](#8-unleash-the-beast)
-
 # 1) Order parts
 
 Order parts listed in the [[Bill of materials]]. It is better to do this first as shipping will take some time.
