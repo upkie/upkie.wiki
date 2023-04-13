@@ -7,10 +7,10 @@
 | dc fan             | DC FAN 24V 1.8W 60x60x15mm  | -             | 1         |           | online retail |
 | hex wrench         | 17 mm RC Hex Wrench         | -             | 1         | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
 | leg power cable    | female-female power cable   | length: 40 cm | 4         |           | |
-| M2 inserts         | M2x4x3.5 heat set inserts   | M2x4x3.5      | 10        | 0.02      | online retail |
-| M2 screws          | M2x8 socket head screws     | M2x8          | 10        | 0.02      | online retail |
-| M3 inserts         | M3x4x5 heat set inserts     | M3x4x5        | 20        | 0.02      | online retail |
-| M3 screws          | M3x8 socket head screws     | M3x8          | 50        | 0.02      | online retail |
+| M2.5 inserts       | M2.5x3.8x4 heat set inserts | M2.5, OD 3.8 mm, length 4 mm | 10        | 0.02      | online retail |
+| M2.5 screws        | M2.5x8 socket head screws   | M2.5, length 8 mm         | 10        | 0.02      | online retail |
+| M3 inserts         | M3x5x4 heat set inserts     | M3, OD 5mm, length 4 mm | 60        | 0.2      | online retail |
+| M3 screws          | M3x8 socket head screws     | M3, length 8 mm         | 50        | 0.02      | online retail |
 | microSD card       | microSDXC card              | U3, V30, A2   | 1         | 20        | online retail |
 | pi3hat             | mjbots pi3hat               | r4.4b+        | 1         | 150       | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
 | power dist         | mjbots power dist           | r4.3b+        | 1         | 140       | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-3b) |
