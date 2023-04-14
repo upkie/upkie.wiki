@@ -5,6 +5,8 @@
 | battery connector  | XT90-S connector            | -             | 1         | 1         | online retail |
 | battery spring     | battery contact spring      | -             | 2         | 0.5       | [Digi-Key](https://www.digikey.fr/en/products/detail/5205/36-5205-ND/2745874?itemSeq=376681212) |
 | dc fan             | DC FAN 24V 1.8W 60x60x15mm  | -             | 1         |           | online retail |
+| heat shrink        | heat shrink tubing          | 3:1 ratio, standard assortment | - | - | online retail |
+| heat shrink large  | large heat shrink tubing    | 2:1 ratio, 19 mm diameter (around 10 mm shrinked) | - | - | online retail |
 | hex wrench         | 17 mm RC Hex Wrench         | -             | 1         | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
 | leg power cable    | female-female power cable   | length: 40 cm | 4         |           | |
 | M2.5 inserts       | M2.5x3.8x4 heat set inserts | M2.5, OD 3.8 mm, length 4 mm | 10        | 0.02      | online retail |
