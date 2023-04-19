@@ -1,29 +1,30 @@
 * UPE: Unit Price Estimate (retrieved: February 2023)
 
-| Short name         | Part name                   | Requirements  | Quantity  | UPE (USD) | Suppliers     |
-|--------------------|-----------------------------|---------------|-----------|-----------|---------------|
-| battery connector  | XT90-S connector            | -             | 1         | 1         | online retail |
-| battery spring     | battery contact spring      | -             | 2         | 0.5       | [Digi-Key](https://www.digikey.fr/en/products/detail/5205/36-5205-ND/2745874?itemSeq=376681212) |
-| dc fan             | DC FAN 24V 1.8W 60x60x15mm  | -             | 1         |           | online retail |
-| heat shrink        | heat shrink tubing          | 3:1 ratio, standard assortment | - | - | online retail |
-| heat shrink large  | large heat shrink tubing    | 2:1 ratio, 19 mm diameter (around 10 mm shrinked) | - | - | online retail |
-| hex wrench         | 17 mm RC Hex Wrench         | -             | 1         | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
-| leg power cable    | female-female power cable   | length: 40 cm | 4         |           | |
-| M2.5 inserts       | M2.5x3.8x4 heat set inserts | M2.5, OD 3.8 mm, length 4 mm | 10        | 0.02      | online retail |
-| M2.5 screws        | M2.5x8 socket head screws   | M2.5, length 8 mm         | 10        | 0.02      | online retail |
-| M3 inserts         | M3x5x4 heat set inserts     | M3, OD 5mm, length 4 mm | 60        | 0.2      | online retail |
-| M3 screws          | M3x8 socket head screws     | M3, length 8 mm         | 50        | 0.02      | online retail |
-| microSD card       | microSDXC card              | U3, V30, A2   | 1         | 20        | online retail |
-| pi3hat             | mjbots pi3hat               | r4.4b+        | 1         | 150       | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
-| power dist         | mjbots power dist           | r4.3b+        | 1         | 140       | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-3b) |
-| qdd100             | mjbots qdd100 servo         | beta 2+       | 4         | 540       | [mjbots](https://mjbots.com/products/qdd100-beta-3) |
-| raspi              | Raspberry Pi 4 Model B      | -             | 1         | 100       | see [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
-| raspi heat sink    | Aluminum Heatsink           | for rpi 4b+   | 1         | 5         | online retail |
-| torso power cable  | male-female power cable     | length: 30 cm | 3         | 2         | |
-| wheel              | RC 1:8 rubber tyre          | see [RC wheels](#rc-wheels) | 2 | 7   | online retail |
-| wheel              | RC 1:8 rubber tyre          | see [Wheels](#wheels) | 2 | 7         | online retail |
-| wheel actuator     | moteus developer kit        | r4.11+        | 2         | 230       | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
-| wheel hex coupler  | 17 mm Wheel Hex Coupler     | -             | 2         | 1.5       | online retail |
+| Short name         | Part name                    | Requirements  | Quantity  | UPE (USD) | Suppliers     |
+|--------------------|------------------------------|---------------|-----------|-----------|---------------|
+| battery connector  | XT90-S connector             | -             | 1         | 1         | online retail |
+| battery spring     | battery contact spring       | -             | 2         | 0.5       | [Digi-Key](https://www.digikey.fr/en/products/detail/5205/36-5205-ND/2745874?itemSeq=376681212) |
+| battery            | RYOBI 18V compatible battery | voltage: 18 V | 1         | 30.0      | online retail |
+| dc fan             | DC FAN 24V 1.8W 60x60x15mm   | -             | 1         |           | online retail |
+| heat shrink        | heat shrink tubing           | 3:1 ratio, standard assortment | - | - | online retail |
+| heat shrink large  | large heat shrink tubing     | 2:1 ratio, 19 mm diameter (around 10 mm shrinked) | - | - | online retail |
+| hex wrench         | 17 mm RC Hex Wrench          | -             | 1         | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
+| leg power cable    | female-female power cable    | length: 40 cm | 4         |           | |
+| M2.5 inserts       | M2.5x3.8x4 heat set inserts  | M2.5, OD 3.8 mm, length 4 mm | 10        | 0.02      | online retail |
+| M2.5 screws        | M2.5x8 socket head screws    | M2.5, length 8 mm         | 10        | 0.02      | online retail |
+| M3 inserts         | M3x5x4 heat set inserts      | M3, OD 5mm, length 4 mm | 60        | 0.2      | online retail |
+| M3 screws          | M3x8 socket head screws      | M3, length 8 mm         | 50        | 0.02      | online retail |
+| microSD card       | microSDXC card               | U3, V30, A2   | 1         | 20        | online retail |
+| pi3hat             | mjbots pi3hat                | r4.4b+        | 1         | 150       | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
+| power dist         | mjbots power dist            | r4.3b+        | 1         | 140       | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-3b) |
+| qdd100             | mjbots qdd100 servo          | beta 2+       | 4         | 540       | [mjbots](https://mjbots.com/products/qdd100-beta-3) |
+| raspi              | Raspberry Pi 4 Model B       | -             | 1         | 100       | see [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
+| raspi heat sink    | Aluminum Heatsink            | for rpi 4b+   | 1         | 5         | online retail |
+| torso power cable  | male-female power cable      | length: 30 cm | 3         | 2         | |
+| wheel              | RC 1:8 rubber tyre           | see [RC wheels](#rc-wheels) | 2 | 7   | online retail |
+| wheel              | RC 1:8 rubber tyre           | see [Wheels](#wheels) | 2 | 7         | online retail |
+| wheel actuator     | moteus developer kit         | r4.11+        | 2         | 230       | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
+| wheel hex coupler  | 17 mm Wheel Hex Coupler      | -             | 2         | 1.5       | online retail |
 
 Summing up unit price estimates multiplied by part quantities, the total price estimate for this BOM is waitforcompletebom USD.
 
