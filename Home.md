@@ -105,11 +105,7 @@ Parts:
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
 - Launch it, select the *Raspberry Pi OS Lite (64-bit)* image and write it to the microSD card.
     - On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise it fails to get root privileges).
-- Go to the boot partition and add CPU isolation to ``cmdline.txt``, so that it looks like this:
-
-```
-console=serial0,115200 console=tty1 root=PARTUUID=XXXXXXXX-XX rootfstype=ext4 fsck.repair=yes rootwait quiet init=/usr/lib/raspi-config/init_resize.sh isolcpus=1-3
-```
+- Go to the boot partition (``bootfs``) of the microSD card and append `` isolcpus=1-3`` to the single line in ``cmdline.txt``. This argument configures CPU isolation.
 
 ---
 
@@ -118,10 +114,13 @@ console=serial0,115200 console=tty1 root=PARTUUID=XXXXXXXX-XX rootfstype=ext4 fs
 - Connect a keyboard and screen to the Raspberry Pi.
 - Power it up and log in. The default user is ``pi`` and the default password is ``raspberry``.
 - Set your own password with ``passwd``.
+- Run ``raspi-config``, go to "System Options", "Wireless LAN" and configure your Wi-Fi access.
+- Reboot to apply wireless settings.
+- Update Debian packages: ``sudo apt update && sudo apt upgrade -y``
 
 ---
 
-## 6.X) SSH configuration
+## 6.3) SSH configuration
 
 - Copy your SSH public key to ``upkie:.ssh/authorized_keys``.
 - Add ``upkie`` to your ``~/.ssh/config`` for convenience:
