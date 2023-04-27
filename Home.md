@@ -100,7 +100,24 @@ Parts:
 
 # 6) Software setup
 
-...
+## 6.1) Raspberry Pi OS
+
+- Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
+- Launch it, select the *Raspberry Pi OS Lite (64-bit)* image and write it to the microSD card.
+    - On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise it fails to get root privileges).
+- Go to the boot partition and add CPU isolation to ``cmdline.txt``, so that it looks like this:
+
+```
+console=serial0,115200 console=tty1 root=PARTUUID=XXXXXXXX-XX rootfstype=ext4 fsck.repair=yes rootwait quiet init=/usr/lib/raspi-config/init_resize.sh isolcpus=1-3
+```
+
+---
+
+## 6.2) First boot of the Raspberry Pi
+
+- Connect a keyboard and screen to the Raspberry Pi.
+- Power it up and log in. The default user is ``pi`` and the default password is ``raspberry``.
+- Set your own password with ``passwd``.
 
 ---
 
