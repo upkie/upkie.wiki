@@ -104,34 +104,43 @@ Parts:
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
 - Launch it, select the *Raspberry Pi OS Lite (64-bit)* image and write it to the microSD card.
-    - On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise it fails to get root privileges).
-- Go to the boot partition (``bootfs``) of the microSD card and append `` isolcpus=1-3`` to the single line in ``cmdline.txt``. This argument configures CPU isolation.
+
+On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise it fails to get root privileges).
 
 ---
 
 ## 6.2) First boot of the Raspberry Pi
 
-- Connect a keyboard and screen to the Raspberry Pi.
+- Connect a keyboard and screen to the Raspberry Pi (hereafter "raspi" for short).
 - Power it up and log in. The default user is ``pi`` and the default password is ``raspberry``.
 - Set your own password with ``passwd``.
-- Run ``raspi-config``, go to "System Options", "Wireless LAN" and configure your Wi-Fi access.
-- Reboot to apply wireless settings.
-- Update Debian packages: ``sudo apt update && sudo apt upgrade -y``
+- Run ``sudo raspi-config``
+- Go to "System Options", "Wireless LAN" and configure your Wi-Fi access.
+    - Optionally, go to "System Options", "Hostname" and set a custom host name.
+- Exit ``raspi-config`` and reboot to apply wireless settings.
+- Update Debian packages: ``sudo apt update && sudo apt upgrade -y && sudo apt install vim``
 
 ---
 
 ## 6.3) SSH configuration
 
-- Copy your SSH public key to ``upkie:.ssh/authorized_keys``.
-- Add ``upkie`` to your ``~/.ssh/config`` for convenience:
+- Run ``sudo raspi-config``
+- Go to "Interface Options", "SSH" and enable the SSH server
+- Exit ``raspi-config``
+- Run ``ifconfig`` and locate the IP address of the raspi under ``wlan0``
+- Let's say the address is 192.168.XXX.YYY: from your computer, run ``ssh pi@192.168.XXX.YYY``
+    - For convenience, now is a good time to upload your SSH public key.
 
-```
-Host upkie
-Hostname 192.168.0.42
-User pi
-```
+---
 
-With these settings, you can ``ssh upkie`` directly once connected to the robot's Wi-Fi access point.
+## 6.4) Setup script
+
+**NB:** if you have anything else to download to the raspi from the Internet, do it now. After this step, it will turn into its own Wi-Fi access point (with no Internet access).
+
+- Go to ``build_upkie/system``
+- Run ``./setup.sh pi@192.168.XXX.YYY``
+
+---
 
 # 7) Balancing test
 
