@@ -137,8 +137,22 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 
 **NB:** if you have anything else to download to the raspi from the Internet, do it now. After this step, it will turn into its own Wi-Fi access point (with no Internet access).
 
-- Go to ``build_upkie/system``
-- Run ``./setup.sh pi@192.168.XXX.YYY``
+Go to ``build_upkie/system`` on your computer (not the raspi) and run the main setup script:
+
+```
+./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
+```
+
+where:
+
+- ``XXX`` and ``YYY`` come from the previous step
+- ``SSID`` will be the SSID for the robot's Wi-Fi network
+- ``WIFIPASSWORD`` will be the password of the robot's Wi-Fi network
+- ``COUNTRY`` should be your two-letter country code for Wi-Fi compliance (e.g. FR or UK)
+- ``192.168.0`` will be the IPv4 prefix for the robot's Wi-Fi network interface
+- ``192.168.1`` will be the IPv4 prefix for the robot's wired network interface
+
+The script will download and install software packages, configure CPU isolation and turn the raspi into its own Wi-Fi access point.
 
 ---
 
