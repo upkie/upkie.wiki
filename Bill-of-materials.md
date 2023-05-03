@@ -10,7 +10,10 @@
 | heat shrink large  | large heat shrink tubing     | 2:1 ratio, 19 mm diameter (around 10 mm shrinked) | - | - | online retail |
 | hex wrench         | 17 mm RC Hex Wrench          | -             | 1         | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
 | leg power cable    | female-female power cable    | length: 40 cm | 4         |           | |
-| M2.5 inserts       | M2.5x3.8x4 heat set inserts  | M2.5, OD 3.8 mm, length 4 mm | 10        | 0.02      | online retail |
+| M2 inserts         | M2 heat set inserts          | M2 ... | 8 | - | online retail |
+| hex spacer      | M2x12 + 4 male hex spacer | - | 4 | - | online retail |
+| M2x6 screws        | M2x6 screws                  | M2, length 6 mm | 4 | - | online retail |
+| M2.5 inserts       | M2.5x4x4 heat set inserts    | M2.5, OD 4 mm, length 4 mm | 10        | 0.02      | online retail |
 | M2.5 screws        | M2.5x8 socket head screws    | M2.5, length 8 mm         | 10        | 0.02      | online retail |
 | M3 inserts         | M3x5x4 heat set inserts      | M3, OD 5mm, length 4 mm | 60        | 0.2      | online retail |
 | M3 screws          | M3x8 socket head screws      | M3, length 8 mm         | 50        | 0.02      | online retail |
