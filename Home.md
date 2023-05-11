@@ -18,6 +18,15 @@ Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/
 
 Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/wooden) parts instead.)
 
+# 3) Heat-set inserts
+
+Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) if it is your first time with heat-set inserts. Once you're ready, proceed to insert them into the following parts:
+
+| Part               | Insert type (screw x OD x depth) | Number of inserts |
+|--------------------|----------------------------------|-------------------|
+| Battery stud left  | M3x5x4 | 1 |
+| Battery stud right | M3x5x4 | 1 |
+
 # 3) Assembly
 
 ---
