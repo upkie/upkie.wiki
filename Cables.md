@@ -11,6 +11,8 @@ Comms cable have female-female connectors, that is, female connectors on both si
 
 See also: [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) in the power dist reference.
 
+**Tip:** order PVC rather than Silicon wires. PVC cables are easier for cable twisting.
+
 # Power cables
 
 - Connectors: XT-30
