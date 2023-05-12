@@ -24,8 +24,11 @@ Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-rob
 2. Solder a black power cable to another battery spring
 3. Insert the red-cable battery spring inside the battery stud parts mating with the **positive** pole of the battery
 4. Same with the black-cable spring inside the part that mates with the **negative** pole
-5. Insert two M3x5x4 heat-set inserts in the corresponding holes of each battery stud half
-6. Use two M3x8 screws to assemble the two battery stud halves together
+5. Solder the red and black cable into the XT90-S connector
+6. Insert two M3x5x4 heat-set inserts in the corresponding holes of each battery stud half
+7. Use two M3x8 screws to assemble the two battery stud halves together
+
+TODO: upload pictures.
 
 # 3) Heat-set inserts
 
