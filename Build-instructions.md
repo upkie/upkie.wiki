@@ -18,6 +18,15 @@ Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/
 
 Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/wooden) parts instead.)
 
+## 2.3) Battery stud
+
+1. Solder a red power cable to a battery spring
+2. Solder a black power cable to another battery spring
+3. Insert the red-cable battery spring inside the battery stud parts mating with the **positive** pole of the battery
+4. Same with the black-cable spring inside the part that mates with the **negative** pole
+5. Insert two M3x5x4 heat-set inserts in the corresponding holes of each battery stud half
+6. Use two M3x8 screws to assemble the two battery stud halves together
+
 # 3) Heat-set inserts
 
 Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) if it is your first time with heat-set inserts. Once you're ready, proceed to insert them into the following parts:
