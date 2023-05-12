@@ -185,7 +185,12 @@ The script will download and install software packages, configure CPU isolation 
 
 ## 7.1) Power up the power dist board
 
-...
+1. Connect the power switch to the power dist board
+2. Connect the XT90-S connector from the battery stud to the power dist board
+3. Insert the battery into the battery stud
+4. Power up the system by flipping the switch
+
+If everything went right, a red LED should turn on on the power dist board.
 
 ---
 
