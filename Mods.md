@@ -1,0 +1,20 @@
+Optional accessories and tips for Upkie.
+
+# Additional Wi-Fi adapter
+
+To configure a secondary Wi-Fi access, e.g. using a USB dongle:
+
+1. Configure the network you want to connect to in /etc/wpa_supplicant/wpa_supplicant.conf
+2. Add the following lines to /etc/dhcpcd.conf
+
+```
+# USB wireless dongle
+interface wlan1
+hook wpa_supplicant
+```
+
+3. Run the following command:
+
+```console
+$ sudo wpa_supplicant -iwlan1 -D wext -c/etc/wpa_supplicant/wpa_supplicant.conf
+```
