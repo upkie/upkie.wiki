@@ -183,7 +183,7 @@ The script will download and install software packages, configure CPU isolation 
 
 ---
 
-### 7.3) Configure all servos
+## 7.3) Configure all servos
 
 Use ``tview`` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (``id.id``) of each servo. To configure one servo:
 
@@ -205,7 +205,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 ---
 
-### 7.4) Connect and test the left hip
+## 7.4) Connect and test the left hip
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect the left hip servo to the power dist board (power) and JC1 connector on the pi3hat (comms)
@@ -216,7 +216,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 ---
 
-### 7.5) Connect and test all servos
+## 7.5) Connect and test all servos
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect all servos by daisy chaining:
