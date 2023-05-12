@@ -196,7 +196,12 @@ If everything went right, a red LED should turn on on the power dist board.
 
 ## 7.2) Power up the Raspberry Pi and pi3hat
 
-...
+1. Insert the pi3hat on top of the Raspberry Pi and screw it using the 4 nuts, screws and hex spaces distributed with the pi3hat
+2. Power off the system (never connect or disconnect power cables when the system is powered)
+3. Connect the pi3hat to the power dist board using a male-femal XT30 cable
+4. Power on the power dist board
+
+If everything went right, red LEDs should turn on on both the pi3hat and power dist board.
 
 ---
 
