@@ -10,13 +10,19 @@ Order parts listed in the [[Bill of materials]]. It is better to do this first a
 
 Parts should be printed in PETG (which has better impact resistance than PLA) with a 0.2 mm layer height. Infill varies from 15% to 30%, but most of these values are guesstimates that don't come from observing parts breaking after robot falls. The only exception to this is the wheel hub, where there is an explicit infill modifier on the hex coupler connector.
 
+---
+
 ## 2.1) Torso
 
 Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/torso).
 
+---
+
 ## 2.2) Legs
 
 Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/wooden) parts instead.)
+
+---
 
 ## 2.3) Battery stud
 
@@ -30,7 +36,9 @@ Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-rob
 
 TODO: upload pictures.
 
-# 3) Heat-set inserts
+---
+
+## 2.4) Heat-set inserts
 
 Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) if it is your first time with heat-set inserts. Once you're ready, proceed to insert them into the following parts:
 
@@ -41,89 +49,9 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 | Tibia | M3x5x4 | 4 |
 | Femur | M3x5x4 | 4 |
 
-# 3) Assembly
+# 3) Raspberry Pi setup
 
----
-
-## 3.1) Torso
-
-... [Comments on this step](...).
-
----
-
-## 3.1.1) Head plate
-
-- Mount the Raspberry Pi to the plate using the four M2 hex spacers. USB ports should be on the side of the “USB” printed text.
-- Mount the pi3hat on top of the Pi using the four M2 screws that come with it.
-- Mount the head to the left and right plates so that the USB side is to the robot's right (eyes are front, battery is back).
-
-Pay extra care to the last point. If the head is mounted the opposite way, you will have (1) a hard time plugging in XT-30 power cables and (2) to update the IMU frame orientation in the robot's URDF, a.k.a., more trouble than necessary ;-)
-
-- Optionally, 3D print the [handle](3d_printing/extras/handle_v1.3mf) and screw it to the head plate using four M3x8 screws (this can always be done at any later stage).
-
----
-
-## 3.1.2) Buttocks plate
-
-- Screw the power dist board to the buttocks plate using four M2 screws
-
----
-
-## 3.1.3) Complete the torso
-
-- Screw the left and right plates to the buttocks plate using M3x8 screws
-- Screw the front plate to the left and right plates using M3x8 screws
-- Screw the two stiffeners to the front plate using M3x8 screws
-- (Leave out the internal covers for now)
-- Screw the two internal covers using the ten M2.5 screws
-- Plug the battery to the connector, it should make a satisfying click
-
----
-
-## 3.2) Left leg
-
-...
-
----
-
-## 3.3) Right leg
-
-...
-
----
-
-## 3.4) Final assembly
-
-Parts:
-
-| Short name         | Quantity |
-|--------------------|----------|
-| torso              | 1        |
-| left leg           | 1        |
-| right leg          | 1        |
-| comms cable, 20 cm | 2        |
-| torso power cable  | 2        |
-
-1. Connect the **right**-hip qdd100 CAN to the pi3hat **JC1** CAN using a comms cable
-    - Add a label "JC1" to the comms cable
-2. Connect the **left**-hip qdd100 CAN to the pi3hat **JC2** CAN using a comms cable
-    - Add a label "JC2" to the comms cable
-3. Connect the left qdd100 to the power dist board using a torso power cable
-4. Connect the right qdd100 to the power dist board using a torso power cable
-
----
-
-# 4) Raspberry Pi setup
-
-...
-
-# 5) Power the robot up
-
-...
-
-# 6) Software setup
-
-## 6.1) Raspberry Pi OS
+## 3.1) Raspberry Pi OS
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
 - Launch it, select the *Raspberry Pi OS Lite (64-bit)* image and write it to the microSD card.
@@ -132,7 +60,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 
 ---
 
-## 6.2) First boot of the Raspberry Pi
+## 3.2) First boot of the Raspberry Pi
 
 - Connect a keyboard and screen to the Raspberry Pi (hereafter "raspi" for short).
 - Power it up and log in. The default user is ``pi`` and the default password is ``raspberry``.
@@ -145,7 +73,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 
 ---
 
-## 6.3) SSH configuration
+## 3.3) SSH configuration
 
 - Run ``sudo raspi-config``
 - Go to "Interface Options", "SSH" and enable the SSH server
@@ -156,7 +84,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 
 ---
 
-## 6.4) Setup script
+## 3.4) Setup script
 
 **NB:** if you have anything else to download to the raspi from the Internet, do it now. After this step, it will turn into its own Wi-Fi access point (with no Internet access).
 
@@ -177,13 +105,9 @@ where:
 
 The script will download and install software packages, configure CPU isolation and turn the raspi into its own Wi-Fi access point.
 
----
+# 4) Electronics testing
 
-# 7) Electronics testing
-
----
-
-## 7.1) Power up the power dist board
+## 4.1) Power up the power dist board
 
 1. Connect the power switch to the power dist board
 2. Connect the XT90-S connector from the battery stud to the power dist board
@@ -194,7 +118,7 @@ If everything went right, a red LED should turn on on the power dist board.
 
 ---
 
-## 7.2) Power up the Raspberry Pi and pi3hat
+## 4.2) Power up the Raspberry Pi and pi3hat
 
 1. Insert the pi3hat on top of the Raspberry Pi and screw it using the 4 nuts, screws and hex spaces distributed with the pi3hat
 2. Power off the system (never connect or disconnect power cables when the system is powered)
@@ -205,7 +129,7 @@ If everything went right, red LEDs should turn on on both the pi3hat and power d
 
 ---
 
-## 7.3) Configure all servos
+## 4.3) Configure all servos
 
 Use ``tview`` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (``id.id``) of each servo. To configure one servo:
 
@@ -227,7 +151,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 ---
 
-## 7.4) Connect and test the left hip
+## 4.4) Connect and test the left hip
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect the left hip servo to the power dist board (power) and JC1 connector on the pi3hat (comms)
@@ -238,7 +162,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 ---
 
-## 7.5) Connect and test all servos
+## 4.5) Connect and test all servos
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect all servos by daisy chaining:
@@ -249,8 +173,62 @@ Configure your qdd100 and mj25208 actuators as follows:
 5. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
 6. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
+# 5) Assembly
+
+## 5.1) Head plate
+
+- Mount the Raspberry Pi to the plate using the four M2 hex spacers. USB ports should be on the side of the “USB” printed text.
+- Mount the pi3hat on top of the Pi using the four M2 screws that come with it.
+- Mount the head to the left and right plates so that the USB side is to the robot's right (eyes are front, battery is back).
+
+Pay extra care to the last point. If the head is mounted the opposite way, you will have (1) a hard time plugging in XT-30 power cables and (2) to update the IMU frame orientation in the robot's URDF, a.k.a., more trouble than necessary ;-)
+
+- Optionally, 3D print the [handle](3d_printing/extras/handle_v1.3mf) and screw it to the head plate using four M3x8 screws (this can always be done at any later stage).
+
 ---
 
-# 8) Unleash the beast!
+## 5.2) Buttocks plate
+
+- Screw the power dist board to the buttocks plate using four M2 screws
+
+---
+
+## 5.3) Torso assembly
+
+- Screw the left and right plates to the buttocks plate using M3x8 screws
+- Screw the front plate to the left and right plates using M3x8 screws
+- Screw the two stiffeners to the front plate using M3x8 screws
+- (Leave out the internal covers for now)
+- Screw the two internal covers using the ten M2.5 screws
+- Plug the battery to the connector, it should make a satisfying click
+
+---
+
+## 5.4) Leg assembly
+
+...
+
+---
+
+## 5.5) Final assembly
+
+Parts:
+
+| Short name         | Quantity |
+|--------------------|----------|
+| torso              | 1        |
+| left leg           | 1        |
+| right leg          | 1        |
+| comms cable, 20 cm | 2        |
+| torso power cable  | 2        |
+
+1. Connect the **right**-hip qdd100 CAN to the pi3hat **JC1** CAN using a comms cable
+    - Add a label "JC1" to the comms cable
+2. Connect the **left**-hip qdd100 CAN to the pi3hat **JC2** CAN using a comms cable
+    - Add a label "JC2" to the comms cable
+3. Connect the left qdd100 to the power dist board using a torso power cable
+4. Connect the right qdd100 to the power dist board using a torso power cable
+
+# 6) Unleash the beast!
 
 ...
