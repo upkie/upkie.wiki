@@ -29,6 +29,7 @@
 | raspi              | Raspberry Pi 4 Model B       | -                         | 1         | 100       | see [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
 | raspi heat sink    | Aluminum Heatsink            | for rpi 4b+               | 1         | 5         | online retail |
 | torso power cable  | male-female power cable      | length: 30 cm             | 3         | 2         | |
+| terminator         | Resistor                     | 120 Ω, see [this note](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can)            | 2         | 0.1       | online retail |
 | wheel              | RC 1:8 rubber tyre           | see [RC wheels](#rc-wheels) | 2 | 7   | online retail |
 | wheel              | RC 1:8 rubber tyre           | see [Wheels](#wheels) | 2 | 7         | online retail |
 | wheel actuator     | moteus developer kit         | r4.11+                    | 2         | 230       | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
