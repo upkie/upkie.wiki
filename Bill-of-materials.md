@@ -18,7 +18,9 @@
 | ==TBC== M2 inserts         | M2x4x4 heat set inserts      | M2, OD 4 mm, length 4 mm  | 10        | 0.02      | online retail |
 | ==TBC== M2 screws          | M2x8 socket head screws      | M2, length 8 mm           | 10        | 0.02      | online retail |
 | M3 inserts         | M3x5x4 heat set inserts      | M3, OD 5mm, length 4 mm   | 100        | 0.2      | online retail |
-| M3 screws          | M3x8 socket head screws      | M3, length 8 mm           | 50        | 0.02      | online retail |
+| M3x8 screws        | M3x8 socket head screws      | M3, length 8 mm           | 50        | 0.02      | online retail |
+| M3x10 screws       | M3x10 socket head screws     | M3, length 10 mm, used in horns | 12        | 0.02      | online retail |
+| M3x12 screws       | M3x12 socket head screws     | M3, length 12 mm, used in ankles  | 8        | 0.02      | online retail |
 | micro-hdmi cable   | Micro-HDMI cable             | works with your monitor   | 1 | 4       | online retail |
 | microSD card       | microSDXC card               | U3, V30, A2               | 1         | 20        | online retail |
 | pi3hat             | mjbots pi3hat                | r4.4b+                    | 1         | 150       | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
