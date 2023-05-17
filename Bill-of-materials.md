@@ -35,6 +35,11 @@
 | wheel actuator     | moteus developer kit         | r4.11+                    | 2         | 230       | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
 | wheel hex coupler  | 17 mm Wheel Hex Coupler      | -                         | 2         | 1.5       | online retail |
 
+## Optionnals
+| Short name         | Part name                    | Requirements              | Quantity  | UPE (USD) | Suppliers     |
+|--------------------|------------------------------|---------------------------|-----------|-----------|---------------|
+| RTC module         | DS3231 Chip                  | -                         | 1         | 3         | online retail |
+
 Summing up unit price estimates multiplied by part quantities, the total price estimate for this BOM is waitforcompletebom USD.
 
 # Specifications
