@@ -173,7 +173,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 5. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
 6. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
-# 5) First run of a controller
+# 5) Motion control software
 
 ## 5.1) Install system scripts
 
@@ -192,6 +192,8 @@ pi@upkie:~$ sudo mv scripts/stop_servos /usr/local/bin/
 pi@upkie:~$ sudo mv scripts/upkie_tool /usr/local/bin/
 ```
 
+---
+
 ## 5.2) Configure servo limits
 
 Go to the scripts folder on the robot and run the servo configuration script:
@@ -202,6 +204,43 @@ pi@upkie:scripts$ ./configure_servos
 ```
 
 Check that the output lines are only ``OK`` or ``AOK``.
+
+---
+
+## 5.3) Build test controller
+
+On your machine, clone ``upkie_locomotion`` and build Raspberry Pi targets:
+
+```console
+$ git clone https://github.com/tasts-robots/upkie_locomotion.git
+$ cd upkie_locomotion
+$ make build  # running this the first time requires an Internet connection
+```
+
+---
+
+## 5.4) Upload and run the test controller
+
+Connect to the robot's Wi-Fi network, then from ``upkie_locomotion`` run:
+
+```console
+$ make upload
+```
+
+Now SSH to the robot and start the pi3hat spine:
+
+```console
+pi@upkie:~$ cd upkie_locomotion
+pi@upkie:upkie_locomotion$ make run_pi3hat_spine
+```
+
+Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the test controller:
+
+```console
+pi@upkie:upkie_locomotion$ make run_test_controller
+```
+
+Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.
 
 # 6) Assembly
 
