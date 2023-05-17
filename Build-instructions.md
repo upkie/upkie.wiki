@@ -173,9 +173,39 @@ Configure your qdd100 and mj25208 actuators as follows:
 5. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
 6. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
-# 5) Assembly
+# 5) First run of a controller
 
-## 5.1) Head plate
+## 5.1) Install system scripts
+
+1. Copy the scripts folder from this repository to the robot:
+
+```console
+$ cd build_upkie/system
+$ scp -r scripts pi@upkie:scripts
+```
+
+2. Log into the robot and move ``upkie_tool`` to a folder in the ``PATH`` of the ``root`` administrator:
+
+```console
+pi@upkie:~$ sudo mv scripts/hard_rezero /usr/local/bin/
+pi@upkie:~$ sudo mv scripts/stop_servos /usr/local/bin/
+pi@upkie:~$ sudo mv scripts/upkie_tool /usr/local/bin/
+```
+
+## 5.2) Configure servo limits
+
+Go to the scripts folder on the robot and run the servo configuration script:
+
+```console
+pi@upkie:~$ cd scripts
+pi@upkie:scripts$ ./configure_servos
+```
+
+Check that the output lines are only ``OK`` or ``AOK``.
+
+# 6) Assembly
+
+## 6.1) Head plate
 
 - Mount the Raspberry Pi to the plate using the four M2 hex spacers. USB ports should be on the side of the “USB” printed text.
 - Mount the pi3hat on top of the Pi using the four M2 screws that come with it.
@@ -187,13 +217,13 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 ---
 
-## 5.2) Buttocks plate
+## 6.2) Buttocks plate
 
 - Screw the power dist board to the buttocks plate using four M2 screws
 
 ---
 
-## 5.3) Torso assembly
+## 6.3) Torso assembly
 
 - Screw the left and right plates to the buttocks plate using M3x8 screws
 - Screw the front plate to the left and right plates using M3x8 screws
@@ -204,13 +234,13 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 ---
 
-## 5.4) Leg assembly
+## 6.4) Leg assembly
 
 ...
 
 ---
 
-## 5.5) Final assembly
+## 6.5) Final assembly
 
 Parts:
 
@@ -229,6 +259,6 @@ Parts:
 3. Connect the left qdd100 to the power dist board using a torso power cable
 4. Connect the right qdd100 to the power dist board using a torso power cable
 
-# 6) Unleash the beast!
+# 7) Unleash the beast!
 
 ...
