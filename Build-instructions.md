@@ -242,7 +242,7 @@ pi@upkie:upkie_locomotion$ make run_test_controller
 
 Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.
 
-# 6) Assembly
+# 6) Final assembly
 
 ## 6.1) Head plate
 
