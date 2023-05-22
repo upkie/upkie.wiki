@@ -10,6 +10,22 @@ Order parts listed in the [[Bill of materials]]. It is better to do this first a
 
 Parts should be printed in PETG (which has better impact resistance than PLA) with a 0.2 mm layer height. Infill varies from 15% to 30%, but most of these values are guesstimates that don't come from observing parts breaking after robot falls. The only exception to this is the wheel hub, where there is an explicit infill modifier on the hex coupler connector.
 
+| Part name                     | Infill |
+|-------------------------------|--------|
+| Back cover (bottom)           | 20% |
+| Back cover (top)              | 20% |
+| Back plate (bottom)           | 60% |
+| Back plate (top)              | 60% |
+| Battery shore plug (optional) | 40% |
+| Battery stud (left)           | 30% |
+| Battery stud (right)          | 30% |
+| Bottom plate                  | 40% |
+| Face plate                    | 60% |
+| Head plate                    | 40%, cones 100% |
+| Side plate                    | 60% |
+| Stiffener (bottom)            | 20% |
+| Stiffener (top)               | 20% |
+
 ---
 
 ## 2.1) Torso
