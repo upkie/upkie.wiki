@@ -191,51 +191,64 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 # 5) Motion control software
 
-## 5.1) Install system scripts
+## 5.1) Clone repository
 
-1. Copy the scripts folder from this repository to the robot:
+On your machine, clone the ``upkie_locomotion`` repository:
 
 ```console
-$ cd build_upkie/system
-$ scp -r scripts pi@upkie:scripts
+$ git clone https://github.com/tasts-robots/upkie_locomotion.git
+$ cd upkie_locomotion
 ```
 
-2. Log into the robot and move ``upkie_tool`` to a folder in the ``PATH`` of the ``root`` administrator:
+For the following steps we will
+
+---
+
+## 5.2) Install robot scripts
+
+1. Copy robot scripts from this repository to the robot:
 
 ```console
-pi@upkie:~$ sudo mv scripts/hard_rezero /usr/local/bin/
-pi@upkie:~$ sudo mv scripts/stop_servos /usr/local/bin/
-pi@upkie:~$ sudo mv scripts/upkie_tool /usr/local/bin/
+$ scp -r tools/ pi@upkie:tools
+```
+
+2. Log into the robot and move utility scripts somewhere in the ``PATH`` of the ``root`` administrator:
+
+```console
+$ ssh pi@upkie
+pi@upkie:~$ sudo mv tools/hard_rezero /usr/local/bin/
+pi@upkie:~$ sudo mv tools/stop_servos /usr/local/bin/
+pi@upkie:~$ sudo mv tools/upkie_tool /usr/local/bin/
 ```
 
 ---
 
-## 5.2) Configure servo limits
+## 5.3) Configure servo limits
 
-Go to the scripts folder on the robot and run the servo configuration script:
+Go to the tools directory on the robot and run the servo configuration script:
 
 ```console
-pi@upkie:~$ cd scripts
-pi@upkie:scripts$ ./configure_servos
+pi@upkie:~$ cd tools
+pi@upkie:tools$ ./configure_servos
 ```
 
 Check that the output lines are only ``OK`` or ``AOK``.
 
 ---
 
-## 5.3) Build test controller
+## 5.4) Build test controller
 
-On your machine, clone ``upkie_locomotion`` and build Raspberry Pi targets:
+In your local copie of ``upkie_locomotion``, build Raspberry Pi targets by:
 
 ```console
-$ git clone https://github.com/tasts-robots/upkie_locomotion.git
-$ cd upkie_locomotion
-$ make build  # running this the first time requires an Internet connection
+$ make build
 ```
+
+Running this for the first time requires an Internet connection.
 
 ---
 
-## 5.4) Upload and run the test controller
+## 5.5) Upload and run the test controller
 
 Connect to the robot's Wi-Fi network, then from ``upkie_locomotion`` run:
 
