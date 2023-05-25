@@ -194,10 +194,11 @@ Configure your qdd100 and mj25208 actuators as follows:
 2. Connect all servos by daisy chaining:
     - The left leg (servo IDs 1, 2, 3) goes to bus 1 (JC1 connector on the pi3hat)
     - The right leg (servo IDs 4, 5, 6) goes to bus 2 (JC2 connector on the pi3hat)
-3. Power on the system and log into the Raspberry Pi
-4. Run ``sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c`` for each servo ID ``X``
-5. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
-6. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+3. Remember to put terminators (120 Ohm resistors) in the free JST port of each wheel servo
+4. Power on the system and log into the Raspberry Pi
+5. Run ``sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c`` for each servo ID ``X``
+6. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
+7. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
 # 5) Motion control software
 
