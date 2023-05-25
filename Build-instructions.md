@@ -1,5 +1,3 @@
-Wiki with instructrions to build the [Upkie](https://hackaday.io/project/185729-upkie-wheeled-biped-robot) wheeled biped.
-
 # 1) Order parts
 
 Order parts listed in the [[Bill of materials]]. It is better to do this first as shipping will take some time.
