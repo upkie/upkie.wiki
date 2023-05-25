@@ -36,7 +36,8 @@
 | wheel actuator     | moteus developer kit         | r4.11+                    | 2         | 230       | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
 | wheel hex coupler  | 17 mm Wheel Hex Coupler      | -                         | 2         | 1.5       | online retail |
 
-## Optionnals
+## Optionals
+
 | Short name         | Part name                    | Requirements              | Quantity  | UPE (USD) | Suppliers     |
 |--------------------|------------------------------|---------------------------|-----------|-----------|---------------|
 | RTC module         | DS3231 Chip                  | -                         | 1         | 3         | online retail |
