@@ -11,6 +11,7 @@
 | hex wrench         | 17 mm RC Hex Wrench          | -                         | 1         | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
 | leg power cable    | female-female power cable    | length 400 mm             | 4         |           | |
 | M2.5 inserts       | M2.5x4x4 heat set inserts  | M2.5, OD 4 mm, length 4 mm  | 8         | 0.02      | online retail |
+| M2.5x6 screws      | M2.5 screws                  | M2.5, length 6 mm         | 4         | 0.02      | online retail |
 | hex spacer         | M2x12 + 3 male hex spacer    | -                         | 4         | -         | comes with pi3hat |
 | ==TBC== M2x4 screws        | M2x4 screws                  | M2, length 4 mm           | 4         | -         | comes with pi3hat |
 | ==TBC== M2x6 screws        | M2x6 screws                  | M2, length 6 mm           | 4         | 0.02      | online retail |

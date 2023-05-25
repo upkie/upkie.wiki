@@ -287,6 +287,11 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 - Screw the two internal covers using the ten M2.5 screws
 - Plug the battery to the connector, it should make a satisfying click
 
+Also (TODO):
+
+- Use four M2.5x6 screws to screw the power dist board to the bottom plate
+- pi3hat to the raspi to the head plate
+
 ---
 
 ## 6.4) Leg assembly
