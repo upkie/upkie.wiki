@@ -65,6 +65,16 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 | Tibia | M3x5x4 | 4 |
 | Femur | M3x5x4 | 4 |
 
+---
+
+## 2.5) Terminators
+
+Terminators will go in the free JST PH connectors of each wheel servo. They ensure communications don't get jumbled (we need them because of our relatively long 40-cm comms cables).
+
+1. Crimp both ends of a 120 Ohm resistor with JST PH crimps
+2. Insert those ends into the ``CAN_H`` and ``CAN_H`` holes of a JST PH-3 connector (see [[Cables]])
+3. Put heat shrink around the resistor and shrink it
+
 # 3) Raspberry Pi setup
 
 ## 3.1) Raspberry Pi OS
@@ -145,7 +155,7 @@ If everything went right, red LEDs should turn on on both the pi3hat and power d
 
 ---
 
-## 4.3) Configure all servos
+## 4.3) Configure each servo
 
 Use ``tview`` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (``id.id``) of each servo. To configure one servo:
 
