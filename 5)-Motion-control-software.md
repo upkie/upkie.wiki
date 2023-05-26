@@ -1,3 +1,5 @@
+**Ask questions on any of the following steps in [`upkie_locomotion` discussions](https://github.com/tasts-robots/upkie_locomotion/discussions).**
+
 ## 5.1) Clone the motion control repository
 
 On your machine, clone the ``upkie_locomotion`` repository:
