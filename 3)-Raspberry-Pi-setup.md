@@ -1,11 +1,11 @@
-**Ask questions on any of the following steps in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).**
-
 ## 3.1) Write OS image to the microSD card
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
 - Launch it, select the *Raspberry Pi OS Lite (64-bit)* image and write it to the microSD card.
 
 On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise it fails to get root privileges).
+
+<sub>Ask questions on any of the following steps in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
 
 ## 3.2) First boot of the Raspberry Pi
 
@@ -18,6 +18,8 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 - Exit ``raspi-config`` and reboot to apply wireless settings.
 - Update Debian packages: ``sudo apt update && sudo apt upgrade -y && sudo apt install vim``
 
+<sub>Ask questions on any of the following steps in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
+
 ## 3.3) SSH configuration
 
 - Run ``sudo raspi-config``
@@ -26,6 +28,8 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 - Run ``ifconfig`` and locate the IP address of the raspi under ``wlan0``
 - Let's say the address is 192.168.XXX.YYY: from your computer, run ``ssh pi@192.168.XXX.YYY``
     - For convenience, now is a good time to upload your SSH public key.
+
+<sub>Ask questions on any of the following steps in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
 
 ## 3.4) Setup script
 
@@ -48,3 +52,4 @@ where:
 
 The script will download and install software packages, configure CPU isolation and turn the raspi into its own Wi-Fi access point.
 
+<sub>Ask questions on any of the following steps in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
