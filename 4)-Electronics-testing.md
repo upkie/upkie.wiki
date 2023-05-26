@@ -1,3 +1,5 @@
+**Ask questions on any of the following steps in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).**
+
 ## 4.1) Power up the power dist board
 
 1. Connect the power switch to the power dist board
