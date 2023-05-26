@@ -47,7 +47,9 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 ## 4.5) Terminators
 
-Terminators will go in the free data connectors of each wheel servo. They ensure communications don't get jumbled (we need them because of our relatively long 40-cm comms cables).
+<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/82ea14ee-3759-4709-b55f-8db2e6ee96fb" height="150" align="right">
+
+Terminators ensure communications don't get jumbled. We need them because of our relatively long 40-cm comms cables.
 
 1. Crimp both ends of a 120 Ohm resistor with JST PH crimps
 2. Insert those ends into the ``CAN_H`` and ``CAN_H`` holes of a JST PH-3 connector (see [[Cables]])
