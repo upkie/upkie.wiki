@@ -18,19 +18,13 @@ Parts should be printed in PETG (which has better impact resistance than PLA) wi
 | Stiffener (bottom)            | 20% |
 | Stiffener (top)               | 20% |
 
----
-
 ## 2.1) Torso
 
 Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/torso).
 
----
-
 ## 2.2) Legs
 
 Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/wooden) parts instead.)
-
----
 
 ## 2.3) Battery stud
 
@@ -44,8 +38,6 @@ Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-rob
 
 TODO: upload pictures.
 
----
-
 ## 2.4) Heat-set inserts
 
 Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) if it is your first time with heat-set inserts. Once you're ready, proceed to insert them into the following parts:
@@ -56,13 +48,3 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 | Battery stud right | M3x5x4 | 1 |
 | Tibia | M3x5x4 | 4 |
 | Femur | M3x5x4 | 4 |
-
----
-
-## 2.5) Terminators
-
-Terminators will go in the free JST PH connectors of each wheel servo. They ensure communications don't get jumbled (we need them because of our relatively long 40-cm comms cables).
-
-1. Crimp both ends of a 120 Ohm resistor with JST PH crimps
-2. Insert those ends into the ``CAN_H`` and ``CAN_H`` holes of a JST PH-3 connector (see [[Cables]])
-3. Put heat shrink around the resistor and shrink it
