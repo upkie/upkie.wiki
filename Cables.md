@@ -1,17 +1,21 @@
 # Comms cables
 
-- Connectors: JST PH-3 (3-pin JST connectors with 2.0 mm (PH) pin-to-pin pitch)
-- Wire gauge: 26 AWG (24 AWG to 32 AWG should work)
+<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/dca10347-4086-4e3a-96bd-095ed6944346" width="150" align="right">
 
-Comms cable have female-female connectors, that is, female connectors on both sides. Pins inside are ordered as follows when looking at the back of the connector (from the cable to the connector):
+Communications (comms) from and to servos are transmitted as a differential signal over twisted pairs of wires. These comms cables have the following specs:
+
+- **Connectors:** female JST PH-3 (3-pin JST connectors with 2.0 mm (PH) pin-to-pin pitch)
+- **Wire gauge:** 26 AWG (24 AWG to 32 AWG should work)
+- **Wire length:** 40 cm
+- Tip: order PVC rather than Silicon wires (they are easier to twist)
+
+Comms cable have female-female connectors, that is, female connectors on both sides. Pins inside are ordered as follows, when looking at the back of the connector (from the cable to the connector):
 
 - Left: ``CAN_H`` (typically blue)
 - Center: ``CAN_L`` (typically green)
 - Right: ``GND`` (typically black) ⚠️ we leave this one **empty**
 
-See also: [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) in the power dist reference.
-
-**Tip:** order PVC rather than Silicon wires. PVC cables are easier for cable twisting.
+See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) section in the power-dist board reference.
 
 # Power cables
 
