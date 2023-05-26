@@ -1,4 +1,6 @@
-:question: **Ask questions on any of the following steps in [3D printing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/3d-printing).**
+**Ask questions on any of the following steps in [3D printing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/3d-printing).**
+
+---
 
 3D printing project (3MF) files are provided for each part. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/).
 
