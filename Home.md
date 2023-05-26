@@ -5,7 +5,7 @@ This wiki hosts instructions to build and customize the Upkie wheeled biped:
 - **[[3) Raspberry Pi setup]]**
 - **[[4) Electronics testing]]**
 - **[[5) Motion control software]]**
-- **[[6) Final assembly]]**
+- **[[6) Assembly]]**
 
 Related documents:
 
