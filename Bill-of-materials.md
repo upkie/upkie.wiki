@@ -36,7 +36,7 @@
 | wheel actuator     | moteus developer kit         | r4.11+                    | 2         | 230       | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
 | wheel hex coupler  | 17 mm Wheel Hex Coupler      | -                         | 2         | 1.5       | online retail |
 
-## Optionals
+# Optional components
 
 | Short name         | Part name                    | Requirements              | Quantity  | UPE (USD) | Suppliers     |
 |--------------------|------------------------------|---------------------------|-----------|-----------|---------------|
@@ -44,9 +44,7 @@
 
 Summing up unit price estimates multiplied by part quantities, the total price estimate for this BOM is waitforcompletebom USD.
 
-# Specifications
-
-## RC wheels
+# RC wheels
 
 * Outer diameter: 112 mm
 * Inner diameter: 83 mm
