@@ -1,4 +1,4 @@
-## 3.1) Raspberry Pi OS
+## 3.1) Write OS image to the microSD card
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
 - Launch it, select the *Raspberry Pi OS Lite (64-bit)* image and write it to the microSD card.
