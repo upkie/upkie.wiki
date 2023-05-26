@@ -1,5 +1,3 @@
-**Ask questions on any of the following steps in [`upkie_locomotion` discussions](https://github.com/tasts-robots/upkie_locomotion/discussions).**
-
 ## 5.1) Clone the motion control repository
 
 On your machine, clone the ``upkie_locomotion`` repository:
@@ -10,6 +8,8 @@ $ cd upkie_locomotion
 ```
 
 For the following steps we will run things from this directory.
+
+<sub>Ask questions about this step in [`upkie_locomotion` discussions](https://github.com/tasts-robots/upkie_locomotion/discussions).</sub>
 
 ## 5.2) Install robot scripts
 
@@ -28,6 +28,8 @@ pi@upkie:~$ sudo mv tools/stop_servos /usr/local/bin/
 pi@upkie:~$ sudo mv tools/upkie_tool /usr/local/bin/
 ```
 
+<sub>Ask questions about this step in [`upkie_locomotion` discussions](https://github.com/tasts-robots/upkie_locomotion/discussions).</sub>
+
 ## 5.3) Configure servo limits
 
 Go to the tools directory on the robot and run the servo configuration script:
@@ -39,6 +41,8 @@ pi@upkie:tools$ ./configure_servos
 
 Check that the output lines are only ``OK`` or ``AOK``.
 
+<sub>Ask questions about this step in [`upkie_locomotion` discussions](https://github.com/tasts-robots/upkie_locomotion/discussions).</sub>
+
 ## 5.4) Build test controller
 
 In your local copie of ``upkie_locomotion``, build Raspberry Pi targets by:
@@ -48,6 +52,8 @@ $ make build
 ```
 
 Running this for the first time requires an Internet connection.
+
+<sub>Ask questions about this step in [`upkie_locomotion` discussions](https://github.com/tasts-robots/upkie_locomotion/discussions).</sub>
 
 ## 5.5) Upload and run the test controller
 
@@ -71,3 +77,5 @@ pi@upkie:upkie_locomotion$ make run_test_controller
 ```
 
 Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.
+
+<sub>Ask questions about this step in [`upkie_locomotion` discussions](https://github.com/tasts-robots/upkie_locomotion/discussions).</sub>
