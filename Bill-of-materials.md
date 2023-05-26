@@ -46,7 +46,7 @@ Summing up unit price estimates multiplied by part quantities, the total price e
 
 # RC wheels
 
-* Outer diameter: 112 mm
+* Outer diameter: 112 mm (software default, easy to adjust)
 * Inner diameter: 80 mm
 * Wheel drive hex: 17 mm
 * Axle hole diameter: 12 mm
