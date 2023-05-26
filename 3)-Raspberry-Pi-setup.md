@@ -1,3 +1,5 @@
+**Ask questions on any of the following steps in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).**
+
 ## 3.1) Write OS image to the microSD card
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
