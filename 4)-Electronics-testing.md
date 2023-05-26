@@ -1,0 +1,58 @@
+## 4.1) Power up the power dist board
+
+1. Connect the power switch to the power dist board
+2. Connect the XT90-S connector from the battery stud to the power dist board
+3. Insert the battery into the battery stud
+4. Power up the system by flipping the switch
+
+If everything went right, a red LED should turn on on the power dist board.
+
+## 4.2) Power up the Raspberry Pi and pi3hat
+
+1. Insert the pi3hat on top of the Raspberry Pi and screw it using the 4 nuts, screws and hex spaces distributed with the pi3hat
+2. Power off the system (never connect or disconnect power cables when the system is powered)
+3. Connect the pi3hat to the power dist board using a male-femal XT30 cable
+4. Power on the power dist board
+
+If everything went right, red LEDs should turn on on both the pi3hat and power dist board.
+
+## 4.3) Configure each servo
+
+Use ``tview`` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (``id.id``) of each servo. To configure one servo:
+
+1. Connect it to your computer via USB
+2. Go to the configuration tab
+3. Set ``id.id`` to the desired value (this will write a ``conf set`` command in the console)
+4. Execute the command ``conf write`` in the console to save changes
+
+Configure your qdd100 and mj25208 actuators as follows:
+
+| Type   | ``id.id`` | Joint        |
+|--------|-----------|--------------|
+| qdd100 | 1         | Left hip     |
+| qdd100 | 2         | Left knee    |
+| mj5208 | 3         | Left wheel   |
+| qdd100 | 4         | Right hip    |
+| qdd100 | 5         | Right knee   |
+| mj5208 | 6         | Right wheel  |
+
+## 4.4) Connect and test the left hip
+
+1. Power off the system (never connect or disconnect power cables when the system is powered)
+2. Connect the left hip servo to the power dist board (power) and JC1 connector on the pi3hat (comms)
+3. Power on the system and log into the Raspberry Pi
+4. Run ``sudo moteus_tool -t 1 -c``
+5. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
+6. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+
+## 4.5) Connect and test all servos
+
+1. Power off the system (never connect or disconnect power cables when the system is powered)
+2. Connect all servos by daisy chaining:
+    - The left leg (servo IDs 1, 2, 3) goes to bus 1 (JC1 connector on the pi3hat)
+    - The right leg (servo IDs 4, 5, 6) goes to bus 2 (JC2 connector on the pi3hat)
+3. Remember to put terminators (120 Ohm resistors) in the free JST port of each wheel servo
+4. Power on the system and log into the Raspberry Pi
+5. Run ``sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c`` for each servo ID ``X``
+6. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
+7. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
