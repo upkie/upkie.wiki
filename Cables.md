@@ -1,4 +1,4 @@
-# Comms cables
+## Comms cables
 
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/dca10347-4086-4e3a-96bd-095ed6944346" width="150" align="right">
 
@@ -19,7 +19,7 @@ See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/
 
 <sub>Ask questions about this step in [Parts and cables discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/parts-and-cables).</sub>
 
-# Power cables
+## Power cables
 
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/1ff23fc4-9ec3-4a43-a17f-5a31972983c0" width="150" align="right">
 
