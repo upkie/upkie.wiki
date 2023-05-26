@@ -1,5 +1,3 @@
-**Ask questions on any of the following steps in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).**
-
 ## 4.1) Power up the power dist board
 
 1. Connect the power switch to the power dist board
@@ -9,6 +7,8 @@
 
 If everything went right, a red LED should turn on on the power dist board.
 
+<sub>Ask questions about this step in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).</sub>
+
 ## 4.2) Power up the Raspberry Pi and pi3hat
 
 1. Insert the pi3hat on top of the Raspberry Pi and screw it using the 4 nuts, screws and hex spaces distributed with the pi3hat
@@ -17,6 +17,8 @@ If everything went right, a red LED should turn on on the power dist board.
 4. Power on the power dist board
 
 If everything went right, red LEDs should turn on on both the pi3hat and power dist board.
+
+<sub>Ask questions about this step in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).</sub>
 
 ## 4.3) Configure each servo
 
@@ -38,6 +40,8 @@ Configure your qdd100 and mj25208 actuators as follows:
 | qdd100 | 5         | Right knee   |
 | mj5208 | 6         | Right wheel  |
 
+<sub>Ask questions about this step in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).</sub>
+
 ## 4.4) Connect and test the left hip
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
@@ -46,6 +50,8 @@ Configure your qdd100 and mj25208 actuators as follows:
 4. Run ``sudo moteus_tool -t 1 -c``
 5. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
 6. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+
+<sub>Ask questions about this step in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).</sub>
 
 ## 4.5) Terminators
 
@@ -56,6 +62,8 @@ Terminators ensure communications don't get jumbled. We need them because of our
 1. Crimp both ends of a 120 Ohm resistor with JST PH crimps
 2. Insert those ends into the ``CAN_H`` and ``CAN_H`` holes of a JST PH-3 connector (see [[Cables]])
 3. Put heat shrink around the resistor and shrink it
+
+<sub>Ask questions about this step in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).</sub>
 
 ## 4.6) Connect and test all servos
 
@@ -70,3 +78,5 @@ Terminators ensure communications don't get jumbled. We need them because of our
 5. Run ``sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c`` for each servo ID ``X``
 6. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
 7. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+
+<sub>Ask questions about this step in [Electronics testing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/electronics-testing).</sub>
