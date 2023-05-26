@@ -10,4 +10,5 @@ This wiki hosts instructions to build and customize the Upkie wheeled biped:
 Related documents:
 
 - [[Bill of materials]]
+- [[Cables]]
 - [[Mods]]
