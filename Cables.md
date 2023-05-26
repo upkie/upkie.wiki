@@ -2,7 +2,7 @@
 
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/dca10347-4086-4e3a-96bd-095ed6944346" width="150" align="right">
 
-Communications (comms) from and to servos are transmitted as a differential signal over twisted pairs of wires. These cables have the following specs:
+Communications from and to servos are transmitted as a differential signal over twisted pairs of wires. These cables have the following specs:
 
 - **Connectors:** female JST PH-3 (3-pin JST connectors with 2.0 mm (PH) pin-to-pin pitch)
 - **Wire gauge:** 26 AWG (24 AWG to 32 AWG should work)
