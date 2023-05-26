@@ -19,7 +19,18 @@ See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/
 
 # Power cables
 
-- Connectors: XT-30
-- Wire gauge: 14 or 16 AWG
+<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/1ff23fc4-9ec3-4a43-a17f-5a31972983c0" width="150" align="right">
 
-Power cables between actuators have female-female connectors, while power cables to the power dist board have female-male connectors.
+The power bus is obtained by daisy-chaining bigger cables through servos and electronics to the battery. These cables don't need to be twisted.
+
+- **Connectors:** XT-30
+- **Wire gauge:** 14 or 16 AWG
+
+We have two types of power cables, as depicted in the pictures to the right:
+
+- Power cables between actuators:
+    - Connectors: female-female
+    - Wire length: 40 cm
+- Power cables to the power dist board:
+    - Connectors: female-male
+    - Wire length: 20 cm
