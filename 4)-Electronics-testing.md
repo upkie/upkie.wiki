@@ -57,6 +57,8 @@ Terminators ensure communications don't get jumbled. We need them because of our
 
 ## 4.6) Connect and test all servos
 
+<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/cfc1a5e0-96fb-4c87-9c0f-2b3fb5b2b61c" height="150" align="right">
+
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect all servos by daisy chaining:
     - The left leg (servo IDs 1, 2, 3) goes to bus 1 (JC1 connector on the pi3hat)
