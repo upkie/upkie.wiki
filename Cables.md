@@ -17,6 +17,8 @@ Comms cable have female-female connectors, that is, female connectors on both si
 
 See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) section in the power-dist board reference.
 
+<sub>Ask questions about this step in [Parts and cables discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/parts-and-cables).</sub>
+
 # Power cables
 
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/1ff23fc4-9ec3-4a43-a17f-5a31972983c0" width="150" align="right">
@@ -34,3 +36,5 @@ We have two types of power cables, as depicted in the pictures to the right:
 - Power cables to the power dist board:
     - Connectors: female-male
     - Wire length: 20 cm
+
+<sub>Ask questions about this step in [Parts and cables discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/parts-and-cables).</sub>
