@@ -5,7 +5,7 @@
 
 On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise it fails to get root privileges).
 
-<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
+<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>
 
 ## 3.2) First boot of the Raspberry Pi
 
@@ -18,7 +18,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 - Exit ``raspi-config`` and reboot to apply wireless settings.
 - Update Debian packages: ``sudo apt update && sudo apt upgrade -y && sudo apt install vim``
 
-<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
+<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>
 
 ## 3.3) SSH configuration
 
@@ -29,7 +29,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 - Let's say the address is 192.168.XXX.YYY: from your computer, run ``ssh pi@192.168.XXX.YYY``
     - For convenience, now is a good time to upload your SSH public key.
 
-<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
+<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>
 
 ## 3.4) Setup script
 
@@ -52,4 +52,4 @@ where:
 
 The script will download and install software packages, configure CPU isolation and turn the raspi into its own Wi-Fi access point.
 
-<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/raspberry-pi-setup).</sub>
+<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>

@@ -8,13 +8,13 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 - Optionally, 3D print the [handle](3d_printing/extras/handle_v1.3mf) and screw it to the head plate using four M3x8 screws (this can always be done at any later stage).
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
 ## 6.2) Buttocks plate
 
 - Screw the power dist board to the buttocks plate using four M2 screws
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
 ## 6.3) Torso
 
@@ -30,13 +30,13 @@ Also (TODO):
 - Use four M2.5x6 screws to screw the power dist board to the bottom plate
 - pi3hat to the raspi to the head plate
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
 ## 6.4) Leg assembly
 
 ...
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
 ## 6.5) Final assembly
 
@@ -47,7 +47,7 @@ Also (TODO):
 3. Connect the left qdd100 to the power dist board using a torso power cable
 4. Connect the right qdd100 to the power dist board using a torso power cable
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
 # 6.6) Unleash the beast!
 

@@ -20,15 +20,15 @@ Parts should be printed in PETG (which has better impact resistance than PLA) wi
 
 ## 2.1) Torso
 
-Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/torso).
+Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/upkie/tree/main/3d_printing/torso).
 
-<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/3d-printing).</sub>
+<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/upkie/discussions/categories/3d-printing).</sub>
 
 ## 2.2) Legs
 
-Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/build_upkie/tree/main/3d_printing/legs/wooden) parts instead.)
+Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/upkie/tree/main/3d_printing/legs/wooden) parts instead.)
 
-<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/3d-printing).</sub>
+<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/upkie/discussions/categories/3d-printing).</sub>
 
 ## 2.3) Battery stud
 
@@ -42,7 +42,7 @@ Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-rob
 
 TODO: upload pictures.
 
-<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/3d-printing).</sub>
+<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/upkie/discussions/categories/3d-printing).</sub>
 
 ## 2.4) Heat-set inserts
 
@@ -55,4 +55,4 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 | Tibia | M3x5x4 | 4 |
 | Femur | M3x5x4 | 4 |
 
-<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/build_upkie/discussions/categories/3d-printing).</sub>
+<sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/upkie/discussions/categories/3d-printing).</sub>
