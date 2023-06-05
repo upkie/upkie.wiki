@@ -1,4 +1,4 @@
-This wiki hosts instructions to build and customize the Upkie wheeled biped:
+This wiki hosts instructions to build and customize an **Upkie** wheeled biped.
 
 - **[[1) Getting started]]**
 - **[[2) 3D printing]]**
