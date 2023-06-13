@@ -34,7 +34,57 @@ Also (TODO):
 
 ## 6.4) Leg assembly
 
-...
+- Parts list
+    - Tibia (has all 4 screw inserts on the same side)
+    - Femur (has 2 screw inserts on each side)
+    - Wheelhub
+    - ankle joint
+    - knee joint (T and rounded parts)
+    - hip joint (T and rounded parts)
+    - 2 x large moteus motors (knee and hip)
+    - 1 x small moteus motor from devkit (ankle) 
+    - 2 x data cable
+    - 2 x power cable
+    - cable sleeve + heatshrink wrap
+    - m3x8 screws
+
+- Prepare the wheel
+    - remove the small moteus motor from its black devkit frame using allen screwdriver
+    - screw the small moteus motor to the wheelhub
+        - on the motor, need to use the 3 "external" screws (triangle-patttern) and not the 2 "internal" screw holes opposite the center
+        - start screwing on the wheelhub (may need to go thru the plastic a bit to carve the thread)
+            - if too much plastic inside the hole (3D printed) then need to use a smaller screwdriver to remove any blocking plastic
+            - afterwards, use the screw to carve the thread, may need to put some force
+            - may need to unscrew/screw again to be sure the motor and the wheelhub are the closest possible (smallest gap possible, same for each screw so that motor and wheelhub are aligned)
+    - screw the "ankle" plastic part to the back plate of the small motor 
+        - PCB should fit inside
+- Prepare the tibia and femur
+    - put Com and Power cables inside a cable sleeve (2 times)
+        - snake motion seems easier/more satisfying :-)
+        - cut about 3-4 cm of heatshrink wrap (2 times per cable set), put them at the end of the cable, maybe a few centimeters before the connectors and heat them
+            - be careful not to heat the cable sleeve (may melt)
+        - put some removeable tape on one end of each cable set
+    - screw the tibia to the ankle
+    - insert the cables inside the tibia/femur
+        - use the hole in the middle to insert
+        - use some removeable tape to bind the connectors and the heatshrinked wrap, make a pointed "nose" to help insert the cables
+    - connect the tibia's connectors to the motor of the wheel
+    - attach the hip motor to the T attachement
+        - insert the femur with its cable inside the T attachement
+        - connect the connectors to the motor (let some slack so that the motor can turn)
+    - attach the knee motor to the T attachement
+        - use the three small holes on the motor (not the 3 bigger ones)
+    - attach the rounded red attachement to the other side of the motor
+    - insert the tibia inside the rounded red attachement
+        - screw it
+        - attach the cables (data then power) to the motor
+- Finalize the wheel
+    - remove the red hexagon from the wheelhub
+    - put the small metal cylinder/lock inside the (red) hexagon of the wheelhub until its entirely inside
+    - insert the wheelhub inside the tire, carefully aligning the heaxagon on both the wheelhub and the tire
+        - if all aligned, it clicks and the wheelhub is entirely inside the tire, otherwise it's produting a bit
+            - it thats the case, need to remove the wheelhub (push/gently hammer from the other side)
+    - use the 17 mm wrench to screw the hexagon
 
 <sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
