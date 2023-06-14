@@ -17,7 +17,7 @@ Check out the following pages for step-by-step instructions:
 - **[[5) Motion control software]]**
 - **[[6) Assembly]]**
 
-You will probably want to check  pages related to the assembly:
+In the process you will likely end up checking the following assembly-related pages:
 
 - [[Bill of materials]]
 - [[Cables]]
