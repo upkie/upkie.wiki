@@ -43,7 +43,7 @@ Check that the output lines are only ``OK`` or ``AOK``.
 
 <sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
 
-## 5.4) Build test controller
+## 5.4) Build wheel balancer
 
 In your local copy of ``upkie``, build Raspberry Pi targets by:
 
@@ -55,7 +55,7 @@ Running this for the first time requires an Internet connection.
 
 <sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
 
-## 5.5) Upload and run the test controller
+## 5.5) Upload and run the wheel balancer
 
 Connect to the robot's Wi-Fi network, then from the ``upkie`` directory run:
 
@@ -70,10 +70,10 @@ pi@upkie:~$ cd upkie
 pi@upkie:upkie$ make run_pi3hat_spine
 ```
 
-Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the test controller:
+Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the wheel balancer:
 
 ```console
-pi@upkie:upkie$ make run_test_controller
+pi@upkie:upkie$ make run_wheel_balancer
 ```
 
 Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.
