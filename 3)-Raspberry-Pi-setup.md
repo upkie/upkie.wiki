@@ -38,8 +38,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 Recalling step 1.4) from [[1) Getting started]], you should already have cloned the main ``upkie`` repository. Go to ``tools/setup`` in your local copy of this repository (not on the raspi) and run the main setup script:
 
 ```console
-you@host:~$ cd upkie/tools/setup
-you@host:~/upkie/tools/setup$ ./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
+$ ./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
 ```
 
 where:
@@ -60,8 +59,8 @@ The script will download and install software packages, configure CPU isolation 
 
 You should now be able to log into to the robot by connecting to its Wi-Fi access point and running:
 
-```
-ssh pi@192.168.0.42
+```console
+$ ssh pi@192.168.0.42
 ```
 
 For convenience, you can add the following to your ``~/.ssh/config`` file, replacing "upkie" with your preferred nickname:
