@@ -63,10 +63,10 @@ You should now be able to log into to the robot by connecting to its Wi-Fi acces
 ssh pi@192.168.0.42
 ```
 
-For convenience, you can add the following to your ``~/.ssh/config`` file, replacing "robotname" with your desired nickname:
+For convenience, you can add the following to your ``~/.ssh/config`` file, replacing "upkie" with your preferred nickname:
 
 ```
-Host robotname
+Host upkie
 Hostname 192.168.0.42
 User pi
 ```
