@@ -39,7 +39,7 @@ Recalling step 1.4) from [[1) Getting started]], you should already have cloned 
 
 ```console
 $ cd upkie/tools/setup
-upkie/tools/setup$ ./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
+you@host:upkie/tools/setup$ ./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
 ```
 
 where:
