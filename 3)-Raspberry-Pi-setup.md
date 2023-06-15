@@ -48,6 +48,7 @@ where:
 - ``WIFIPASSWORD`` will be the password of the robot's Wi-Fi network
 - ``COUNTRY`` should be your two-letter country code for Wi-Fi compliance (e.g. FR or UK)
 - ``192.168.0`` will be the IPv4 prefix for the robot's Wi-Fi network interface
+    - The IP address of the robot itself will be ``192.168.0.42``
 - ``192.168.1`` will be the IPv4 prefix for the robot's wired network interface
 
 The script will download and install software packages, configure CPU isolation and turn the raspi into its own Wi-Fi access point.
