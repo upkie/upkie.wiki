@@ -54,3 +54,21 @@ where:
 The script will download and install software packages, configure CPU isolation and turn the raspi into its own Wi-Fi access point.
 
 <sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>
+
+## 3.5) Convenience SSH configuration
+
+You should now be able to log into to the robot by connecting to its Wi-Fi access point and running:
+
+```
+ssh pi@192.168.0.42
+```
+
+For convenience, you can add the following to your ``~/.ssh/config`` file, assuming your robot's shortname is "foobar":
+
+```
+Host foobar
+Hostname 192.168.0.42
+User pi
+```
+
+<sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>
