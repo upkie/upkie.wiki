@@ -35,10 +35,11 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 
 **NB:** if you have anything else to download to the raspi from the Internet, do it now. After this step, it will turn into its own Wi-Fi access point (with no Internet access).
 
-Go to ``build_upkie/system`` on your computer (not the raspi) and run the main setup script:
+Recalling step 1.4) from [[1) Getting started]], you should already have cloned the main ``upkie`` repository. Go to ``tools/setup`` in your local copy of this repository (not on the raspi) and run the main setup script:
 
-```
-./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
+```console
+$ cd upkie/tools/setup
+upkie/tools/setup$ ./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
 ```
 
 where:

@@ -1,13 +1,13 @@
-## 5.1) Clone the motion control repository
+## 5.1) Make sure you cloned the main repository
 
-On your machine, clone the main ``upkie`` repository:
+Recalling step 1.4) from [[1) Getting started]], you should already have cloned the main ``upkie`` repository:
 
 ```console
 $ git clone https://github.com/tasts-robots/upkie.git
 $ cd upkie
 ```
 
-For the following steps we will run things from this directory.
+In the following instructions, we will run things from this directory.
 
 <sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
 
