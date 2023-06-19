@@ -14,14 +14,33 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 ## 6.2) Buttocks plate
 
-- Screw the power dist board to the buttocks plate using four M2 screws
+Screw the power dist board to the buttocks plate using four M2 screws.
 
 <sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
-## 6.3) Torso
+## 6.3) Face plate
 
-- Screw the left and right plates to the buttocks plate using M3x8 screws
-- Screw the front plate to the left and right plates using M3x8 screws
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/66d5e5ed-08d2-4b8f-8266-8467a44423dd" height="200" align="right">
+
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/23722a27-2e4d-49dd-96bd-ee97099a51be" height="200" align="right">
+
+Screw the battery connector to the face plate using six M3x8 screws.
+
+The face plate is symmetric, but once the battery connector is attached to it the resulting assembly is not symmetric any more. The "tip" of the battery connector should point to the left side of the robot, that is, the battery connector is slightly offset to the left of the face plate. We will come back to this when assembling all plates together in the following steps.
+
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+
+## 6.4) Torso
+
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/d0b932ab-dee5-4bc3-a92d-86b92d10ae0b" height="150" align="right">
+
+To assemble the torso, it is best to orient oneself with respect to the face plate. From there, the left/right and front/back sides of the robot will become clearer:
+
+- Screw the face plate to the buttocks plate using M3x8 screws
+- Screw the left and right plates to the face and buttocks plates using M3x8 screws
+
+Next:
+
 - Screw the two stiffeners to the front plate using M3x8 screws
 - (Leave out the internal covers for now)
 - Screw the two internal covers using the ten M2.5 screws
