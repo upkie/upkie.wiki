@@ -37,9 +37,18 @@ The face plate is symmetric, but once the battery connector is attached to it th
 To assemble the torso, it is best to orient oneself with respect to the face plate. From there, the left/right and front/back sides of the robot will become clearer:
 
 - Screw the face plate to the buttocks plate using M3x8 screws
+- Make sure the XT90 side of the power dist board is to the left of the robot (see the figures from this step and from the face-plate step)
 - Screw the left and right plates to the face and buttocks plates using M3x8 screws
 
-Next:
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/929ac974-6ab1-4028-bc45-3ce6b2b76891" height="150" align="right">
+
+Now that we know which sides are left and right, we can 
+
+- Screw the head plate to the face, left and right plates
+- Make sure USB side of the head plate is to the left of the robot
+- Make sure the XT30 side of the head plate is to the right of the robot
+
+The orientation of the head plate is important for both hardware (cable lengths are fit to this orientation, too short for the other one) and software (the IMU is attached to the head plate).
 
 - Screw the two stiffeners to the front plate using M3x8 screws
 - (Leave out the internal covers for now)
