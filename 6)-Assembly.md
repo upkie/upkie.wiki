@@ -1,5 +1,7 @@
 ## 6.1) Head plate
 
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/029f02eb-0b77-4c1c-9b17-b7082dd91d74" height="150" align="right">
+
 - Mount the Raspberry Pi to the plate using the four M2 hex spacers. USB ports should be on the side of the “USB” printed text.
 - Mount the pi3hat on top of the Pi using the four M2 screws that come with it.
 - Mount the head to the left and right plates so that the USB side is to the robot's right (eyes are front, battery is back).
