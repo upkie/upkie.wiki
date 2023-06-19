@@ -14,7 +14,7 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 ## 6.2) Buttocks plate
 
-Screw the power dist board to the buttocks plate using four M2 screws.
+Screw the power dist board to the buttocks plate using four M2.5x6 screws.
 
 <sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
@@ -45,11 +45,6 @@ Next:
 - (Leave out the internal covers for now)
 - Screw the two internal covers using the ten M2.5 screws
 - Plug the battery to the connector, it should make a satisfying click
-
-Also (TODO):
-
-- Use four M2.5x6 screws to screw the power dist board to the bottom plate
-- pi3hat to the raspi to the head plate
 
 <sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
