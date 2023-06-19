@@ -30,7 +30,7 @@ The face plate is symmetric, but once the battery connector is attached to it th
 
 <sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
-## 6.4) Torso
+## 6.4) Assemble the face, buttocks and side plates
 
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/d0b932ab-dee5-4bc3-a92d-86b92d10ae0b" height="150" align="right">
 
@@ -39,6 +39,10 @@ To assemble the torso, it is best to orient oneself with respect to the face pla
 - Screw the face plate to the buttocks plate using M3x8 screws
 - Make sure the XT90 side of the power dist board is to the left of the robot (see the figures from this step and from the face-plate step)
 - Screw the left and right plates to the face and buttocks plates using M3x8 screws
+
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+
+## 6.5) Assemble the head plate
 
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/929ac974-6ab1-4028-bc45-3ce6b2b76891" height="150" align="right">
 
