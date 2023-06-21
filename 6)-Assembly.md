@@ -128,6 +128,49 @@ The orientation of the head plate is important for both hardware (cable lengths 
 
 <sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
 
-# 6.6) Unleash the beast!
+## 6.6) Calibrate servos
 
-:tada: 
+In this step, we run the "hard" calibration routine which sets the absolute zero position for all actuators. For Upkie, the zero configuration corresponds to having both legs straight:
+
+1. Put the robot base as vertical as possible
+2. Wiggle both legs to make them as vertical as possible (hips and knees have some friction)
+3. Log into the Raspberry Pi: ``ssh upkie``
+4. Run the rezero script:
+
+```console
+pi@upkie:~$ cd upkie/tools
+pi@upkie:upkie$ sudo ./hard_rezero
+```
+
+Once the "hard" calibration is done, we don't need to run it every time the robot is powered up. Rather, we will run a "soft" rezero via ``sudo upkie_tool rezero``. The soft variant only requires the robot to be vaguely upright (precisely: hip and knee joints within 60 degrees of the true zero). This is because qdd100 actuators have a motor-side encoder behind behind 6x planetary gears.
+
+<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+
+# 6.7) Unleash the beast!
+
+Your Upkie is ready! Run the wheel balancer to make sure everything is working fine.
+
+1. In the `upkie` repository on your machine, run ``make upload``
+2. Log into the Raspberry Pi: ``ssh upkie``
+3. Run a "soft" rezero:
+
+```console
+pi@upkie:~$ cd upkie
+pi@upkie:upkie$ sudo ./tools/upkie_tool rezero
+```
+
+4. Run the pi3hat spine:
+
+```console
+pi@upkie:upkie$ make run_pi3hat_spine
+```
+
+5. In a separate terminal (or in a ``screen``), run the wheel balancer:
+
+```console
+pi@upkie:upkie$ make run_wheel_balancer
+```
+
+If everything is working well, the robot wheels should accelerate forward when the you make it lean forward (in the air). Check that they seem to spin in the right direction. If so, put the robot on the ground. Check that it balances alright. Release its handle and let it balance in place.
+
+If everything went well, :tada:
