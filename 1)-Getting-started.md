@@ -31,4 +31,4 @@ In the following instructions, we will run things from this directory.
 
 ---
 
-**Next:** [[2) 3D printing]]
+**Next: [[2) 3D printing]]**
