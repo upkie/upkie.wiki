@@ -75,4 +75,4 @@ User pi
 
 ---
 
-Next: **[[4) Electronics testing]]**
+**Next:** [[4) Electronics testing]]

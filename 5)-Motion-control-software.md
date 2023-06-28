@@ -82,4 +82,4 @@ Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while
 
 ---
 
-Next: **[[6) Assembly]]**
+**Next:** [[6) Assembly]]
