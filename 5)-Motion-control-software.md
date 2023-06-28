@@ -35,8 +35,8 @@ pi@upkie:~$ sudo mv tools/upkie_tool /usr/local/bin/
 Go to the tools directory on the robot and run the servo configuration script:
 
 ```console
-pi@upkie:~$ cd tools
-pi@upkie:tools$ ./configure_servos
+pi@upkie:~$ cd tools/setup
+pi@upkie:tools$ python python configure_servos.py
 ```
 
 Check that the output lines are only ``OK`` or ``AOK``.
