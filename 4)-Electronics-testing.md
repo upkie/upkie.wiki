@@ -80,3 +80,7 @@ Terminators ensure communications don't get jumbled. We need them because of our
 7. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
 <sub>Ask questions about this step in [Electronics testing discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics-testing).</sub>
+
+---
+
+Next: **[[5) Motion control software]]**

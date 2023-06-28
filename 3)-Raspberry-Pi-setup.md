@@ -72,3 +72,7 @@ User pi
 ```
 
 <sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>
+
+---
+
+Next: **[[4) Electronics testing]]**

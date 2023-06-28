@@ -28,3 +28,7 @@ $ cd upkie
 In the following instructions, we will run things from this directory.
 
 <sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+
+---
+
+Next: **[[2) 3D printing]]**

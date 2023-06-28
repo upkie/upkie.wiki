@@ -79,3 +79,7 @@ pi@upkie:upkie$ make run_wheel_balancer
 Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.
 
 <sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+
+---
+
+Next: **[[6) Assembly]]**

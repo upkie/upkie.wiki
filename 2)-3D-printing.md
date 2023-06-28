@@ -56,3 +56,7 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 | Femur | M3x5x4 | 4 |
 
 <sub>Ask questions about this step in [3D printing discussions](https://github.com/tasts-robots/upkie/discussions/categories/3d-printing).</sub>
+
+---
+
+Next: **[[3) Raspberry Pi setup]]**
