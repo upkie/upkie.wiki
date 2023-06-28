@@ -10,7 +10,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 ## 3.2) First boot of the Raspberry Pi
 
 - Connect a keyboard and screen to the Raspberry Pi (hereafter "raspi" for short).
-- Power it up and log in. The default user is ``pi`` and the default password is ``raspberry``.
+- Power it up and log in. By default the user would be ``pi`` and the password ``raspberry``. We will assume these values in what follows.
 - Set your own password with ``passwd``.
 - Run ``sudo raspi-config``
 - Go to "System Options", "Wireless LAN" and configure your Wi-Fi access.
@@ -33,12 +33,28 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 
 ## 3.4) Setup script
 
-**NB:** if you have anything else to download to the raspi from the Internet, do it now. After this step, it will turn into its own Wi-Fi access point (with no Internet access).
+Following step 1.4) from [[1) Getting started]], you should already have cloned the main ``upkie`` repository.
 
-Following step 1.4) from [[1) Getting started]], you should already have cloned the main ``upkie`` repository. Go to ``tools/setup`` in your local copy of this repository (not on the raspi) and run the main setup script:
+1. Go to ``tools/setup`` in your local copy of the repository
+2. Copy the setup script to your raspi: ``scp setup-raspi.py pi@192.168.XXX.YYY``
+3. Run the setup script on the raspi:
 
 ```console
-$ ./setup.sh pi@192.168.XXX.YYY SSID WIFIPASSWORD COUNTRY 192.168.0 192.168.1
+pi@raspberrypi:~$ sudo ./setup-raspi.py
+```
+
+### 3.optional) Wi-Fi access point
+
+If you want, you can turn your raspi into its own Wi-Fi access point. This way, your robot will carry its own Wi-Fi network, making sure you can always connect to it.
+
+**NB:** if you have anything else to download to the raspi from the Internet, better do it now. After the following steps, the raspi will turn into its own Wi-Fi access point (with no Internet access).
+
+1. Go to ``tools/setup`` in your local copy of the repository
+2. Copy the Wi-Fi configuration script to your raspi: ``scp setup-wifi-ap.py pi@192.168.XXX.YYY``
+3. Run the setup script on the raspi:
+
+```console
+pi@raspberrypi:~$ sudo ./setup-wifi-ap.py
 ```
 
 where:
