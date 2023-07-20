@@ -36,7 +36,7 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 Following step 1.4) from [[1) Getting started]], you should already have cloned the main ``upkie`` repository.
 
 1. Go to ``tools/setup`` in your local copy of the repository
-2. Copy the setup script to your raspi: ``scp setup-raspi.py pi@192.168.XXX.YYY``
+2. Copy the setup script to your raspi: ``scp setup-raspi.py pi@192.168.XXX.YYY:~``
 3. Run the setup script on the raspi:
 
 ```console
