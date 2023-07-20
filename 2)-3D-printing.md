@@ -34,7 +34,9 @@ Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-rob
 
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/424532dc-5d4f-4d44-990b-fb10de90bb33" height="150" align="right">
 
-Note that the two halves of the battery stud are not symmetric.
+There are more pictures of this step in the [Battery stud assembly](https://github.com/tasts-robots/upkie/discussions/91) discussion thread.
+
+Note that the two halves of the battery stud are not symmetric. Therefore, you will first need to identify which half is the positive and which half is the negative one.
 
 1. Identify the battery-stud half that mates with the **positive** pole of the battery
 2. Identify the battery-stud half that mates with the **negative** pole of the battery
