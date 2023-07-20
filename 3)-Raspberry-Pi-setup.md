@@ -50,7 +50,7 @@ If you want, you can turn your raspi into its own Wi-Fi access point. This way, 
 **NB:** if you have anything else to download to the raspi from the Internet, better do it now. After the following steps, the raspi will turn into its own Wi-Fi access point (with no Internet access).
 
 1. Go to ``tools/setup`` in your local copy of the repository
-2. Copy the Wi-Fi configuration script to your raspi: ``scp setup-wifi-ap.py pi@192.168.XXX.YYY``
+2. Copy the Wi-Fi configuration script to your raspi: ``scp setup-wifi-ap.py pi@192.168.XXX.YYY:~``
 3. Run the setup script on the raspi:
 
 ```console
