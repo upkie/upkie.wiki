@@ -71,6 +71,8 @@ The script will download and install software packages, configure CPU isolation 
 
 <sub>Ask questions about this step in [Raspberry Pi setup discussions](https://github.com/tasts-robots/upkie/discussions/categories/raspberry-pi-setup).</sub>
 
+You may have to reboot the Pi after this step. An access point should be created with your specified SSID.
+
 ## 3.5) Convenience SSH configuration
 
 You should now be able to log into to the robot by connecting to its Wi-Fi access point and running:
