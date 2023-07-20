@@ -32,17 +32,20 @@ Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-rob
 
 ## 2.3) Battery stud
 
-1. Solder a red power cable to a battery spring
-2. Solder a black power cable to another battery spring
-3. Insert the red-cable battery spring inside the battery stud parts mating with the **positive** pole of the battery
-4. Same with the black-cable spring inside the part that mates with the **negative** pole
-5. Solder the red and black cable into the XT90-S connector
-6. Insert two M3x5x4 heat-set inserts in the corresponding holes of each battery stud half
-7. Use two M3x8 screws to assemble the two battery stud halves together
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/424532dc-5d4f-4d44-990b-fb10de90bb33" height="150" align="right">
 
-TODO: upload pictures.
+Note that the two halves of the battery stud are not symmetric.
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+1. Identify the battery-stud half that mates with the **positive** pole of the battery
+2. Identify the battery-stud half that mates with the **negative** pole of the battery
+3. Make a red power cable go through the hole of the positive battery stud half, then solder a battery spring to it
+4. Repeat the process with a black power cable go through the other half
+5. Push the two battery springs into place (their flat parts should be flush with the 3D printed part)
+6. Solder the red and black cable into the XT90-S connector
+7. Insert two M3x5x4 heat-set inserts in the corresponding holes of each battery stud half
+8. Use two M3x8 screws to assemble the two battery stud halves together
+
+<sub>Ask questions about this step in the [Battery stud assembly](https://github.com/tasts-robots/upkie/discussions/91) discussion thread.</sub>
 
 ## 2.4) Heat-set inserts
 
