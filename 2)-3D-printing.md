@@ -32,7 +32,7 @@ Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-rob
 
 ## 2.3) Battery stud
 
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/424532dc-5d4f-4d44-990b-fb10de90bb33" height="150" align="right">
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/a8d59cb6-4b31-4a3c-853e-967b725392cd" height="150" align="right">
 
 There are more pictures of this step in the [Battery stud assembly](https://github.com/tasts-robots/upkie/discussions/91) discussion thread.
 
