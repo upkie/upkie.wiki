@@ -42,7 +42,7 @@ Note that the two halves of the battery stud are not symmetric. Therefore, you w
 2. Identify the battery-stud half that mates with the **negative** pole of the battery
 3. Make a red power cable go through the hole of the positive battery stud half, then solder a battery spring to it
 4. Repeat the process with a black power cable go through the other half
-5. Push the two battery springs into place (their flat parts should be flush with the 3D printed part)
+5. Push the two battery springs into place (their flat parts should be flush with the 3D printed part, [like so](https://github.com/tasts-robots/upkie/discussions/91#discussioncomment-6499911))
 6. Solder the red and black cable into the XT90-S connector
 7. Insert two M3x5x4 heat-set inserts in the corresponding holes of each battery stud half
 8. Use two M3x8 screws to assemble the two battery stud halves together
