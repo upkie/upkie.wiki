@@ -26,7 +26,7 @@ See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/
 The power bus is obtained by daisy-chaining bigger cables through servos and electronics to the battery. These cables don't need to be twisted.
 
 - **Connectors:** XT-30
-- **Wire gauge:** 14 or 16 AWG
+- **Wire gauge:** 14 AWG (16 AWG works too)
 
 We have two types of power cables, as depicted in the pictures to the right:
 
