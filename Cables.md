@@ -6,7 +6,7 @@ Communications from and to servos are transmitted as a differential signal over 
 
 - **Connectors:** female JST PH-3 (3-pin JST connectors with 2.0 mm (PH) pin-to-pin pitch)
 - **Wire gauge:** 26 AWG (24 AWG to 32 AWG should work)
-- **Wire length:** 40 cm
+- **Wire length:** 42 cm
 - Tip: order PVC rather than Silicon wires (they are easier to twist)
 
 Comms cable have female-female connectors, that is, female connectors on both sides. Pins inside are ordered as follows, when looking at the back of the connector (from the cable to the connector):
@@ -32,7 +32,7 @@ We have two types of power cables, as depicted in the pictures to the right:
 
 - Power cables between actuators:
     - Connectors: female-female
-    - Wire length: 40 cm
+    - Wire length: 42 cm
 - Power cables to the power dist board:
     - Connectors: female-male
     - Wire length: 20 cm
