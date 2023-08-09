@@ -1,9 +1,11 @@
+Online retail links, written as "[[1](#optional-components), [2](#optional-components)]", are only provided as examples for reference. These links may break in the future.
+
 | Short name         | Part name and requirements                                 | Quantity  | Suppliers     |
 |--------------------|------------------------------------------------------------|-----------|---------------|
 | Battery            | RYOBI 18V compatible battery                               | 1         | online retail |
 | Battery connector  | XT90-S connector                                           | 1         | online retail |
 | Battery spring     | Battery contact spring                                     | 2         | [Digi-Key](https://www.digikey.fr/en/products/detail/5205/36-5205-ND/2745874?itemSeq=376681212) |
-| Dc fan             | DC FAN 24V 1.8W 60x60x15mm                                 | 1         | online retail ([example](https://www.amazon.fr/Ventilateur-60x60x15mm-4dBA-Sunon-MF60152V11000UA99/dp/B07ZBS6W6Z/)) |
+| Dc fan             | DC FAN 24V 1.8W 60x60x15mm                                 | 1         | online retail [[1](https://www.amazon.fr/Ventilateur-60x60x15mm-4dBA-Sunon-MF60152V11000UA99/dp/B07ZBS6W6Z/)] |
 | Heat shrink        | Heat shrink tubing, 3:1 ratio, standard sizes              | 2 m       | online retail |
 | Heat shrink large  | Heat shrink tubing, 2:1 ratio, 19 mm diameter              | 1 m       | online retail |
 | Hex spacer         | M2x12 + 3 male hex spacer                                  | 4         | comes with pi3hat |
