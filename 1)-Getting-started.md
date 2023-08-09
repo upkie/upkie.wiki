@@ -30,7 +30,7 @@ $ git clone https://github.com/tasts-robots/upkie.git
 $ cd upkie
 ```
 
-In the following instructions, we will run things from this directory.
+When installing the software, we will run everything from this directory.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
