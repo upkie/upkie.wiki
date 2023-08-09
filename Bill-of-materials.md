@@ -25,14 +25,14 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | Pi3hat             | mjbots pi3hat, r4.4b+                                      | 1         | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
 | Power dist         | mjbots power dist, r4.3b+                                  | 1         | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-3b) |
 | Qdd100             | mjbots qdd100 servo, beta 2+                               | 4         | [mjbots](https://mjbots.com/products/qdd100-beta-3) |
-| Raspi              | Raspberry Pi 4 Model B                                     | 1         | see [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
+| Raspi              | Raspberry Pi 4 Model B                                     | 1         | *c.f.* [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
 | Raspi heat sink    | Aluminum Heatsink, for rpi 4b+                             | 1         | online retail |
-| Terminator         | Resistor, 120 Ω, see [this note](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) | 2| online retail |
+| Terminator         | Resistor, 120 Ω, see [this note](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) | 2 | online retail |
 | Torso power cable  | male-female power cable, length: 30 cm                     | 3         | *c.f.* [[Cables]] |
 | Wheel              | RC 1:8 rubber tyre, see [RC wheels](#rc-wheels)            | 2         | online retail |
 | Wheel              | RC 1:8 rubber tyre, see [Wheels](#wheels)                  | 2         | online retail |
 | Wheel actuator     | moteus developer kit, r4.11+                               | 2         | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
-| Wheel hex coupler  | 17 mm Wheel Hex Coupler                                    | 2         | online retail |
+| Wheel hex coupler  | 17 mm Wheel Hex Coupler                                    | 2         | online retail [[1](https://www.amazon.com/Coupler-Wheel-Aluminum-Driver-Vehicle/dp/B07ZQJQM9V/ref=sr_1_1?crid=1CD7YM5JZXKSV&keywords=17+mm+hex+coupler&qid=1691581761&sprefix=17+mm+hex+couple%2Caps%2C144&sr=8-1)] |
 
 # Optional components
 
