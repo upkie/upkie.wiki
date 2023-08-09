@@ -2,15 +2,15 @@ Online retail links, written between brackets like [[1](#optional-components), [
 
 | Short name         | Part name and requirements                                 | Quantity  | Suppliers     |
 |--------------------|------------------------------------------------------------|-----------|---------------|
-| Battery            | RYOBI 18V compatible battery                               | 1         | online retail |
-| Battery connector  | XT90-S connector                                           | 1         | online retail |
+| Battery            | RYOBI 18V compatible battery                               | 1         | online retail [[1](https://www.amazon.fr/batterie-OnePlus-chargeur-rapide-RC18120-150/dp/B075LFR84B/)] |
+| Battery connector  | XT90-S connector                                           | 1         | online retail [[1](https://www.amazon.com/FLY-RC-Connector-Anti-Spark-Adapter/dp/B0893CGLP7/)] |
 | Battery spring     | Battery contact spring                                     | 2         | [Digi-Key](https://www.digikey.fr/en/products/detail/5205/36-5205-ND/2745874?itemSeq=376681212) |
-| Dc fan             | DC FAN 24V 1.8W 60x60x15mm                                 | 1         | online retail [[1](https://www.amazon.fr/Ventilateur-60x60x15mm-4dBA-Sunon-MF60152V11000UA99/dp/B07ZBS6W6Z/)] |
+| DC fan             | DC FAN 24V 1.8W 60x60x15mm                                 | 1         | online retail [[1](https://www.amazon.fr/Ventilateur-60x60x15mm-4dBA-Sunon-MF60152V11000UA99/dp/B07ZBS6W6Z/)] |
 | Heat shrink        | Heat shrink tubing, 3:1 ratio, standard sizes              | 2 m       | online retail |
 | Heat shrink large  | Heat shrink tubing, 2:1 ratio, 19 mm diameter              | 1 m       | online retail |
 | Hex spacer         | M2x12 + 3 male hex spacer                                  | 4         | comes with pi3hat |
 | Hex wrench         | 17 mm RC Hex Wrench                                        | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
-| Leg power cable    | Female-female power cable, length 400 mm                   | 4         | *c.f.* [[Cables]] |
+| Leg power cable    | Female-female power cable, length 400 mm                   | 4         | see [[Cables]] |
 | M2.5 inserts       | M2.5x4x4 heat set inserts, M2.5, OD 4 mm, length 4 mm      | 8         | online retail |
 | M2.5 screws        | M2x8 socket head screws, M2.5, length 8 mm                 | 10        | online retail |
 | M2.5x4 screws      | M2.5x4 screws, M2.5, length 4 mm                           | 4         | comes with pi3hat |
@@ -20,19 +20,18 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | M3x10 screws       | M3x10 socket head screws, M3, length 10 mm                 | 12        | online retail |
 | M3x12 screws       | M3x12 socket head screws, M3, length 12 mm                 | 8         | online retail |
 | M3x8 screws        | M3x8 socket head screws, M3, length 8 mm                   | 50        | online retail |
-| Micro-hdmi cable   | Any micro HDMI cable that works with your monitor          | 1         | online retail |
+| Micro HDMI cable   | Any micro HDMI cable that works with your monitor          | 1         | online retail [[1](https://www.raspberrypi.com/products/micro-hdmi-to-standard-hdmi-a-cable/)] |
 | MicroSD card       | microSDXC card, U3, V30, A2                                | 1         | online retail |
 | Pi3hat             | mjbots pi3hat, r4.4b+                                      | 1         | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
 | Power dist         | mjbots power dist, r4.3b+                                  | 1         | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-3b) |
 | Qdd100             | mjbots qdd100 servo, beta 2+                               | 4         | [mjbots](https://mjbots.com/products/qdd100-beta-3) |
-| Raspi              | Raspberry Pi 4 Model B                                     | 1         | *c.f.* [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
+| Raspi              | Raspberry Pi 4 Model B                                     | 1         | see [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
 | Raspi heat sink    | Aluminum Heatsink, for rpi 4b+                             | 1         | online retail |
 | Terminator         | Resistor, 120 Ω, see [this note](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) | 2 | online retail |
-| Torso power cable  | male-female power cable, length: 30 cm                     | 3         | *c.f.* [[Cables]] |
+| Torso power cable  | male-female power cable, length: 30 cm                     | 3         | see [[Cables]] |
 | Wheel              | RC 1:8 rubber tyre, see [RC wheels](#rc-wheels)            | 2         | online retail |
-| Wheel              | RC 1:8 rubber tyre, see [Wheels](#wheels)                  | 2         | online retail |
 | Wheel actuator     | moteus developer kit, r4.11+                               | 2         | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
-| Wheel hex coupler  | 17 mm Wheel Hex Coupler                                    | 2         | online retail [[1](https://www.amazon.com/Coupler-Wheel-Aluminum-Driver-Vehicle/dp/B07ZQJQM9V/ref=sr_1_1?crid=1CD7YM5JZXKSV&keywords=17+mm+hex+coupler&qid=1691581761&sprefix=17+mm+hex+couple%2Caps%2C144&sr=8-1)] |
+| Wheel hex coupler  | 17 mm Wheel Hex Coupler                                    | 2         | online retail [[1](https://www.amazon.com/Coupler-Wheel-Aluminum-Driver-Vehicle/dp/B07ZQJQM9V/)] |
 
 # Optional components
 
