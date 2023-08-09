@@ -1,4 +1,4 @@
-Online retail links, written as "[[1](#optional-components), [2](#optional-components)]", are only provided as examples for reference. These links may break in the future.
+Online retail links, written between brackets like [[1](#optional-components), [2](#optional-components)], are only provided as examples and for reference. These links may break in the future.
 
 | Short name         | Part name and requirements                                 | Quantity  | Suppliers     |
 |--------------------|------------------------------------------------------------|-----------|---------------|
