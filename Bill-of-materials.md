@@ -10,7 +10,7 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | Heat shrink large  | Heat shrink tubing, 2:1 ratio, 19 mm diameter              | 1 m       | online retail |
 | Hex spacer         | M2x12 + 3 male hex spacer                                  | 4         | comes with pi3hat |
 | Hex wrench         | 17 mm RC Hex Wrench                                        | 1         | [3D print](https://www.printables.com/model/59120-17mm-rc-hex-wrench/comments/151854) |
-| Leg power cable    | Female-female power cable, length 400 mm                   | 4         | |
+| Leg power cable    | Female-female power cable, length 400 mm                   | 4         | *c.f.* [[Cables]] |
 | M2.5 inserts       | M2.5x4x4 heat set inserts, M2.5, OD 4 mm, length 4 mm      | 8         | online retail |
 | M2.5 screws        | M2x8 socket head screws, M2.5, length 8 mm                 | 10        | online retail |
 | M2.5x4 screws      | M2.5x4 screws, M2.5, length 4 mm                           | 4         | comes with pi3hat |
@@ -20,7 +20,7 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | M3x10 screws       | M3x10 socket head screws, M3, length 10 mm                 | 12        | online retail |
 | M3x12 screws       | M3x12 socket head screws, M3, length 12 mm                 | 8         | online retail |
 | M3x8 screws        | M3x8 socket head screws, M3, length 8 mm                   | 50        | online retail |
-| Micro-hdmi cable   | Micro-HDMI cable, works with your monitor                  | 1 | 4     | online retail |
+| Micro-hdmi cable   | Any micro HDMI cable that works with your monitor          | 1         | online retail |
 | MicroSD card       | microSDXC card, U3, V30, A2                                | 1         | online retail |
 | Pi3hat             | mjbots pi3hat, r4.4b+                                      | 1         | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
 | Power dist         | mjbots power dist, r4.3b+                                  | 1         | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-3b) |
@@ -28,7 +28,7 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | Raspi              | Raspberry Pi 4 Model B                                     | 1         | see [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
 | Raspi heat sink    | Aluminum Heatsink, for rpi 4b+                             | 1         | online retail |
 | Terminator         | Resistor, 120 Ω, see [this note](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) | 2| online retail |
-| Torso power cable  | male-female power cable, length: 30 cm                     | 3         |
+| Torso power cable  | male-female power cable, length: 30 cm                     | 3         | *c.f.* [[Cables]] |
 | Wheel              | RC 1:8 rubber tyre, see [RC wheels](#rc-wheels)            | 2         | online retail |
 | Wheel              | RC 1:8 rubber tyre, see [Wheels](#wheels)                  | 2         | online retail |
 | Wheel actuator     | moteus developer kit, r4.11+                               | 2         | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
