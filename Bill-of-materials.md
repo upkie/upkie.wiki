@@ -1,4 +1,4 @@
-| Short name         | Part name and requirements                                 | Quantity  | Suppliers     |
+|: Short name         | Part name and requirements                                 | Quantity  | Suppliers     |
 |--------------------|------------------------------------------------------------|-----------|---------------|
 | Battery            | RYOBI 18V compatible battery                               | 1         | online retail |
 | Battery connector  | XT90-S connector                                           | 1         | online retail |
