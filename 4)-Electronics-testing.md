@@ -4,25 +4,25 @@ In this section, we will be testing the electronics in the setup [depicted](http
 
 In what follows, we will wire all the following components. In case of doubt you can always go back here for a complete map of the connections that should be in place:
 
-- One Raspberry Pi with a pi3hat installed on top of it, connected to:
+- **Raspberry Pi with a pi3hat**, connected to:
     - the power dist board by a short male-female power cable
-    - a qdd100 by a comms cable
-    - a qdd100 by a comms cable
+    - a hip qdd100 by a comms cable
+    - a hip qdd100 by a comms cable
     - (Optional: the power dist board by a comms cable)
-- One power dist board, connected to:
+- **Power dist board**, connected to:
     - the battery by an XT-90 power cable
     - the pi3hat by a short male-female power cable
-    - a qdd100 by a short male-female power cable
-    - a qdd100 by a short male-female power cable
+    - a hip qdd100 by a short male-female power cable
+    - a hip qdd100 by a short male-female power cable
     - (Optional: Connected to the pi3hat by a comms cable)
-- Two hip qdd100, each connected to:
+- **Hip qdd100's**, two of them, each connected to:
     - the power dist board by a power cable
     - the pi3hat by a comms cable
     - a knee qdd100 by power and comms cables (daisy chaining)
-- Two knee qdd100, each connected to:
+- **Knee qdd100's**, two of them, each connected to:
     - a hip qdd100 by power and comms cables (daisy chaining)
     - a wheel mj5208 by power and comms cables (daisy chaining)
-- Two wheel mj5208 in a moteus r4 dev kit, each connected to:
+- **Wheel moteus r4 dev kits**, two of them, each connected to:
     - a knee qdd100 by power and comms cables (daisy chaining)
 
 [Daisy chaining](https://en.wikipedia.org/wiki/Daisy_chain_(electrical_engineering)) is the wiring scheme used in both legs, in which hip, knee and wheel actuators are wired together in sequence. We use it both for power and comms, each leg having its own communication bus.
