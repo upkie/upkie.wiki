@@ -27,6 +27,11 @@ In what follows, we will wire all the following components. In case of doubt you
 - Two wheel mj5208 in a moteus r4 dev kit, each connected to:
     - a knee qdd100 by power and comms cables (daisy chaining)
 
+[Daisy chaining](https://en.wikipedia.org/wiki/Daisy_chain_(electrical_engineering)) is the wiring scheme used in both legs, in which hip, knee and wheel actuators are wired together in sequence. We use it both for power and comms, each leg having its own communication bus.
+
+More details on comms and power cables are listed in the [[Cables]] page.
+
+
 ## 4.1) Power up the power dist board
 
 1. Connect the power switch to the power dist board
