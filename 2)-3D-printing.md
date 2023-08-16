@@ -71,7 +71,7 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 | Battery stud left  | 1   | M3x5x4 | 1  | 1  |
 | Battery stud right | 1   | M3x5x4 | 1  | 1  |
 | Femur              | 2   | M3x5x4 | 4  | 8  |
-| Side plate         | 2   | M3x5x4 | 22 | 44 |
+| Side plate         | 2   | M3x5x4 | 26 | 52 |
 | Tibia              | 2   | M3x5x4 | 4  | 8  |
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
