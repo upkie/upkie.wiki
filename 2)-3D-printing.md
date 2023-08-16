@@ -18,19 +18,16 @@ Parts should be printed in PETG (which has better impact resistance than PLA) wi
 | Stiffener (bottom)            | 20% |
 | Stiffener (top)               | 20% |
 
-## 2.1) Torso
+## 2.1) Print all parts
 
-Print all torso parts from [3d\_printing/torso](https://github.com/tasts-robots/upkie/tree/main/3d_printing/torso).
+Print all parts from the [`upkie_parts`](https://github.com/tasts-robots/upkie_parts) repository:
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
-
-## 2.2) Legs
-
-Print all leg parts from [3d\_printing/legs/hollow](https://github.com/tasts-robots/upkie/tree/main/3d_printing/legs/hollow). (Optionally, if you don't mind hanging cables and prefer a lower print time, you can print [wooden leg](https://github.com/tasts-robots/upkie/tree/main/3d_printing/legs/wooden) parts instead.)
+1. Print torso parts from [`3d\_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso).
+2. Print leg parts from [`3d\_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs).
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
-## 2.3) Battery stud
+## 2.2) Battery stud
 
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/a8d59cb6-4b31-4a3c-853e-967b725392cd" height="150" align="right">
 
@@ -49,7 +46,7 @@ Note that the two halves of the battery stud are not symmetric.
 
 <sub>Ask questions about this step in the [Battery stud assembly](https://github.com/tasts-robots/upkie/discussions/91) discussion thread.</sub>
 
-## 2.4) Heat-set inserts
+## 2.3) Heat-set inserts
 
 Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) if it is your first time with heat-set inserts. Once you're ready, proceed to insert them into the following parts:
 
