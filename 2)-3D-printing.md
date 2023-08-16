@@ -22,8 +22,8 @@ Parts should be printed in PETG (which has better impact resistance than PLA) wi
 
 Print all parts from the [`upkie_parts`](https://github.com/tasts-robots/upkie_parts) repository:
 
-1. Print torso parts from [`3d\_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso).
-2. Print leg parts from [`3d\_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs).
+1. Print torso parts from [`3d_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso).
+2. Print leg parts from [`3d_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs).
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
