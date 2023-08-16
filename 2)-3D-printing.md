@@ -18,12 +18,28 @@ Parts should be printed in PETG (which has better impact resistance than PLA) wi
 | Stiffener (bottom)            | 20% |
 | Stiffener (top)               | 20% |
 
-## 2.1) Print all parts
+## 2.1) 3D printed parts
 
 Print all parts from the [`upkie_parts`](https://github.com/tasts-robots/upkie_parts) repository:
 
-1. Print torso parts from [`3d_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso).
-2. Print leg parts from [`3d_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs).
+1. Print torso parts from [`3d_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso):
+    - Back covers: 1x
+    - Back plates: 1x
+    - Battery shore plug: 1x
+    - Battery stud: 1x
+    - Bottom plate: 1x
+    - Face plate: 1x
+    - Head plate: 1x
+    - Side plate: 2x
+    - Stiffener bottom: 1x
+    - Stiffener top: 1x
+2. Print leg parts from [`3d_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs):
+    - Ankle: 2x
+    - Femur: 2x
+    - Horn: 4x
+    - Knee: 2x
+    - Tibia: 2x
+    - Wheel_hub: 2x
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
