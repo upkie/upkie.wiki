@@ -1,10 +1,8 @@
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
+
 In this section, we will be testing the electronics in the setup [depicted](https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9) to the right.
 
-## 4.0) Wiring sneak peek 
-
 In what follows, we will wire all the following components. In case of doubt you can always go back here for a complete map of the connections that should be in place:
-
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
 
 - One Raspberry Pi with a pi3hat installed on top of it, connected to:
     - the power dist board by a short male-female power cable
@@ -30,7 +28,6 @@ In what follows, we will wire all the following components. In case of doubt you
 [Daisy chaining](https://en.wikipedia.org/wiki/Daisy_chain_(electrical_engineering)) is the wiring scheme used in both legs, in which hip, knee and wheel actuators are wired together in sequence. We use it both for power and comms, each leg having its own communication bus.
 
 More details on comms and power cables are listed in the [[Cables]] page.
-
 
 ## 4.1) Power up the power dist board
 
@@ -61,7 +58,9 @@ Use ``tview`` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHC
 1. Connect it to your computer via USB
 2. Go to the configuration tab
 3. Set ``id.id`` to the desired value (this will write a ``conf set`` command in the console)
-4. Execute the command ``conf write`` in the console to save changes
+4. Close ``tview`` and restart it with the new ID, *e.g.* ``tview -t X``
+5. Check that the console contains a list of configuration parameters (if it is empty, there is a communication issue)
+6. Execute the command ``conf write`` in the console to save the new ID permanently
 
 Configure your qdd100 and mj25208 actuators as follows:
 
