@@ -68,11 +68,14 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 
 | Part               | Qty | Insert type (screw x OD x depth) | Number of inserts / part | Total num. of inserts |
 |--------------------|-----|----------------------------------|--------------------------|-----------------------|
-| Battery stud left  | 1   | M3x5x4 | 1  | 1  |
-| Battery stud right | 1   | M3x5x4 | 1  | 1  |
-| Femur              | 2   | M3x5x4 | 4  | 8  |
-| Side plate         | 2   | M3x5x4 | 26 | 52 |
-| Tibia              | 2   | M3x5x4 | 4  | 8  |
+| Battery stud left  | 1   | M3x5x4   | 1  | 1  |
+| Battery stud right | 1   | M3x5x4   | 1  | 1  |
+| Back covers        | 2   | M2.5x4x4 | 5  | 10 |
+| Bottom plate       | 1   | M2.5x4x4 | 4  | 1  |
+| Femur              | 2   | M3x5x4   | 4  | 8  |
+| Head plate         | 1   | M2.5x4x4 | 4  | 4  |
+| Side plate         | 2   | M3x5x4   | 26 | 52 |
+| Tibia              | 2   | M3x5x4   | 4  | 8  |
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
