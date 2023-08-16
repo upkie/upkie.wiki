@@ -53,12 +53,13 @@ Note that the two halves of the battery stud are not symmetric.
 
 Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) if it is your first time with heat-set inserts. Once you're ready, proceed to insert them into the following parts:
 
-| Part               | Insert type (screw x OD x depth) | Number of inserts |
-|--------------------|----------------------------------|-------------------|
-| Battery stud left  | M3x5x4 | 1 |
-| Battery stud right | M3x5x4 | 1 |
-| Tibia | M3x5x4 | 4 |
-| Femur | M3x5x4 | 4 |
+| Part               | Qty | Insert type (screw x OD x depth) | Number of inserts / part | Total num. of inserts |
+|--------------------|-----|----------------------------------|--------------------------|-----------------------|
+| Battery stud left  | 1   | M3x5x4 | 1  | 1  |
+| Battery stud right | 1   | M3x5x4 | 1  | 1  |
+| Femur              | 2   | M3x5x4 | 4  | 8  |
+| Side plate         | 2   | M3x5x4 | 22 | 44 |
+| Tibia              | 2   | M3x5x4 | 4  | 8  |
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
