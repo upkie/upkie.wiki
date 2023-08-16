@@ -1,3 +1,32 @@
+In this section, we will be testing the electronics in the setup [depicted](https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9) to the right.
+
+## 4.0) Wiring sneak peek 
+
+In what follows, we will wire all the following components. In case of doubt you can always go back here for a complete map of the connections that should be in place:
+
+<img src="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
+
+- One Raspberry Pi with a pi3hat installed on top of it, connected to:
+    - the power dist board by a short male-female power cable
+    - a qdd100 by a comms cable
+    - a qdd100 by a comms cable
+    - (Optional: the power dist board by a comms cable)
+- One power dist board, connected to:
+    - the battery by an XT-90 power cable
+    - the pi3hat by a short male-female power cable
+    - a qdd100 by a short male-female power cable
+    - a qdd100 by a short male-female power cable
+    - (Optional: Connected to the pi3hat by a comms cable)
+- Two hip qdd100, each connected to:
+    - the power dist board by a power cable
+    - the pi3hat by a comms cable
+    - a knee qdd100 by power and comms cables (daisy chaining)
+- Two knee qdd100, each connected to:
+    - a hip qdd100 by power and comms cables (daisy chaining)
+    - a wheel mj5208 by power and comms cables (daisy chaining)
+- Two wheel mj5208 in a moteus r4 dev kit, each connected to:
+    - a knee qdd100 by power and comms cables (daisy chaining)
+
 ## 4.1) Power up the power dist board
 
 1. Connect the power switch to the power dist board
@@ -13,7 +42,7 @@ If everything went right, a red LED should turn on on the power dist board.
 
 1. Insert the pi3hat on top of the Raspberry Pi and screw it using the 4 nuts, screws and hex spaces distributed with the pi3hat
 2. Power off the system (never connect or disconnect power cables when the system is powered)
-3. Connect the pi3hat to the power dist board using a male-femal XT30 cable
+3. Connect the pi3hat to the power dist board using a male-female XT30 cable
 4. Power on the power dist board
 
 If everything went right, red LEDs should turn on on both the pi3hat and power dist board.
