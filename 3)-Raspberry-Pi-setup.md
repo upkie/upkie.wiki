@@ -1,7 +1,8 @@
 The prerequisites for this stage are:
 
-- Raspberry Pi from the [[Bill of materials]]
+- Internet connection on a Wireless LAN
 - microSD card from the [[Bill of materials]]
+- Raspberry Pi from the [[Bill of materials]]
 
 ## 3.1) Write OS image to the microSD card
 
