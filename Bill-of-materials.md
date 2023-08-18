@@ -4,7 +4,7 @@ Online retail links, written between brackets like [[1](#optional-components), [
 |--------------------|------------------------------------------------------------|-----------|---------------|
 | 3D printer         | FDM 3D printer such as a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-3d-printer-3/) | 1 | your preference |
 | Battery            | RYOBI 18V compatible battery                               | 1         | online retail [[1](https://www.amazon.fr/batterie-OnePlus-chargeur-rapide-RC18120-150/dp/B075LFR84B/)] |
-| Battery connector  | XT90-S connector                                           | 1         | online retail [[1](https://www.amazon.com/FLY-RC-Connector-Anti-Spark-Adapter/dp/B0893CGLP7/)] |
+| XT-90S connector   | XT90-S connector                                           | 1         | online retail [[1](https://www.amazon.com/FLY-RC-Connector-Anti-Spark-Adapter/dp/B0893CGLP7/)] |
 | Battery spring     | Battery contact spring                                     | 2         | [Digi-Key](https://www.digikey.fr/en/products/detail/5205/36-5205-ND/2745874?itemSeq=376681212) |
 | DC fan             | DC FAN 24V 1.8W 60x60x15mm                                 | 1         | online retail [[1](https://www.amazon.fr/Ventilateur-60x60x15mm-4dBA-Sunon-MF60152V11000UA99/dp/B07ZBS6W6Z/)] |
 | Heat shrink        | Heat shrink tubing, 3:1 ratio, standard sizes              | 2 m       | online retail |
