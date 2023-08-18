@@ -37,7 +37,9 @@ We are going to test the electronics on a table as [depicted](https://github.com
 
 [Daisy chaining](https://en.wikipedia.org/wiki/Daisy_chain_(electrical_engineering)) is the wiring scheme used in both legs, in which hip, knee and wheel actuators are wired together in sequence. We use it both for power and comms, each leg having its own communication bus. More details on comms and power cables are listed in the [[Cables]] page.
 
-## 4.1) Power up the power dist board
+<sub>Ask questions about this step in [Electronics discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics).</sub>
+
+## 4.2) Power up the power dist board
 
 1. Connect the power switch to the power dist board
 2. Connect the XT90-S connector from the battery stud to the power dist board
@@ -48,7 +50,7 @@ If everything went right, a red LED should turn on on the power dist board.
 
 <sub>Ask questions about this step in [Electronics discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics).</sub>
 
-## 4.2) Power up the Raspberry Pi and pi3hat
+## 4.3) Power up the Raspberry Pi and pi3hat
 
 1. Insert the pi3hat on top of the Raspberry Pi and screw it using the 4 nuts, screws and hex spaces distributed with the pi3hat
 2. Power off the system (never connect or disconnect power cables when the system is powered)
@@ -59,7 +61,7 @@ If everything went right, red LEDs should turn on on both the pi3hat and power d
 
 <sub>Ask questions about this step in [Electronics discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics).</sub>
 
-## 4.3) Configure each servo
+## 4.4) Configure each servo
 
 Use ``tview`` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (``id.id``) of each servo. To configure one servo:
 
@@ -83,7 +85,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 <sub>Ask questions about this step in [Electronics discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics).</sub>
 
-## 4.4) Connect and test the left hip
+## 4.5) Connect and test the left hip
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect the left hip servo to the power dist board (power) and JC1 connector on the pi3hat (comms)
@@ -94,7 +96,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 <sub>Ask questions about this step in [Electronics discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics).</sub>
 
-## 4.5) Terminators
+## 4.6) Terminators
 
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/82ea14ee-3759-4709-b55f-8db2e6ee96fb" height="150" align="right">
 
@@ -106,7 +108,7 @@ Terminators ensure communications don't get jumbled. We need them because of our
 
 <sub>Ask questions about this step in [Electronics discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics).</sub>
 
-## 4.6) Connect and test all servos
+## 4.7) Connect and test all servos
 
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/cfc1a5e0-96fb-4c87-9c0f-2b3fb5b2b61c" height="150" align="right">
 
