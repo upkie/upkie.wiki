@@ -1,6 +1,8 @@
 The prerequisites for this stage are:
 
 - 3D printer from the [[Bill of materials]]
+- Power cables from [[Cables]]
+- Screw drivers from the [[Bill of materials]]
 
 ## 2.1) Slice 3D printing projects
 
