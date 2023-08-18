@@ -29,6 +29,7 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | Raspi heat sink    | Aluminum Heatsink, for rpi 4b+                             | 1         | online retail |
 | Terminator         | Resistor, 120 Ω, see [this note](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) | 2 | online retail |
 | Torso power cable  | Male-female power cable, length: 30 cm                     | 3         | see [[Cables]] |
+| USB gamepad        | USB gaming controller (or Bluetooth: [instructions](https://hackaday.io/project/185729/log/213395-locomotion-with-a-ps4-controller))   | 1         | online retail [[1](https://www.amazon.com/Logitech-Wireless-Nano-Receiver-Controller-Vibration/dp/B0041RR0TW/)] |
 | Wheel              | RC 1:8 rubber tyre, see [RC wheels](#rc-wheels)            | 2         | online retail |
 | Wheel actuator     | moteus developer kit, r4.11+                               | 2         | [mjbots](https://mjbots.com/products/moteus-r4-11-developer-kit) |
 | Wheel hex coupler  | 17 mm Wheel Hex Coupler                                    | 2         | online retail [[1](https://www.amazon.com/Coupler-Wheel-Aluminum-Driver-Vehicle/dp/B07ZQJQM9V/)] |
