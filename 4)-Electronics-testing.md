@@ -1,8 +1,18 @@
+The prerequisites for this stage are:
+
+- comms cables from [[Cables]]
+- mj5208 dev kits (2×) from the [[Bill of materials]]
+- pi3hat from the [[Bill of materials]]
+- power cables from [[Cables]]
+- power dist board from the [[Bill of materials]]
+- qdd100's (4×) from the [[Bill of materials]]
+- Raspberry Pi from the [[Bill of materials]]
+
+## 4.1) Prepare the test table
+
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
 
-In this section, we will be testing the electronics in the setup [depicted](https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9) to the right.
-
-In what follows, we will wire all the following components. In case of doubt you can always go back here for a complete map of the connections that should be in place:
+We are going to test the electronics on a table as [depicted](https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9) to the right. We will connect the components as follows. In case of doubt, you can always go back here for a complete map of the connections:
 
 - **Raspberry Pi with a pi3hat**, connected to:
     - the power dist board by a short male-female power cable
@@ -25,9 +35,7 @@ In what follows, we will wire all the following components. In case of doubt you
 - **Wheel moteus r4 dev kits**, two of them, each connected to:
     - a knee qdd100 by power and comms cables (daisy chaining)
 
-[Daisy chaining](https://en.wikipedia.org/wiki/Daisy_chain_(electrical_engineering)) is the wiring scheme used in both legs, in which hip, knee and wheel actuators are wired together in sequence. We use it both for power and comms, each leg having its own communication bus.
-
-More details on comms and power cables are listed in the [[Cables]] page.
+[Daisy chaining](https://en.wikipedia.org/wiki/Daisy_chain_(electrical_engineering)) is the wiring scheme used in both legs, in which hip, knee and wheel actuators are wired together in sequence. We use it both for power and comms, each leg having its own communication bus. More details on comms and power cables are listed in the [[Cables]] page.
 
 ## 4.1) Power up the power dist board
 
