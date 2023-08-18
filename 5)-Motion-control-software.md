@@ -1,13 +1,18 @@
-## 5.1) Make sure you cloned the main repository
+At this stage, make sure you have all the following items from the previous steps:
 
-Recalling step 1.4) from [[1) Getting started]], you should already have cloned the main ``upkie`` repository:
+- Local copy of the main ``upkie`` repository from [[1) Getting started]]
+- Electronics setup from [[4) Electronics testing]]
+- USB controller from the [[Bill of materials]]
+
+## 5.1) Go to the main repository
+
+Change directory to your local copy of the ``upkie`` repository:
 
 ```console
-$ git clone https://github.com/tasts-robots/upkie.git
 $ cd upkie
 ```
 
-In the following instructions, we will run things from this directory.
+In the following instructions, we will run everything from this directory.
 
 <sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
 
@@ -43,7 +48,7 @@ Check that the output lines are only ``OK`` or ``AOK``.
 
 <sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
 
-## 5.4) Build wheel balancer
+## 5.4) Build the wheel balancer
 
 In your local copy of ``upkie``, build Raspberry Pi targets by:
 
@@ -63,12 +68,35 @@ Connect to the robot's Wi-Fi network, then from the ``upkie`` directory run:
 $ make upload
 ```
 
-Now SSH to the robot and start the pi3hat spine:
+This will create a remote directory (also named ``upkie``) on the Raspberry Pi with a copy of all the build files necessary to run the spine and balancer on the robot.
+
+<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+
+## 5.6) Connect the USB controller
+
+Make sure the USB controller is connected to the Raspberry Pi. The controller has two functions:
+
+1. Communicate commands to the robot, for instance using the joysticks to move around.
+2. *Emergency stop:* pressing the right button (red button :red_circle: on an Xbox controller) shuts down all motors immediately.
+
+Always keep the emergency stop around when you run a new agent on the robot, and don't hesitate to press it if the beast misbehaves :wink: 
+
+<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+
+## 5.7) Start the pi3hat spine
+
+Connect via SSH to the robot and start the pi3hat spine:
 
 ```console
 pi@upkie:~$ cd upkie
 pi@upkie:upkie$ make run_pi3hat_spine
 ```
+
+The spine is a fast program in charge of two-way communications between your agent's code (for us it will be the wheel balancer here) and the robot's actuators.
+
+<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+
+## 5.8) Run the wheel balancer
 
 Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the wheel balancer:
 
