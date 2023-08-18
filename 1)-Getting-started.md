@@ -36,4 +36,4 @@ When installing the software, we will run everything from this directory.
 
 ---
 
-**Next: [[2) 3D printing]]**
+**Next step: [[2) 3D printing]]**

@@ -1,45 +1,55 @@
-3D printing project (3MF) files are provided for each part. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/).
+At this stage, we will need:
 
-Parts should be printed in PETG (which has better impact resistance than PLA) with a 0.2 mm layer height. Infill varies from 15% to 30%, but most of these values are guesstimates that don't come from observing parts breaking after robot falls. The only exception to this is the wheel hub, where there is an explicit infill modifier on the hex coupler connector.
+- 3D printer from the [[Bill of materials]]
 
-| Part name                     | Infill |
-|-------------------------------|--------|
-| Back cover (bottom)           | 20% |
-| Back cover (top)              | 20% |
-| Back plate (bottom)           | 60% |
-| Back plate (top)              | 60% |
-| Battery shore plug (optional) | 40% |
-| Battery stud (left)           | 30% |
-| Battery stud (right)          | 30% |
-| Bottom plate                  | 40% |
-| Face plate                    | 60% |
+## 2.1) Slice 3D printing projects
+
+3D printing project (3MF) files are provided for each part in the [`upkie_parts`](https://github.com/tasts-robots/upkie_parts) repository. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/). If you have a different 3D printer, you can also import STL mesh files in the ``upkie_parts`` repository and apply the settings described below.
+
+Parts are designed to be printed in PETG (which has better impact resistance than PLA) with a 0.2 mm layer height. Infill varies from 15% to 30%, but most of these values are guesstimates that don't come from observing parts breaking after robot falls. The only exception to this is the wheel hub, where there is an explicit infill modifier on the hex coupler connector.
+
+| Part name                     | Infill          |
+|-------------------------------|-----------------|
+| Back cover (bottom)           | 20%             |
+| Back cover (top)              | 20%             |
+| Back plate (bottom)           | 60%             |
+| Back plate (top)              | 60%             |
+| Battery shore plug (optional) | 40%             |
+| Battery stud (left)           | 30%             |
+| Battery stud (right)          | 30%             |
+| Bottom plate                  | 40%             |
+| Face plate                    | 60%             |
 | Head plate                    | 40%, cones 100% |
-| Side plate                    | 60% |
-| Stiffener (bottom)            | 20% |
-| Stiffener (top)               | 20% |
+| Side plate                    | 60%             |
+| Stiffener (bottom)            | 20%             |
+| Stiffener (top)               | 20%             |
 
-## 2.1) 3D printed parts
+Slice each part with the proper settings.
 
-Print all parts from the [`upkie_parts`](https://github.com/tasts-robots/upkie_parts) repository:
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
-1. Print torso parts from [`3d_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso):
-    - Back covers: 1x
-    - Back plates: 1x
-    - Battery shore plug: 1x
-    - Battery stud: 1x
-    - Bottom plate: 1x
-    - Face plate: 1x
-    - Head plate: 1x
-    - Side plate: 2x
-    - Stiffener bottom: 1x
-    - Stiffener top: 1x
-2. Print leg parts from [`3d_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs):
-    - Ankle: 2x
-    - Femur: 2x
-    - Horn: 4x
-    - Knee: 2x
-    - Tibia: 2x
-    - Wheel_hub: 2x
+## 2.2) Print 3D printed parts
+
+Print all the parts sliced in the previous step. In total, you should print:
+
+1. Torso parts from [`3d_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso):
+    - Back covers: 1×
+    - Back plates: 1×
+    - Battery shore plug: 1×
+    - Battery stud: 1×
+    - Bottom plate: 1×
+    - Face plate: 1×
+    - Head plate: 1×
+    - Side plate: 2×
+    - Stiffener bottom: 1×
+    - Stiffener top: 1×
+2. Leg parts from [`3d_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs):
+    - Ankle: 2×
+    - Femur: 2×
+    - Horn: 4×
+    - Knee: 2×
+    - Tibia: 2×
+    - Wheel hub: 2×
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
