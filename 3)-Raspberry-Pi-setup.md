@@ -1,4 +1,4 @@
-## Prerequisites
+The prerequisites for this stage are:
 
 - Raspberry Pi from the [[Bill of materials]]
 - microSD card from the [[Bill of materials]]
