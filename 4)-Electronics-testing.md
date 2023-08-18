@@ -8,7 +8,7 @@ The prerequisites for this stage are:
 - qdd100's (4×) from the [[Bill of materials]]
 - Raspberry Pi from the [[Bill of materials]]
 
-## 4.1) Prepare the test table
+## 4.1) Prepare the testing table
 
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
 
