@@ -1,3 +1,8 @@
+At this stage, we will need the following items from the previous steps:
+
+- Raspberry Pi from the [[Bill of materials]]
+- microSD card from the [[Bill of materials]]
+
 ## 3.1) Write OS image to the microSD card
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
