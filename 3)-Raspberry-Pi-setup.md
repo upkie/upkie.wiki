@@ -1,4 +1,4 @@
-At this stage, we will need the following items from the previous steps:
+## Prerequisites
 
 - Raspberry Pi from the [[Bill of materials]]
 - microSD card from the [[Bill of materials]]
