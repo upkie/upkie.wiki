@@ -10,13 +10,13 @@ Pay extra care to the last point. If the head is mounted the opposite way, you w
 
 - Optionally, 3D print the [handle](3d_printing/extras/handle_v1.3mf) and screw it to the head plate using four M3x8 screws (this can always be done at any later stage).
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.2) Buttocks plate
 
 Screw the power dist board to the buttocks plate using four M2.5x6 screws.
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.3) Face plate
 
@@ -28,7 +28,7 @@ Screw the battery connector to the face plate using six M3x8 screws.
 
 The face plate is symmetric, but once the battery connector is attached to it the resulting assembly is not symmetric any more. The "tip" of the battery connector should point to the left side of the robot, that is, the battery connector is slightly offset to the left of the face plate. We will come back to this when assembling all plates together in the following steps.
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.4) Assemble the face, buttocks and side plates
 
@@ -40,7 +40,7 @@ To assemble the torso, it is best to orient oneself with respect to the face pla
 - Make sure the XT90 side of the power dist board is to the left of the robot (see the figures from this step and from the face-plate step)
 - Screw the left and right plates to the face and buttocks plates using M3x8 screws
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.5) Assemble the head plate
 
@@ -59,7 +59,7 @@ The orientation of the head plate is important for both hardware (cable lengths 
 - Screw the two internal covers using the ten M2.5 screws
 - Plug the battery to the connector, it should make a satisfying click
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.4) Leg assembly
 
@@ -115,7 +115,7 @@ The orientation of the head plate is important for both hardware (cable lengths 
             - it thats the case, need to remove the wheelhub (push/gently hammer from the other side)
     - use the 17 mm wrench to screw the hexagon
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.5) Final assembly
 
@@ -126,7 +126,7 @@ The orientation of the head plate is important for both hardware (cable lengths 
 3. Connect the left qdd100 to the power dist board using a torso power cable
 4. Connect the right qdd100 to the power dist board using a torso power cable
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.6) Calibrate servos
 
@@ -144,7 +144,7 @@ pi@upkie:upkie$ sudo ./hard_rezero
 
 Once the "hard" calibration is done, we don't need to run it every time the robot is powered up. Rather, we will run a "soft" rezero via ``sudo upkie_tool rezero``. The soft variant only requires the robot to be vaguely upright (precisely: hip and knee joints within 60 degrees of the true zero). This is because qdd100 actuators have a motor-side encoder behind behind 6x planetary gears.
 
-<sub>Ask questions about this step in [Assembly discussions](https://github.com/tasts-robots/upkie/discussions/categories/assembly).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 # 6.7) Unleash the beast!
 
@@ -173,4 +173,6 @@ pi@upkie:upkie$ make run_wheel_balancer
 
 If everything is working well, the robot wheels should accelerate forward when the you make it lean forward (in the air). Check that they seem to spin in the right direction. If so, put the robot on the ground. Check that it balances alright. Release its handle and let it balance in place.
 
-If everything went well, :tada:
+---
+
+If everything went well, :tada:!

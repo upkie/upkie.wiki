@@ -14,7 +14,7 @@ $ cd upkie
 
 In the following instructions, we will run everything from this directory.
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.2) Install robot scripts
 
@@ -33,7 +33,7 @@ pi@upkie:~$ sudo mv tools/stop_servos /usr/local/bin/
 pi@upkie:~$ sudo mv tools/upkie_tool /usr/local/bin/
 ```
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.3) Configure servo limits
 
@@ -46,7 +46,7 @@ pi@upkie:tools$ python python configure_servos.py
 
 Check that the output lines are only ``OK`` or ``AOK``.
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.4) Build the wheel balancer
 
@@ -58,7 +58,7 @@ $ make build
 
 Running this for the first time requires an Internet connection.
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.5) Upload and run the wheel balancer
 
@@ -70,7 +70,7 @@ $ make upload
 
 This will create a remote directory (also named ``upkie``) on the Raspberry Pi with a copy of all the build files necessary to run the spine and balancer on the robot.
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.6) Connect the USB controller
 
@@ -81,7 +81,7 @@ Make sure the USB controller is connected to the Raspberry Pi. The controller ha
 
 Always keep the emergency stop around when you run a new agent on the robot, and don't hesitate to press it if the beast misbehaves :wink: 
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.7) Start the pi3hat spine
 
@@ -94,7 +94,7 @@ pi@upkie:upkie$ make run_pi3hat_spine
 
 The spine is a fast program in charge of two-way communications between your agent's code (for us it will be the wheel balancer here) and the robot's actuators.
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.8) Run the wheel balancer
 
@@ -106,7 +106,7 @@ pi@upkie:upkie$ make run_wheel_balancer
 
 Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.
 
-<sub>Ask questions about this step in [discussions](https://github.com/tasts-robots/upkie/discussions).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ---
 
