@@ -1,4 +1,4 @@
-At this stage, we will need:
+The prerequisites for this stage are:
 
 - 3D printer from the [[Bill of materials]]
 
