@@ -1,4 +1,4 @@
-At this stage, make sure you have all the following items from the previous steps:
+The prerequisites for this stage are:
 
 - Local copy of the main ``upkie`` repository from [[1) Getting started]]
 - Electronics setup from [[4) Electronics testing]]
