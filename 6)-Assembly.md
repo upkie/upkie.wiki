@@ -1,3 +1,21 @@
+The prerequisites for this stage are:
+
+- ankles (2×) from [[2) 3D printing]]
+- Cable sleeves + heatshrink wrap (6×)
+- Comms cables (7×) from [[Cables]]
+- femurs (2×) from [[2) 3D printing]]
+- horns (4×) from [[2) 3D printing]]
+- knees (2×) from [[2) 3D printing]]
+- M3x8 screws (50×)
+- moteus dev kits (2×) configured in [[4) Electronics testing]]
+- pi3hat tested in [[4) Electronics testing]]
+- Power cables (6×) from [[Cables]]
+- power dist board tested in [[4) Electronics testing]]
+- qdd100's (4×) for knees and hips configured in [[4) Electronics testing]]
+- Raspberry Pi (1×) configured in [[3) Raspberry Pi setup]] and tested in [[4) Electronics testing]]
+- tibias (2×) from [[2) 3D printing]]
+- wheel hub (2×) from [[2) 3D printing]]
+
 ## 6.1) Head plate
 
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/029f02eb-0b77-4c1c-9b17-b7082dd91d74" height="150" align="right">
@@ -61,21 +79,13 @@ The orientation of the head plate is important for both hardware (cable lengths 
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
-## 6.4) Leg assembly
+## 6.4) Assemble the ankles
 
-- Parts list
-    - Tibia (has all 4 screw inserts on the same side)
-    - Femur (has 2 screw inserts on each side)
-    - Wheelhub
-    - ankle joint
-    - knee joint (T and rounded parts)
-    - hip joint (T and rounded parts)
-    - 2 x large moteus motors (knee and hip)
-    - 1 x small moteus motor from devkit (ankle) 
-    - 2 x data cable
-    - 2 x power cable
-    - cable sleeve + heatshrink wrap
-    - m3x8 screws
+This sub-assembly is not fully documented yet. You can probably figure it out yourself. Don't hesitate to [ask questions](https://github.com/tasts-robots/upkie/discussions).
+
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+
+## 6.5) Leg assembly
 
 - Prepare the wheel
     - remove the small moteus motor from its black devkit frame using allen screwdriver
