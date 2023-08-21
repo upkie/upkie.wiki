@@ -14,7 +14,9 @@ The prerequisites for this stage are:
 - qdd100's (4×) for knees and hips configured in [[4) Electronics testing]]
 - Raspberry Pi (1×) configured in [[3) Raspberry Pi setup]] and tested in [[4) Electronics testing]]
 - tibias (2×) from [[2) 3D printing]]
-- wheel hub (2×) from [[2) 3D printing]]
+- wheel hex couplers (2×) from the [[Bill of materials]]
+- wheel hubs (2×) from [[2) 3D printing]]
+- wheels (2×) from the [[Bill of materials]]
 
 ## 6.1) Head plate
 
@@ -87,44 +89,43 @@ Follow these steps for each ankle:
     - Do not disassemble the mj5208 or the moteus from the bracket.
 2. Screw the mj5208 motor to the wheel hub
     - On the motor, need to use the 3 "external" screws (triangle-patttern) and not the 2 "internal" screw holes opposite the center
-3. Start screwing on the wheel hub (may need to go through the plastic a bit to carve the thread)
+3. Screw the "ankle" 3D printed part to the devkit bracket
+    - PCB should fit inside
+4. Insert the hub side of the wheel hex coupler on the top cylinder of the wheel hub
+    - May need to go through the plastic a bit to carve the thread
     - If too much plastic inside the hole (3D printed) then need to use a smaller screwdriver to remove any blocking plastic
     - Afterwards, use the screw to carve the thread, may need to put some force
     - May need to unscrew/screw again to be sure the motor and the wheel hub are the closest possible (smallest gap possible, same for each screw so that motor and wheel hub are aligned)
-4. Screw the "ankle" 3D printed part to the devkit bracket
-    - PCB should fit inside
+5. Insert the pin in the tiny hole to lock these two parts together
+6. Insert the wheel hub inside the wheel
+    - This part is tricky: carefully align the hexagonal shape of the coupler matches the hexagonal hole inside the wheel rims
+    - If both are aligned, it clicks and the wheel hub is entirely inside the tyre
+    - Otherwise the hub will protrude a bit on the other side: it this happens, remove the wheel hub by pushing gently (or carefully hammering) from the other side
+7. Use the 17 mm hex wrench to screw the last bit of the wheel hex coupler, locking the wheel to the wheel hub
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.5) Leg assembly
 
-- Prepare the tibia and femur
-    - put Com and Power cables inside a cable sleeve (2 times)
-        - snake motion seems easier/more satisfying :-)
-        - cut about 3-4 cm of heatshrink wrap (2 times per cable set), put them at the end of the cable, maybe a few centimeters before the connectors and heat them
-            - be careful not to heat the cable sleeve (may melt)
-        - put some removeable tape on one end of each cable set
-    - screw the tibia to the ankle
-    - insert the cables inside the tibia/femur
-        - use the hole in the middle to insert
-        - use some removeable tape to bind the connectors and the heatshrinked wrap, make a pointed "nose" to help insert the cables
-    - connect the tibia's connectors to the motor of the wheel
-    - attach the hip motor to the T attachement
-        - insert the femur with its cable inside the T attachement
-        - connect the connectors to the motor (let some slack so that the motor can turn)
-    - attach the knee motor to the T attachement
-        - use the three small holes on the motor (not the 3 bigger ones)
-    - attach the rounded red attachement to the other side of the motor
-    - insert the tibia inside the rounded red attachement
-        - screw it
-        - attach the cables (data then power) to the motor
-- Finalize the wheel
-    - remove the red hexagon from the wheel hub
-    - put the small metal cylinder/lock inside the (red) hexagon of the wheel hub until its entirely inside
-    - insert the wheel hub inside the tire, carefully aligning the heaxagon on both the wheel hub and the tire
-        - if all aligned, it clicks and the wheel hub is entirely inside the tire, otherwise it's produting a bit
-            - it thats the case, need to remove the wheel hub (push/gently hammer from the other side)
-    - use the 17 mm wrench to screw the hexagon
+1. Insert comms and power cables inside a cable sleeve (2 times)
+    - snake motion seems easier/more satisfying :-)
+    - cut about 3-4 cm of heatshrink wrap (2 times per cable set), put them at the end of the cable, maybe a few centimeters before the connectors and heat them
+        - be careful not to heat the cable sleeve (may melt)
+    - put some removeable tape on one end of each cable set
+2. Screw the tibia to the ankle
+3. Insert the cables inside the tibia/femur
+    - use the hole in the middle to insert
+    - use some removeable tape to bind the connectors and the heatshrinked wrap, make a pointed "nose" to help insert the cables
+4. Connect the tibia's connectors to the motor of the wheel
+5. Attach the hip motor to the T attachement
+    - insert the femur with its cable inside the T attachement
+    - connect the connectors to the motor (let some slack so that the motor can turn)
+6. Attach the knee motor to the T attachement
+    - use the three small holes on the motor (not the 3 bigger ones)
+7. Attach the rounded red attachement to the other side of the motor
+8. Insert the tibia inside the rounded red attachement
+    - screw it
+    - attach the cables (data then power) to the motor
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
