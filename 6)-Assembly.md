@@ -7,7 +7,7 @@ The prerequisites for this stage are:
 - horns (4×) from [[2) 3D printing]]
 - knees (2×) from [[2) 3D printing]]
 - M3x8 screws (50×)
-- moteus dev kits (2×) configured in [[4) Electronics testing]]
+- moteus developer kits (2×) configured in [[4) Electronics testing]]
 - pi3hat tested in [[4) Electronics testing]]
 - Power cables (6×) from [[Cables]]
 - power dist board tested in [[4) Electronics testing]]
@@ -81,22 +81,23 @@ The orientation of the head plate is important for both hardware (cable lengths 
 
 ## 6.4) Assemble the ankles
 
-This sub-assembly is not fully documented yet. You can probably figure it out yourself. Don't hesitate to [ask questions](https://github.com/tasts-robots/upkie/discussions).
+Follow these steps for each ankle:
+
+1. Remove the [moteus r4 devkit bracket](https://mjbots.com/products/moteus-devkit-bracket) (holding both the mj5208 and its moteus board) from its 3D-printed black devkit frame using an Allen screwdriver.
+    - Do not disassemble the mj5208 or the moteus from the bracket.
+2. Screw the mj5208 motor to the wheel hub
+    - On the motor, need to use the 3 "external" screws (triangle-patttern) and not the 2 "internal" screw holes opposite the center
+3. Start screwing on the wheel hub (may need to go through the plastic a bit to carve the thread)
+    - If too much plastic inside the hole (3D printed) then need to use a smaller screwdriver to remove any blocking plastic
+    - Afterwards, use the screw to carve the thread, may need to put some force
+    - May need to unscrew/screw again to be sure the motor and the wheel hub are the closest possible (smallest gap possible, same for each screw so that motor and wheel hub are aligned)
+4. Screw the "ankle" 3D printed part to the devkit bracket
+    - PCB should fit inside
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
 ## 6.5) Leg assembly
 
-- Prepare the wheel
-    - remove the small moteus motor from its black devkit frame using allen screwdriver
-    - screw the small moteus motor to the wheelhub
-        - on the motor, need to use the 3 "external" screws (triangle-patttern) and not the 2 "internal" screw holes opposite the center
-        - start screwing on the wheelhub (may need to go thru the plastic a bit to carve the thread)
-            - if too much plastic inside the hole (3D printed) then need to use a smaller screwdriver to remove any blocking plastic
-            - afterwards, use the screw to carve the thread, may need to put some force
-            - may need to unscrew/screw again to be sure the motor and the wheelhub are the closest possible (smallest gap possible, same for each screw so that motor and wheelhub are aligned)
-    - screw the "ankle" plastic part to the back plate of the small motor 
-        - PCB should fit inside
 - Prepare the tibia and femur
     - put Com and Power cables inside a cable sleeve (2 times)
         - snake motion seems easier/more satisfying :-)
@@ -118,11 +119,11 @@ This sub-assembly is not fully documented yet. You can probably figure it out yo
         - screw it
         - attach the cables (data then power) to the motor
 - Finalize the wheel
-    - remove the red hexagon from the wheelhub
-    - put the small metal cylinder/lock inside the (red) hexagon of the wheelhub until its entirely inside
-    - insert the wheelhub inside the tire, carefully aligning the heaxagon on both the wheelhub and the tire
-        - if all aligned, it clicks and the wheelhub is entirely inside the tire, otherwise it's produting a bit
-            - it thats the case, need to remove the wheelhub (push/gently hammer from the other side)
+    - remove the red hexagon from the wheel hub
+    - put the small metal cylinder/lock inside the (red) hexagon of the wheel hub until its entirely inside
+    - insert the wheel hub inside the tire, carefully aligning the heaxagon on both the wheel hub and the tire
+        - if all aligned, it clicks and the wheel hub is entirely inside the tire, otherwise it's produting a bit
+            - it thats the case, need to remove the wheel hub (push/gently hammer from the other side)
     - use the 17 mm wrench to screw the hexagon
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
