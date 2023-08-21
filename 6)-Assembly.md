@@ -1,12 +1,12 @@
 The prerequisites for this stage are:
 
 - ankles (2×) from [[2) 3D printing]]
-- Cable sleeves + heatshrink wrap (6×)
+- Cable sleeves + heatshrink wrap (6×) from the [[Bill of materials]]
 - Comms cables (7×) from [[Cables]]
 - femurs (2×) from [[2) 3D printing]]
 - horns (4×) from [[2) 3D printing]]
 - knees (2×) from [[2) 3D printing]]
-- M3x8 screws (50×)
+- M3x8 screws (50×) from the [[Bill of materials]]
 - moteus developer kits (2×) configured in [[4) Electronics testing]]
 - pi3hat tested in [[4) Electronics testing]]
 - Power cables (6×) from [[Cables]]
