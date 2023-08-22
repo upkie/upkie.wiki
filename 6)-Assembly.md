@@ -81,7 +81,7 @@ The orientation of the head plate is important for both hardware (cable lengths 
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
-## 6.4) Assemble the ankles
+## 6.6) Assemble the ankles
 
 Follow these steps for each ankle:
 
@@ -105,7 +105,7 @@ Follow these steps for each ankle:
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
-## 6.5) Leg assembly
+## 6.7) Leg assembly
 
 1. Insert comms and power cables inside a cable sleeve (2 times)
     - snake motion seems easier/more satisfying :-)
@@ -129,7 +129,7 @@ Follow these steps for each ankle:
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
-## 6.6) Final assembly
+## 6.8) Final assembly
 
 1. Connect the **left**-hip qdd100 CAN to the pi3hat **JC1** CAN using a comms cable
     - Add a label "JC1" to the comms cable
@@ -140,7 +140,7 @@ Follow these steps for each ankle:
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
 
-## 6.7) Calibrate servos
+## 6.9) Calibrate servos
 
 In this step, we run the "hard" calibration routine which sets the absolute zero position for all actuators. For Upkie, the zero configuration corresponds to having both legs straight:
 
@@ -158,7 +158,7 @@ Once the "hard" calibration is done, we don't need to run it every time the robo
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
-# 6.8) Unleash the beast!
+# 6.10) Unleash the beast!
 
 Your Upkie is ready! Run the wheel balancer to make sure everything is working fine.
 
