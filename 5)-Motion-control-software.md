@@ -65,7 +65,7 @@ Running this for the first time requires an Internet connection.
 Connect to the robot's Wi-Fi network, then from the ``upkie`` directory run:
 
 ```console
-$ make upload
+$ make upload UPKIE_NAME=your_robot_hostname
 ```
 
 This will create a remote directory (also named ``upkie``) on the Raspberry Pi with a copy of all the build files necessary to run the spine and balancer on the robot.
