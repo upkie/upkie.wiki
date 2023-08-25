@@ -70,6 +70,12 @@ $ make upload UPKIE_NAME=your_robot_hostname
 
 This will create a remote directory (also named ``upkie``) on the Raspberry Pi with a copy of all the build files necessary to run the spine and balancer on the robot.
 
+The ``UPKIE_NAME`` environment variable should contain the Raspberry Pi's hostname or IP address used in SSH commands. You can define it inline for a one-time use, as we did above, or add the following line to your shell configuration:
+
+```sh
+export UPKIE_NAME=your_robot_hostname
+```
+
 <sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
 ## 5.6) Connect the USB controller
