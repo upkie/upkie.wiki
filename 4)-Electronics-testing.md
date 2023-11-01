@@ -100,11 +100,13 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/82ea14ee-3759-4709-b55f-8db2e6ee96fb" height="150" align="right">
 
-Terminators ensure communications don't get jumbled. We need them because of our relatively long 40-cm comms cables.
+Terminators ensure communications don't get jumbled. We need them because of our relatively long 40-cm comms cables. Follow these instructions to make them:
 
 1. Crimp both ends of a 120 Ohm resistor with JST PH crimps
 2. Insert those ends into the ``CAN_H`` and ``CAN_H`` holes of a JST PH-3 connector (see [[Cables]])
 3. Put heat shrink around the resistor and shrink it
+
+Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/products/jst-ph3-can-fd-terminator) directly from mjbots. Those can achieve a better bandwidth over long daisy chains than the one-resistor terminators we built above, although on Upkie that level of performance is not really required.
 
 <sub>Ask questions about this step in [Electronics discussions](https://github.com/tasts-robots/upkie/discussions/categories/electronics).</sub>
 
