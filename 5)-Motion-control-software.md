@@ -48,7 +48,7 @@ Check that the output lines are only ``OK`` or ``AOK``.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
-## 5.4) Build the wheel balancer
+## 5.4) Build the PID balancer
 
 In your local copy of ``upkie``, build Raspberry Pi targets by:
 
@@ -60,7 +60,7 @@ Running this for the first time requires an Internet connection.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
-## 5.5) Upload and run the wheel balancer
+## 5.5) Upload and run the PID balancer
 
 Connect to the robot's Wi-Fi network, then from the ``upkie`` directory run:
 
@@ -98,16 +98,16 @@ pi@upkie:~$ cd upkie
 pi@upkie:upkie$ make run_pi3hat_spine
 ```
 
-The spine is a fast program in charge of two-way communications between your agent's code (for us it will be the wheel balancer here) and the robot's actuators.
+The spine is a fast program in charge of two-way communications between your agent's code (for us it will be the PID balancer here) and the robot's actuators.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
 
-## 5.8) Run the wheel balancer
+## 5.8) Run the PID balancer
 
-Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the wheel balancer:
+Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the PID balancer:
 
 ```console
-pi@upkie:upkie$ make run_wheel_balancer
+pi@upkie:upkie$ make run_pid_balancer
 ```
 
 Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.

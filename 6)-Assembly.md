@@ -160,7 +160,7 @@ Once the "hard" calibration is done, we don't need to run it every time the robo
 
 # 6.10) Unleash the beast!
 
-Your Upkie is ready! Run the wheel balancer to make sure everything is working fine.
+Your Upkie is ready! Run the PID balancer to make sure everything is working fine.
 
 1. In the `upkie` repository on your machine, run ``make upload``
 2. Log into the Raspberry Pi: ``ssh upkie``
@@ -177,10 +177,10 @@ pi@upkie:upkie$ sudo ./tools/upkie_tool rezero
 pi@upkie:upkie$ make run_pi3hat_spine
 ```
 
-5. In a separate terminal (or in a ``screen``), run the wheel balancer:
+5. In a separate terminal (or in a ``screen``), run the PID balancer:
 
 ```console
-pi@upkie:upkie$ make run_wheel_balancer
+pi@upkie:upkie$ make run_pid_balancer
 ```
 
 If everything is working well, the robot wheels should accelerate forward when the you make it lean forward (in the air). Check that they seem to spin in the right direction. If so, put the robot on the ground. Check that it balances alright. Release its handle and let it balance in place.
