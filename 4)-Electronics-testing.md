@@ -10,7 +10,9 @@ The prerequisites for this stage are:
 
 ## 4.1) Prepare the testing table
 
+<a href="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9">
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
+</a>
 
 We are going to test the electronics on a table as [depicted](https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9) to the right. We will connect the components as follows. In case of doubt, you can always go back here for a complete map of the connections:
 
@@ -98,7 +100,9 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 ## 4.6) Terminators
 
+<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/82ea14ee-3759-4709-b55f-8db2e6ee96fb">
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/82ea14ee-3759-4709-b55f-8db2e6ee96fb" height="150" align="right">
+</a>
 
 Terminators ensure communications don't get jumbled. We need them because of our relatively long 40-cm comms cables. Follow these instructions to make them:
 
@@ -112,7 +116,9 @@ Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/prod
 
 ## 4.7) Connect and test all servos
 
+<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/cfc1a5e0-96fb-4c87-9c0f-2b3fb5b2b61c">
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/cfc1a5e0-96fb-4c87-9c0f-2b3fb5b2b61c" height="150" align="right">
+</a>
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect all servos by daisy chaining:

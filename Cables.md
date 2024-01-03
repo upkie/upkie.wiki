@@ -1,6 +1,8 @@
 ## Comms cables
 
+<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/dca10347-4086-4e3a-96bd-095ed6944346">
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/dca10347-4086-4e3a-96bd-095ed6944346" width="150" align="right">
+</a>
 
 Communications from and to servos are transmitted as a differential signal over twisted pairs of wires. These cables have the following specs:
 
@@ -21,7 +23,9 @@ See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/
 
 ## Power cables
 
+<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/1ff23fc4-9ec3-4a43-a17f-5a31972983c0">
 <img src="https://github.com/tasts-robots/build_upkie/assets/1189580/1ff23fc4-9ec3-4a43-a17f-5a31972983c0" width="150" align="right">
+</a>
 
 The power bus is obtained by daisy-chaining bigger cables through servos and electronics to the battery. These cables don't need to be twisted.
 
