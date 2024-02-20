@@ -49,7 +49,7 @@ Following step 1.4) from [[1) Getting started]], you should already have cloned 
 pi@raspberrypi:~$ sudo ./setup-raspi.py
 ```
 
-### 3.optional) Wi-Fi access point
+## 3.4-optional) Wi-Fi access point
 
 If you want, you can turn your raspi into its own Wi-Fi access point. This way, your robot will carry its own Wi-Fi network, making sure you can always connect to it.
 
