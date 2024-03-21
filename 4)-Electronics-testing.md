@@ -123,7 +123,7 @@ Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/prod
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect all servos by daisy chaining:
     - The left leg (servo IDs 1, 2, 3) goes to bus 1 (JC1 connector on the pi3hat)
-    - The right leg (servo IDs 4, 5, 6) goes to bus 2 (JC2 connector on the pi3hat)
+    - The right leg (servo IDs 4, 5, 6) goes to bus 3 (JC3 connector on the pi3hat)
 3. Remember to put terminators (120 Ohm resistors) in the free data connector of each wheel servo
 4. Power on the system and log into the Raspberry Pi: ``ssh pi@upkie``
 5. Run ``sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c`` for each servo ID ``X``
