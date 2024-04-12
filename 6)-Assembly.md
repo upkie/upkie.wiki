@@ -143,8 +143,8 @@ Follow these steps for each ankle:
 
 1. Connect the **left**-hip qdd100 CAN to the pi3hat **JC1** CAN using a comms cable
     - Add a label "JC1" to the comms cable
-2. Connect the **right**-hip qdd100 CAN to the pi3hat **JC2** CAN using a comms cable
-    - Add a label "JC2" to the comms cable
+2. Connect the **right**-hip qdd100 CAN to the pi3hat **JC3** CAN using a comms cable
+    - Add a label "JC3" to the comms cable
 3. Connect the left qdd100 to the power dist board using a torso power cable
 4. Connect the right qdd100 to the power dist board using a torso power cable
 
