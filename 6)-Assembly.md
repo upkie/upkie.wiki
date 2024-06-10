@@ -99,6 +99,7 @@ Follow these steps for each ankle:
     - Do not disassemble the mj5208 or the moteus from the bracket.
 2. Screw the mj5208 motor to the wheel hub
     - On the motor, need to use the 3 "external" screws (triangle-patttern) and not the 2 "internal" screw holes opposite the center
+    - Use M3x8 screws
 3. Screw the "ankle" 3D printed part to the devkit bracket
     - PCB should fit inside
 4. Insert the hub side of the wheel hex coupler on the top cylinder of the wheel hub
