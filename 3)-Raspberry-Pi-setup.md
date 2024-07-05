@@ -7,7 +7,7 @@ The prerequisites for this stage are:
 ## 3.1) Write OS image to the microSD card
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: ``sudo snap install rpi-imager``.
-- Launch it, select the *Raspberry Pi OS Lite (64-bit)* image and write it to the microSD card.
+- Launch it, select the *64-bit* **Legacy** (Debian "bullseye") Raspberry Pi OS image and write it to the microSD card.
 
 On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise it fails to get root privileges).
 
@@ -46,7 +46,7 @@ Following step 1.4) from [[1) Getting started]], you should already have cloned 
 3. Run the setup script on the raspi:
 
 ```console
-pi@raspberrypi:~$ sudo ./setup-raspi.py
+pi@raspberrypi:~$ python setup-raspi.py
 ```
 
 ## 3.4-optional) Wi-Fi access point
