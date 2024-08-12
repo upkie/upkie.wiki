@@ -112,7 +112,7 @@ Terminators ensure communications don't get jumbled. We need them because of our
 
 Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/products/jst-ph3-can-fd-terminator) directly from mjbots. Those can achieve a better bandwidth over long daisy chains than the one-resistor terminators we built above, although on Upkie that level of performance is not really required.
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 4.7) Connect and test all servos
 
