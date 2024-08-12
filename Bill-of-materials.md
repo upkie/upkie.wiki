@@ -43,8 +43,6 @@ Online retail links, written between brackets like [[1](#optional-components), [
 |--------------------|------------------------------|-----------|---------------|
 | RTC module         | DS3231 Chip                  | 1         | online retail |
 
-Summing up unit price estimates multiplied by part quantities, the total price estimate for this BOM is waitforcompletebom USD.
-
 # RC wheels
 
 * Outer diameter: 112 mm (software default, easy to adjust)
