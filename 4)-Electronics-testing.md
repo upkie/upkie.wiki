@@ -10,8 +10,8 @@ The prerequisites for this stage are:
 
 ## 4.1) Prepare the testing table
 
-<a href="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
+<a href="https://github.com/upkie/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9">
+<img src="https://github.com/upkie/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9" height="600" align="right">
 </a>
 
 We are going to test the electronics on a table as [depicted](https://github.com/upkie/upkie/assets/1189580/f869e8ec-0b81-4844-a24d-c9a70ab932e9) to the right. We will connect the components as follows. In case of doubt, you can always go back here for a complete map of the connections:

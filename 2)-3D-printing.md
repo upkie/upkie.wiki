@@ -57,8 +57,8 @@ Print all the parts sliced in the previous step. In total, you should print:
 
 ## 2.2) Battery stud
 
-<a href="https://github.com/tasts-robots/upkie/assets/1189580/a8d59cb6-4b31-4a3c-853e-967b725392cd">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/a8d59cb6-4b31-4a3c-853e-967b725392cd" height="150" align="right">
+<a href="https://github.com/upkie/upkie/assets/1189580/a8d59cb6-4b31-4a3c-853e-967b725392cd">
+<img src="https://github.com/upkie/upkie/assets/1189580/a8d59cb6-4b31-4a3c-853e-967b725392cd" height="150" align="right">
 </a>
 
 There are more pictures of this step in the [Battery stud assembly](https://github.com/upkie/upkie/discussions/91) discussion thread.

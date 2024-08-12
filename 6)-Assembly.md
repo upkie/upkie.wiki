@@ -20,8 +20,8 @@ The prerequisites for this stage are:
 
 ## 6.1) Head plate
 
-<a href="https://github.com/tasts-robots/upkie/assets/1189580/029f02eb-0b77-4c1c-9b17-b7082dd91d74">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/029f02eb-0b77-4c1c-9b17-b7082dd91d74" height="150" align="right">
+<a href="https://github.com/upkie/upkie/assets/1189580/029f02eb-0b77-4c1c-9b17-b7082dd91d74">
+<img src="https://github.com/upkie/upkie/assets/1189580/029f02eb-0b77-4c1c-9b17-b7082dd91d74" height="150" align="right">
 </a>
 
 - Mount the Raspberry Pi to the plate using the four M2 hex spacers. USB ports should be on the side of the “USB” printed text.
@@ -30,36 +30,36 @@ The prerequisites for this stage are:
 
 Pay extra care to the last point. If the head is mounted the opposite way, you will have (1) a hard time plugging in XT-30 power cables and (2) to update the IMU frame orientation in the robot's URDF, a.k.a., more trouble than necessary ;-)
 
-- Optionally, 3D print the [handle](3d_printing/extras/handle_v1.3mf) and screw it to the head plate using four M3x8 screws (this can always be done at any later stage).
+- Optionally, 3D print the [handle](https://github.com/upkie/parts/tree/8e539b825affe10ad872741564bdc1c19f4df965/add-ons/handle) and screw it to the head plate using four M3x8 screws (this can always be done at any later stage).
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.2) Buttocks plate
 
 Screw the power dist board to the buttocks plate using four M2.5x6 screws.
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.3) Face plate
 
-<a href="https://github.com/tasts-robots/upkie/assets/1189580/66d5e5ed-08d2-4b8f-8266-8467a44423dd">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/66d5e5ed-08d2-4b8f-8266-8467a44423dd" height="200" align="right">
+<a href="https://github.com/upkie/upkie/assets/1189580/66d5e5ed-08d2-4b8f-8266-8467a44423dd">
+<img src="https://github.com/upkie/upkie/assets/1189580/66d5e5ed-08d2-4b8f-8266-8467a44423dd" height="200" align="right">
 </a>
 
-<a href="https://github.com/tasts-robots/upkie/assets/1189580/23722a27-2e4d-49dd-96bd-ee97099a51be">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/23722a27-2e4d-49dd-96bd-ee97099a51be" height="200" align="right">
+<a href="https://github.com/upkie/upkie/assets/1189580/23722a27-2e4d-49dd-96bd-ee97099a51be">
+<img src="https://github.com/upkie/upkie/assets/1189580/23722a27-2e4d-49dd-96bd-ee97099a51be" height="200" align="right">
 </a>
 
 Screw the battery connector to the face plate using six M3x8 screws.
 
 The face plate is symmetric, but once the battery connector is attached to it the resulting assembly is not symmetric any more. The "tip" of the battery connector should point to the left side of the robot, that is, the battery connector is slightly offset to the left of the face plate. We will come back to this when assembling all plates together in the following steps.
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.4) Assemble the face, buttocks and side plates
 
-<a href="https://github.com/tasts-robots/upkie/assets/1189580/d0b932ab-dee5-4bc3-a92d-86b92d10ae0b">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/d0b932ab-dee5-4bc3-a92d-86b92d10ae0b" height="150" align="right">
+<a href="https://github.com/upkie/upkie/assets/1189580/d0b932ab-dee5-4bc3-a92d-86b92d10ae0b">
+<img src="https://github.com/upkie/upkie/assets/1189580/d0b932ab-dee5-4bc3-a92d-86b92d10ae0b" height="150" align="right">
 </a>
 
 To assemble the torso, it is best to orient oneself with respect to the face plate. From there, the left/right and front/back sides of the robot will become clearer:
@@ -68,12 +68,12 @@ To assemble the torso, it is best to orient oneself with respect to the face pla
 - Make sure the XT90 side of the power dist board is to the left of the robot (see the figures from this step and from the face-plate step)
 - Screw the left and right plates to the face and buttocks plates using M3x8 screws
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.5) Assemble the head plate
 
-<a href="https://github.com/tasts-robots/upkie/assets/1189580/929ac974-6ab1-4028-bc45-3ce6b2b76891">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/929ac974-6ab1-4028-bc45-3ce6b2b76891" height="150" align="right">
+<a href="https://github.com/upkie/upkie/assets/1189580/929ac974-6ab1-4028-bc45-3ce6b2b76891">
+<img src="https://github.com/upkie/upkie/assets/1189580/929ac974-6ab1-4028-bc45-3ce6b2b76891" height="150" align="right">
 </a>
 
 Now that we know which sides are left and right, we can 

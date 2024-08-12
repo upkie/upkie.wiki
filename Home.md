@@ -3,7 +3,7 @@
 This wiki hosts instructions to build and customize an **Upkie** wheeled biped. The complete process looks like this:
 
 <div align="center">
-<img src="https://github.com/tasts-robots/upkie/assets/1189580/4bff4225-8cae-467c-be06-500736464aa1" width=650>
+<img src="https://github.com/upkie/upkie/assets/1189580/4bff4225-8cae-467c-be06-500736464aa1" width=650>
 </div>
 
 Here are step-by-step instructions:
