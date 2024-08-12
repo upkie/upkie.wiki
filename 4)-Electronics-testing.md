@@ -100,8 +100,8 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 ## 4.6) Terminators
 
-<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/82ea14ee-3759-4709-b55f-8db2e6ee96fb">
-<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/82ea14ee-3759-4709-b55f-8db2e6ee96fb" height="150" align="right">
+<a href="https://github.com/user-attachments/assets/b1ac7098-7688-4efd-b922-0b82650f6d1e">
+<img src="https://github.com/user-attachments/assets/b1ac7098-7688-4efd-b922-0b82650f6d1e" height="150" align="right">
 </a>
 
 Terminators ensure communications don't get jumbled. We need them because of our relatively long 40-cm comms cables. Follow these instructions to make them:
