@@ -23,8 +23,8 @@ See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/
 
 ## Power cables
 
-<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/1ff23fc4-9ec3-4a43-a17f-5a31972983c0">
-<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/1ff23fc4-9ec3-4a43-a17f-5a31972983c0" width="150" align="right">
+<a href="https://github.com/user-attachments/assets/68946207-42cc-4963-bc5c-cc8ce40ff6cb">
+<img src="https://github.com/user-attachments/assets/68946207-42cc-4963-bc5c-cc8ce40ff6cb" width="150" align="right">
 </a>
 
 The power bus is obtained by daisy-chaining bigger cables through servos and electronics to the battery. These cables don't need to be twisted.
