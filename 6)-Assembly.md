@@ -89,7 +89,7 @@ The orientation of the head plate is important for both hardware (cable lengths 
 - Screw the two internal covers using the ten M2.5 screws
 - Plug the battery to the connector, it should make a satisfying click
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.6) Assemble the ankles
 
@@ -114,7 +114,7 @@ Follow these steps for each ankle:
     - Otherwise the hub will protrude a bit on the other side: it this happens, remove the wheel hub by pushing gently (or carefully hammering) from the other side
 7. Use the 17 mm hex wrench to screw the last bit of the wheel hex coupler, locking the wheel to the wheel hub
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.7) Leg assembly
 
@@ -138,7 +138,7 @@ Follow these steps for each ankle:
     - screw it
     - attach the cables (data then power) to the motor
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.8) Final assembly
 
@@ -149,7 +149,7 @@ Follow these steps for each ankle:
 3. Connect the left qdd100 to the power dist board using a torso power cable
 4. Connect the right qdd100 to the power dist board using a torso power cable
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 6.9) Calibrate servos
 
@@ -167,7 +167,7 @@ pi@upkie:upkie$ sudo ./hard_rezero
 
 Once the "hard" calibration is done, we don't need to run it every time the robot is powered up. Rather, we will run a "soft" rezero via ``sudo upkie_tool rezero``. The soft variant only requires the robot to be vaguely upright (precisely: hip and knee joints within 60 degrees of the true zero). This is because qdd100 actuators have a motor-side encoder behind behind 6x planetary gears.
 
-<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
 # 6.10) Unleash the beast!
 

@@ -54,6 +54,6 @@ Summing up unit price estimates multiplied by part quantities, the total price e
 
 Changing the outer diameter is super easy (barely an inconvenience), you will only need to update your agent's configuration. Most agents are robust to cm-wide variations of this diameter.
 
-Changing the inner diameter, wheel drive hex or axle hole diameter will require a corresponding update to the 3D printed [wheel hub](3d_printing/legs/hollow/wheel_hub_v6.3mf). The wheel hub should be a tight fit into the wheel, which usually takes a few iterations to get right. If you select a different wheel drive hex or axle hole diameter, make sure to buy a matching hex coupler.
+Changing the inner diameter, wheel drive hex or axle hole diameter will require a corresponding update to the 3D printed [wheel hub](https://github.com/upkie/parts/tree/8e539b825affe10ad872741564bdc1c19f4df965/legs/wheel_hub). The wheel hub should be a tight fit into the wheel, which usually takes a few iterations to get right. If you select a different wheel drive hex or axle hole diameter, make sure to buy a matching hex coupler.
 
-<sub>Ask questions about this page in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this page in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>

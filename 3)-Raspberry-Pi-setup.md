@@ -8,7 +8,7 @@ The prerequisites for this stage are:
 
 Write the file ``raspios_upkie.img`` to the microSD card.
 
-<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
 ## 3.2) Connect to the local network
 
@@ -34,7 +34,7 @@ Hostname 192.168.0.42
 User pi
 ```
 
-<sub>Ask questions about this step in [Software discussions](https://github.com/tasts-robots/upkie/discussions/categories/software).</sub>
+<sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
 ---
 

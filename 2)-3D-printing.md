@@ -6,7 +6,7 @@ The prerequisites for this stage are:
 
 ## 2.1) Slice 3D printing projects
 
-3D printing project (3MF) files are provided for each part in the [`upkie_parts`](https://github.com/tasts-robots/upkie_parts) repository. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/). If you have a different 3D printer, you can also import STL mesh files in the ``upkie_parts`` repository and apply the settings described below.
+3D printing project (3MF) files are provided for each part in the [`upkie_parts`](https://github.com/upkie/upkie_parts) repository. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/). If you have a different 3D printer, you can also import STL mesh files in the ``upkie_parts`` repository and apply the settings described below.
 
 Parts are designed to be printed in PETG (which has better impact resistance than PLA) with a 0.2 mm layer height. Infill varies from 15% to 30%, but most of these values are guesstimates that don't come from observing parts breaking after robot falls. The only exception to this is the wheel hub, where there is an explicit infill modifier on the hex coupler connector.
 
@@ -28,13 +28,13 @@ Parts are designed to be printed in PETG (which has better impact resistance tha
 
 Slice each part with the proper settings.
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 2.2) Print 3D printed parts
 
 Print all the parts sliced in the previous step. In total, you should print:
 
-1. Torso parts from [`3d_printing/torso`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/torso):
+1. Torso parts from the [`torso/`](https://github.com/upkie/parts/tree/8e539b825affe10ad872741564bdc1c19f4df965/torso) directory:
     - Back covers: 1×
     - Back plates: 1×
     - Battery shore plug: 1×
@@ -45,7 +45,7 @@ Print all the parts sliced in the previous step. In total, you should print:
     - Side plate: 2×
     - Stiffener bottom: 1×
     - Stiffener top: 1×
-2. Leg parts from [`3d_printing/legs`](https://github.com/tasts-robots/upkie_parts/tree/main/3d_printing/legs):
+2. Leg parts from the [`legs/`](https://github.com/upkie/parts/tree/8e539b825affe10ad872741564bdc1c19f4df965/legs) directory:
     - Ankle: 2×
     - Femur: 2×
     - Horn: 4×
@@ -53,7 +53,7 @@ Print all the parts sliced in the previous step. In total, you should print:
     - Tibia: 2×
     - Wheel hub: 2×
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 2.2) Battery stud
 
@@ -61,7 +61,7 @@ Print all the parts sliced in the previous step. In total, you should print:
 <img src="https://github.com/tasts-robots/upkie/assets/1189580/a8d59cb6-4b31-4a3c-853e-967b725392cd" height="150" align="right">
 </a>
 
-There are more pictures of this step in the [Battery stud assembly](https://github.com/tasts-robots/upkie/discussions/91) discussion thread.
+There are more pictures of this step in the [Battery stud assembly](https://github.com/upkie/upkie/discussions/91) discussion thread.
 
 Note that the two halves of the battery stud are not symmetric.
 
@@ -69,12 +69,12 @@ Note that the two halves of the battery stud are not symmetric.
 2. Identify the battery-stud half that mates with the **negative** pole of the battery
 3. Make a red power cable go through the hole of the positive battery stud half, then solder a battery spring to it
 4. Repeat the process with a black power cable go through the other half
-5. Push the two battery springs into place (their flat parts should be flush with the 3D printed part, [like so](https://github.com/tasts-robots/upkie/discussions/91#discussioncomment-6499911))
+5. Push the two battery springs into place (their flat parts should be flush with the 3D printed part, [like so](https://github.com/upkie/upkie/discussions/91#discussioncomment-6499911))
 6. Solder the red and black cable into the XT90-S connector
 7. Insert two M3x5x4 heat-set inserts in the corresponding holes of each battery stud half
 8. Use two M3x8 screws to assemble the two battery stud halves together
 
-<sub>Ask questions about this step in the [Battery stud assembly](https://github.com/tasts-robots/upkie/discussions/91) discussion thread.</sub>
+<sub>Ask questions about this step in the [Battery stud assembly](https://github.com/upkie/upkie/discussions/91) discussion thread.</sub>
 
 ## 2.3) Heat-set inserts
 
@@ -91,7 +91,7 @@ Check out [Threading 3D Printed Parts: How To Use Heat-Set Inserts](https://hack
 | Side plate         | 2   | M3x5x4   | 26 | 52 |
 | Tibia              | 2   | M3x5x4   | 4  | 8  |
 
-<sub>Ask questions about this step in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ---
 

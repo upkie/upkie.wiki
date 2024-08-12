@@ -41,4 +41,4 @@ We have two types of power cables, as depicted in the pictures to the right:
     - Connectors: female-male
     - Wire length: 20 cm
 
-<sub>Ask questions about these cables in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about these cables in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
