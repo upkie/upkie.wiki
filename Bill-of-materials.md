@@ -56,6 +56,4 @@ Changing the outer diameter is super easy (barely an inconvenience), you will on
 
 Changing the inner diameter, wheel drive hex or axle hole diameter will require a corresponding update to the 3D printed [wheel hub](3d_printing/legs/hollow/wheel_hub_v6.3mf). The wheel hub should be a tight fit into the wheel, which usually takes a few iterations to get right. If you select a different wheel drive hex or axle hole diameter, make sure to buy a matching hex coupler.
 
-# Tips
-
-- In France, RS components provides pre-crimped, 24 AWG, JST PH cables with length 300 mm.
+<sub>Ask questions about this page in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
