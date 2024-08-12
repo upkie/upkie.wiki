@@ -116,8 +116,8 @@ Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/prod
 
 ## 4.7) Connect and test all servos
 
-<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/cfc1a5e0-96fb-4c87-9c0f-2b3fb5b2b61c">
-<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/cfc1a5e0-96fb-4c87-9c0f-2b3fb5b2b61c" height="150" align="right">
+<a href="https://github.com/user-attachments/assets/f4efaedf-4d48-4b85-b24f-7aee6e9618b0">
+<img src="https://github.com/user-attachments/assets/f4efaedf-4d48-4b85-b24f-7aee6e9618b0" height="150" align="right">
 </a>
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
