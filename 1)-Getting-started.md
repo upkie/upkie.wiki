@@ -23,7 +23,7 @@ Get a head start on preparing the [[Cables]] for your Upkie, both power cables (
 
 ## 1.4) Clone the main repository
 
-On your computer, clone the main ``upkie`` repository:
+On your computer, clone the main `upkie` repository:
 
 ```console
 $ git clone https://github.com/upkie/upkie.git

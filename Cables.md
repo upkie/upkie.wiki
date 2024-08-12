@@ -13,9 +13,9 @@ Communications from and to servos are transmitted as a differential signal over 
 
 Comms cable have female-female connectors, that is, female connectors on both sides. Pins inside are ordered as follows, when looking at the back of the connector (from the cable to the connector):
 
-- Left: ``CAN_H`` (typically blue)
-- Center: ``CAN_L`` (typically green)
-- Right: ``GND`` (typically black) ⚠️ we leave this one **empty**
+- Left: `CAN_H` (typically blue)
+- Center: `CAN_L` (typically green)
+- Right: `GND` (typically black) ⚠️ we leave this one **empty**
 
 See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) section in the power-dist board reference.
 

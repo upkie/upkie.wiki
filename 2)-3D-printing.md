@@ -6,7 +6,7 @@ The prerequisites for this stage are:
 
 ## 2.1) Slice 3D printing projects
 
-3D printing project (3MF) files are provided for each part in the [`upkie_parts`](https://github.com/upkie/upkie_parts) repository. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/). If you have a different 3D printer, you can also import STL mesh files in the ``upkie_parts`` repository and apply the settings described below.
+3D printing project (3MF) files are provided for each part in the [`upkie_parts`](https://github.com/upkie/upkie_parts) repository. They include all configuration details (speed, infill, layer height, etc.) required for printing. All parts were printed multiple times with a [Prusa i3 MK3S+](https://www.prusa3d.com/product/original-prusa-i3-mk3s-kit-3/). If you have a different 3D printer, you can also import STL mesh files in the `upkie_parts` repository and apply the settings described below.
 
 Parts are designed to be printed in PETG (which has better impact resistance than PLA) with a 0.2 mm layer height. Infill varies from 15% to 30%, but most of these values are guesstimates that don't come from observing parts breaking after robot falls. The only exception to this is the wheel hub, where there is an explicit infill modifier on the hex coupler connector.
 

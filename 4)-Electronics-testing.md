@@ -65,25 +65,25 @@ If everything went right, red LEDs should turn on on both the pi3hat and power d
 
 ## 4.4) Configure each servo
 
-Use ``tview`` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (``id.id``) of each servo. To configure one servo:
+Use `tview` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (`id.id`) of each servo. To configure one servo:
 
 1. Connect it to your computer via USB
 2. Go to the configuration tab
-3. Set ``id.id`` to the desired value (this will write a ``conf set`` command in the console)
-4. Close ``tview`` and restart it with the new ID, *e.g.* ``tview -t X``
+3. Set `id.id` to the desired value (this will write a `conf set` command in the console)
+4. Close `tview` and restart it with the new ID, *e.g.* `tview -t X`
 5. Check that the console contains a list of configuration parameters (if it is empty, there is a communication issue)
-6. Execute the command ``conf write`` in the console to save the new ID permanently
+6. Execute the command `conf write` in the console to save the new ID permanently
 
 Configure your qdd100 and mj25208 actuators as follows:
 
-| Type   | ``id.id`` | Joint        |
-|--------|-----------|--------------|
-| qdd100 | 1         | Left hip     |
-| qdd100 | 2         | Left knee    |
-| mj5208 | 3         | Left wheel   |
-| qdd100 | 4         | Right hip    |
-| qdd100 | 5         | Right knee   |
-| mj5208 | 6         | Right wheel  |
+| Type   | `id.id` | Joint        |
+|--------|---------|--------------|
+| qdd100 | 1       | Left hip     |
+| qdd100 | 2       | Left knee    |
+| mj5208 | 3       | Left wheel   |
+| qdd100 | 4       | Right hip    |
+| qdd100 | 5       | Right knee   |
+| mj5208 | 6       | Right wheel  |
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
@@ -91,10 +91,10 @@ Configure your qdd100 and mj25208 actuators as follows:
 
 1. Power off the system (never connect or disconnect power cables when the system is powered)
 2. Connect the left hip servo to the power dist board (power) and JC1 connector on the pi3hat (comms)
-3. Power on the system and log into the Raspberry Pi: ``ssh pi@upkie``
-4. Run ``sudo moteus_tool -t 1 -c``
-5. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
-6. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+3. Power on the system and log into the Raspberry Pi: `ssh pi@upkie`
+4. Run `sudo moteus_tool -t 1 -c`
+5. Test the comms with a `conf enumerate` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
+6. Test the servo with `d stop` and `d pos` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
@@ -107,7 +107,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 Terminators ensure communications don't get jumbled. We need them because of our relatively long 40-cm comms cables. Follow these instructions to make them:
 
 1. Crimp both ends of a 120 Ohm resistor with JST PH crimps
-2. Insert those ends into the ``CAN_H`` and ``CAN_H`` holes of a JST PH-3 connector (see [[Cables]])
+2. Insert those ends into the `CAN_H` and `CAN_H` holes of a JST PH-3 connector (see [[Cables]])
 3. Put heat shrink around the resistor and shrink it
 
 Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/products/jst-ph3-can-fd-terminator) directly from mjbots. Those can achieve a better bandwidth over long daisy chains than the one-resistor terminators we built above, although on Upkie that level of performance is not really required.
@@ -125,10 +125,10 @@ Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/prod
     - The left leg (servo IDs 1, 2, 3) goes to bus 1 (JC1 connector on the pi3hat)
     - The right leg (servo IDs 4, 5, 6) goes to bus 3 (JC3 connector on the pi3hat)
 3. Remember to put terminators (120 Ohm resistors) in the free data connector of each wheel servo
-4. Power on the system and log into the Raspberry Pi: ``ssh pi@upkie``
-5. Run ``sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c`` for each servo ID ``X``
-6. Test the comms with a ``conf enumerate`` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
-7. Test the servo with ``d stop`` and ``d pos`` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+4. Power on the system and log into the Raspberry Pi: `ssh pi@upkie`
+5. Run `sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c` for each servo ID `X`
+6. Test the comms with a `conf enumerate` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
+7. Test the servo with `d stop` and `d pos` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 

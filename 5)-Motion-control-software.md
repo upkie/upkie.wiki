@@ -1,12 +1,12 @@
 The prerequisites for this stage are:
 
-- Local copy of the main ``upkie`` repository from [[1) Getting started]]
+- Local copy of the main `upkie` repository from [[1) Getting started]]
 - Electronics setup from [[4) Electronics testing]]
 - USB controller from the [[Bill of materials]]
 
 ## 5.1) Go to the main repository
 
-Change directory to your local copy of the ``upkie`` repository:
+Change directory to your local copy of the `upkie` repository:
 
 ```console
 $ cd upkie
@@ -25,13 +25,13 @@ pi@upkie:~$ cd tools/setup
 pi@upkie:tools$ python configure_servos.py
 ```
 
-Check that the output lines are only ``OK`` or ``AOK``.
+Check that the output lines are only `OK` or `AOK`.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
 ## 5.3) Build the PID balancer
 
-In your local copy of ``upkie``, build Raspberry Pi targets by:
+In your local copy of `upkie`, build Raspberry Pi targets by:
 
 ```console
 $ make build
@@ -43,15 +43,15 @@ Running this for the first time requires an Internet connection.
 
 ## 5.4) Upload and run the PID balancer
 
-Connect to the robot's Wi-Fi network, then from the ``upkie`` directory run:
+Connect to the robot's Wi-Fi network, then from the `upkie` directory run:
 
 ```console
 $ make upload UPKIE_NAME=your_robot_hostname
 ```
 
-This will create a remote directory (also named ``upkie``) on the Raspberry Pi with a copy of all the build files necessary to run the spine and balancer on the robot.
+This will create a remote directory (also named `upkie`) on the Raspberry Pi with a copy of all the build files necessary to run the spine and balancer on the robot.
 
-The ``UPKIE_NAME`` environment variable should contain the Raspberry Pi's hostname or IP address used in SSH commands. You can define it inline for a one-time use, as we did above, or add the following line to your shell configuration:
+The `UPKIE_NAME` environment variable should contain the Raspberry Pi's hostname or IP address used in SSH commands. You can define it inline for a one-time use, as we did above, or add the following line to your shell configuration:
 
 ```sh
 export UPKIE_NAME=your_robot_hostname

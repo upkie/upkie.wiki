@@ -6,7 +6,7 @@ The prerequisites for this stage are:
 
 ## 3.1) Write the OS to the microSD card
 
-Write the file ``raspios_upkie.img`` to the microSD card.
+Write the file `raspios_upkie.img` to the microSD card.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
@@ -26,7 +26,7 @@ You should now be able to log into to the robot by connecting to its Wi-Fi acces
 $ ssh pi@192.168.0.42
 ```
 
-For convenience, you can add the following to your ``~/.ssh/config`` file, replacing "upkie" with your preferred nickname:
+For convenience, you can add the following to your `~/.ssh/config` file, replacing "upkie" with your preferred nickname:
 
 ```
 Host upkie
