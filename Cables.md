@@ -1,7 +1,7 @@
 ## Comms cables
 
-<a href="https://github.com/tasts-robots/build_upkie/assets/1189580/dca10347-4086-4e3a-96bd-095ed6944346">
-<img src="https://github.com/tasts-robots/build_upkie/assets/1189580/dca10347-4086-4e3a-96bd-095ed6944346" width="150" align="right">
+<a href="https://github.com/user-attachments/assets/7502b0b7-3cd5-42b9-bb5f-63df6183d4e8">
+<img src="https://github.com/user-attachments/assets/7502b0b7-3cd5-42b9-bb5f-63df6183d4e8" width="150" align="right">
 </a>
 
 Communications from and to servos are transmitted as a differential signal over twisted pairs of wires. These cables have the following specs:
