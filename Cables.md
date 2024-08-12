@@ -19,7 +19,7 @@ Comms cable have female-female connectors, that is, female connectors on both si
 
 See also the [JST PH-3 CAN](https://github.com/mjbots/power_dist/blob/main/docs/reference.md#jst-ph-3-can) section in the power-dist board reference.
 
-<sub>Ask questions about these cables in [Hardware discussions](https://github.com/tasts-robots/upkie/discussions/categories/hardware).</sub>
+<sub>Ask questions about these cables in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## Power cables
 
