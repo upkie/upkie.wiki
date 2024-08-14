@@ -36,9 +36,29 @@ On Ubuntu 20.04, note that the imager seems to only work from GNOME (otherwise i
 Install the following Debian packages on the Raspberry Pi:
 
 ```console
-pi@raspberrypi:~$ sudo apt-get install --yes python3-pip
+pi@raspberrypi:~$ sudo apt-get install --yes python3-numpy python3-pip
 pi@raspberrypi:~$ sudo pip install moteus-pi3hat
 pi@raspberrypi:~$ sudo pip install upkie
+```
+
+## Install command-line tools
+
+1. Go to the `tools/` directory in your local copy of the repository
+2. Copy the following scripts to ``/usr/local/bin``:
+
+```console
+cp hard_rezero /usr/local/bin/hard_rezero
+cp stop_servos /usr/local/bin/stop_servos
+cp upkie_tool /usr/local/bin/upkie_tool
+cp vcgenall /usr/local/bin/vcgenall
+```
+
+## Update the pi3hat spine
+
+Run the update command from `upkie_tool` to download and install the latest version of the pi3hat spine:
+
+```console
+upkie_tool update
 ```
 
 ## Configure CPU isolation
