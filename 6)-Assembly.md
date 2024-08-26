@@ -7,6 +7,7 @@ The prerequisites for this stage are:
 - horns (4×) from [[2) 3D printing]]
 - knees (2×) from [[2) 3D printing]]
 - M3x8 screws (50×) from the [[Bill of materials]]
+- M3x12 screws (14×) from the [[Bill of materials]]
 - moteus developer kits (2×) configured in [[4) Electronics testing]]
 - pi3hat tested in [[4) Electronics testing]]
 - Power cables (6×) from [[Cables]]
@@ -119,24 +120,26 @@ Follow these steps for each ankle:
 ## 6.7) Leg assembly
 
 1. Insert comms and power cables inside a cable sleeve (2 times)
-    - snake motion seems easier/more satisfying :-)
-    - cut about 3-4 cm of heatshrink wrap (2 times per cable set), put them at the end of the cable, maybe a few centimeters before the connectors and heat them
-        - be careful not to heat the cable sleeve (may melt)
-    - put some removeable tape on one end of each cable set
+    - Snake motion seems easier/more satisfying :-)
+    - Cut about 3-4 cm of heatshrink wrap (2 times per cable set), put them at the end of the cable, maybe a few centimeters before the connectors and heat them
+    - Be careful not to heat the cable sleeve (it may melt)
+    - Put some removeable tape on one end of each cable set
 2. Screw the tibia to the ankle
 3. Insert the cables inside the tibia/femur
-    - use the hole in the middle to insert
-    - use some removeable tape to bind the connectors and the heatshrinked wrap, make a pointed "nose" to help insert the cables
+    - Use the hole in the middle to insert
+    - Use some removeable tape to bind the connectors and the heatshrinked wrap, make a pointed "nose" to help insert the cables
 4. Connect the tibia's connectors to the motor of the wheel
-5. Attach the hip motor to the T attachement
-    - insert the femur with its cable inside the T attachement
-    - connect the connectors to the motor (let some slack so that the motor can turn)
-6. Attach the knee motor to the T attachement
-    - use the three small holes on the motor (not the 3 bigger ones)
-7. Attach the rounded red attachement to the other side of the motor
-8. Insert the tibia inside the rounded red attachement
-    - screw it
-    - attach the cables (data then power) to the motor
+5. Screw the qdd100 hip motor to the main body
+    - Use seven M3x12 (or M3x10, but not M3x8) screws
+6. Attach the qdd100 hip motor to the horn (T-shaped) part
+    - Insert the femur with its cable inside the T part
+    - Connect the connectors to the motor (let some slack so that the motor can turn)
+7. Attach the qdd100 knee motor to the horn (T-shaped) part
+    - Use the three small holes on the motor (not the three bigger ones)
+8. Attach the rounded horn to the other side of the motor
+9. Insert the tibia inside the rounded horn
+    - Screw the two parts together
+    - Connect cables (data, then power) to the motor
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
@@ -151,7 +154,7 @@ Follow these steps for each ankle:
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
-## 6.9) Calibrate servos
+## 6.9) Zero the servos
 
 In this step, we run the "hard" calibration routine which sets the absolute zero position for all actuators. For Upkie, the zero configuration corresponds to having both legs straight:
 
@@ -165,7 +168,7 @@ pi@upkie:~$ cd upkie/tools
 pi@upkie:upkie$ sudo ./hard_rezero
 ```
 
-Once the "hard" calibration is done, we don't need to run it every time the robot is powered up. Rather, we will run a "soft" rezero via `sudo upkie_tool rezero`. The soft variant only requires the robot to be vaguely upright (precisely: hip and knee joints within 60 degrees of the true zero). This is because qdd100 actuators have a motor-side encoder behind behind 6x planetary gears.
+Once "hard" zeroing has been performed, we don't need to run it every time the robot is powered up. Rather, we will run a "soft" rezero via `sudo upkie_tool rezero`. The soft variant only requires the robot to be vaguely upright (precisely: hip and knee joints within 60 degrees of the true zero). This is because qdd100 actuators have a motor-side encoder behind behind 6x planetary gears.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 

@@ -19,7 +19,7 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | M2.5x8 screws      | M2.5x8 screws, M2.5, length 8 mm                           | 10        | online retail |
 | M3 inserts         | M3x5x4 heat set inserts, M3, OD 5mm, length 4 mm           | 100       | online retail |
 | M3x10 screws       | M3x10 socket head screws, M3, length 10 mm                 | 12        | online retail |
-| M3x12 screws       | M3x12 socket head screws, M3, length 12 mm                 | 8         | online retail |
+| M3x12 screws       | M3x12 socket head screws, M3, length 12 mm                 | 22        | online retail |
 | M3x8 screws        | M3x8 socket head screws, M3, length 8 mm                   | 50        | online retail |
 | Micro HDMI cable   | Any micro HDMI cable that works with your monitor          | 1         | online retail [[1](https://www.raspberrypi.com/products/micro-hdmi-to-standard-hdmi-a-cable/)] |
 | MicroSD card       | microSDXC card, U3, V30, A2                                | 1         | online retail |
