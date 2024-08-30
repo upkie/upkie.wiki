@@ -7,7 +7,7 @@ The prerequisites for this stage are:
 - horns (4×) from [[2) 3D printing]]
 - knees (2×) from [[2) 3D printing]]
 - M3x8 screws (50×) from the [[Bill of materials]]
-- M3x12 screws (14×) from the [[Bill of materials]]
+- M3x10 screws (12×) from the [[Bill of materials]]
 - moteus developer kits (2×) configured in [[4) Electronics testing]]
 - pi3hat tested in [[4) Electronics testing]]
 - Power cables (6×) from [[Cables]]
@@ -130,15 +130,16 @@ Follow these steps for each ankle:
     - Use some removeable tape to bind the connectors and the heatshrinked wrap, make a pointed "nose" to help insert the cables
 4. Connect the tibia's connectors to the motor of the wheel
 5. Screw the qdd100 hip motor to the main body
-    - Use seven M3x12 (or M3x10, but not M3x8) screws
-6. Attach the qdd100 hip motor to the horn (T-shaped) part
+6. Attach the qdd100 hip motor to its corresponding horn (T-shaped part)
+    - Use three M3x10 screws
     - Insert the femur with its cable inside the T part
     - Connect the connectors to the motor (let some slack so that the motor can turn)
-7. Attach the qdd100 knee motor to the horn (T-shaped) part
-    - Use the three small holes on the motor (not the three bigger ones)
-8. Attach the rounded horn to the other side of the motor
-9. Insert the tibia inside the rounded horn
-    - Screw the two parts together
+7. Attach the qdd100 knee motor to its corresponding horn
+    - Aim for the three smaller holes on the motor (not the three bigger ones)
+    - Use three M3x10 screws
+8. Attach the (larger, rounded) knee stator to the other side of the motor
+9. Insert the tibia inside the knee stator
+    - Use M3x8 screws to attach the two parts
     - Connect cables (data, then power) to the motor
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
