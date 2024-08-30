@@ -1,4 +1,4 @@
-## Write the OS to the microSD card
+## Prepare the microSD card
 
 - Install the [Raspberry Pi Imager](https://youtu.be/ntaXWS8Lk34) on your computer, for instance on Ubuntu: `sudo snap install rpi-imager`.
 - Launch it, select the *64-bit* **Legacy** (Debian "bullseye") Raspberry Pi OS image and write it to the microSD card.
