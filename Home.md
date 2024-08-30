@@ -19,4 +19,9 @@ In the process you will likely end up checking the following assembly-related pa
 
 - [[Bill of materials]]
 - [[Cables]]
-- [[Mods]]
+
+Additionally, there are a number of **[[Mods]]** to customize your Upkie:
+
+- [[Additional Wi-Fi adapter|Mods#additional-wi-fi-adapter]]
+- [[RTC clock|Mods#rtc-clock]]
+- [[Wi-Fi access point|Mods#wi-fi-access-point]]
