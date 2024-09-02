@@ -6,9 +6,13 @@ The prerequisites for this stage are:
 
 ## 3.1) Write the OS to the microSD card
 
-- Build the OS image file `raspios_upkie.img`:
-    - Go to `tools/raspios` in the repository
-    - Run `make`
+- Go to `tools/raspios` in the repository and build the OS image file `raspios_upkie.img`:
+
+```console
+user@host:upkie$ cd tools/raspios
+user@host:upkie/tools/raspios$ make
+```
+
 - Write the image to the microSD card using any tool of your liking (for instance `dd`)
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
