@@ -1,5 +1,3 @@
-## Hardware documentation
-
 This wiki hosts instructions to build and customize an **Upkie** wheeled biped. The complete process looks like this:
 
 <div align="center">
