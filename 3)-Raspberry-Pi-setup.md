@@ -13,7 +13,7 @@ user@host:upkie$ cd tools/raspios
 user@host:upkie/tools/raspios$ make
 ```
 
-- Write the image to the microSD card using any tool of your liking (for instance `dd`)
+- Write the image to the microSD card using a tool of your liking, for instance `gnome-disks` on Ubuntu (or `dd` if you master it)
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
