@@ -23,6 +23,14 @@ hook wpa_supplicant
 $ sudo wpa_supplicant -iwlan1 -D wext -c/etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
+For convenience, this last instruction is saved in the following script of the upkie repository:
+
+```console
+pi@raspberrypi:~$ ./tools/configure_wlan1
+```
+
+If you have configured the interface once, you can simply run that script later.
+
 # RTC clock
 
 Raspberry Pi don't have anyway to keep the datetime after power off, and usually rely on internet connection to set the datetime at each boot.
