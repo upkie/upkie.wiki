@@ -24,7 +24,7 @@ Online retail links, written between brackets like [[1](#optional-components), [
 | Micro HDMI cable   | Any micro HDMI cable that works with your monitor          | 1         | online retail [[1](https://www.raspberrypi.com/products/micro-hdmi-to-standard-hdmi-a-cable/)] |
 | MicroSD card       | microSDXC card, U3, V30, A2                                | 1         | online retail |
 | Pi3hat             | mjbots pi3hat, r4.4b+                                      | 1         | [mjbots](https://mjbots.com/products/mjbots-pi3hat-r4-4b) |
-| Power dist         | mjbots power dist, r4.3b+                                  | 1         | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-3b) |
+| Power dist         | mjbots power dist, r4.3b+                                  | 1         | [mjbots](https://mjbots.com/products/mjbots-power-dist-r4-5b) |
 | Qdd100             | mjbots qdd100 servo, beta 2+                               | 4         | [mjbots](https://mjbots.com/products/qdd100-beta-3) |
 | Raspi              | Raspberry Pi 4 Model B                                     | 1         | see [raspberrypi.com](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/#find-reseller) |
 | Raspi heat sink    | Aluminum Heatsink, for rpi 4b+                             | 1         | online retail |
