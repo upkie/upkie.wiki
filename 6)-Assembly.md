@@ -15,7 +15,6 @@ The prerequisites for this stage are:
 - qdd100's (4×) for knees and hips configured in [[4) Electronics testing]]
 - Raspberry Pi (1×) configured in [[3) Raspberry Pi setup]] and tested in [[4) Electronics testing]]
 - tibias (2×) from [[2) 3D printing]]
-- wheel hex couplers (2×) from the [[Bill of materials]]
 - wheel hubs (2×) from [[2) 3D printing]]
 - wheels (2×) from the [[Bill of materials]]
 
