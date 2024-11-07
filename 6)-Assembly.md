@@ -103,17 +103,8 @@ Follow these steps for each ankle:
     - Use M3x8 screws
 3. Screw the "ankle" 3D printed part to the devkit bracket
     - PCB should fit inside
-4. Insert the hub side of the wheel hex coupler on the top cylinder of the wheel hub
-    - May need to go through the plastic a bit to carve the thread
-    - If too much plastic inside the hole (3D printed) then need to use a smaller screwdriver to remove any blocking plastic
-    - Afterwards, use the screw to carve the thread, may need to put some force
-    - May need to unscrew/screw again to be sure the motor and the wheel hub are the closest possible (smallest gap possible, same for each screw so that motor and wheel hub are aligned)
-5. Insert the pin in the tiny hole to lock these two parts together
-6. Insert the wheel hub inside the wheel
-    - This part is tricky: carefully align the hexagonal shape of the coupler matches the hexagonal hole inside the wheel rims
-    - If both are aligned, it clicks and the wheel hub is entirely inside the tyre
-    - Otherwise the hub will protrude a bit on the other side: it this happens, remove the wheel hub by pushing gently (or carefully hammering) from the other side
-7. Use the 17 mm hex wrench to screw the last bit of the wheel hex coupler, locking the wheel to the wheel hub
+4. Dismount the tire from the RC wheel, mount it on the wheel
+    - The external lips of the wheel should hold the tire in place
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
