@@ -65,7 +65,7 @@ If everything went right, red LEDs should turn on on both the pi3hat and power d
 
 ## 4.4) Configure each servo
 
-Use `tview` and the [moteus dev kit setup](https://www.youtube.com/watch?v=HHCBohdrCH8) to configure the identifiers (`id.id`) of each servo. To configure one servo:
+Use `tview` and the [moteus dev kit setup](https://www.youtube.com/watch?v=6prAv9hbmeM) to configure the identifiers (`id.id`) of each servo. To configure one servo:
 
 1. Connect it to your computer via USB
 2. Go to the configuration tab
@@ -94,7 +94,7 @@ Configure your qdd100 and mj25208 actuators as follows:
 3. Power on the system and log into the Raspberry Pi: `ssh pi@upkie`
 4. Run `sudo moteus_tool -t 1 -c`
 5. Test the comms with a `conf enumerate` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
-6. Test the servo with `d stop` and `d pos` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+6. Test the servo with `d stop` and `d pos` commands ([tutorial](https://www.youtube.com/watch?v=6prAv9hbmeM), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
@@ -128,7 +128,7 @@ Alternatively, you can buy a [JST PH3 CAN-FD Terminator](https://mjbots.com/prod
 4. Power on the system and log into the Raspberry Pi: `ssh pi@upkie`
 5. Run `sudo moteus_tool --pi3hat-cfg "1=1,2,3;2=4,5,6" -t X -c` for each servo ID `X`
 6. Test the comms with a `conf enumerate` command ([documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#conf-enumerate))
-7. Test the servo with `d stop` and `d pos` commands ([tutorial](https://www.youtube.com/watch?v=HHCBohdrCH8), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
+7. Test the servo with `d stop` and `d pos` commands ([tutorial](https://www.youtube.com/watch?v=6prAv9hbmeM), [documentation](https://github.com/mjbots/moteus/blob/main/docs/reference.md#d-stop))
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
