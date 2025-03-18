@@ -145,7 +145,7 @@ Follow these steps for each ankle:
 
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
-## 6.9) Zero the servos
+## 6.9) Calibrate the servos
 
 In this step, we run the "hard" calibration routine which sets the absolute zero position for all actuators. For Upkie, the zero configuration corresponds to having both legs straight:
 
@@ -159,7 +159,7 @@ pi@upkie:~$ cd upkie/tools
 pi@upkie:upkie$ sudo ./hard_rezero
 ```
 
-Once "hard" zeroing has been performed, we don't need to run it every time the robot is powered up. Rather, we will run a "soft" rezero via `sudo upkie_tool rezero`. The soft variant only requires the robot to be vaguely upright (precisely: hip and knee joints within 60 degrees of the true zero). This is because qdd100 actuators have a motor-side encoder behind behind 6x planetary gears.
+Once "hard" zeroing has been performed, we don't need to run it every time the robot is powered up. Rather, we will run a "soft" rezero via `upkie_tool rezero`. The soft variant only requires the robot to be vaguely upright (precisely: hip and knee joints within 60 degrees of the true zero). This is because qdd100 actuators have a motor-side encoder behind behind 6x planetary gears.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
@@ -169,11 +169,11 @@ Your Upkie is ready! Run the PID balancer to make sure everything is working fin
 
 1. In the `upkie` repository on your machine, run `make upload`
 2. Log into the Raspberry Pi: `ssh upkie`
-3. Run a "soft" rezero:
+3. Run a "soft" rezero using `upkie_tool`:
 
 ```console
 pi@upkie:~$ cd upkie
-pi@upkie:upkie$ sudo ./tools/upkie_tool rezero
+pi@upkie:upkie$ ./tools/upkie_tool rezero
 ```
 
 4. Run the pi3hat spine:
