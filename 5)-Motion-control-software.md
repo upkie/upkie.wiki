@@ -29,19 +29,19 @@ Check that the output lines are only `OK` or `AOK`.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
-## 5.3) Build the PID balancer
+## 5.3) Pack the MPC balancer
 
 In your local copy of `upkie`, build Raspberry Pi targets by:
 
 ```console
-$ make build
+$ make pack_pixi_env
 ```
 
 Running this for the first time requires an Internet connection.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
-## 5.4) Upload and run the PID balancer
+## 5.4) Upload the MPC balancer
 
 Connect to the robot's Wi-Fi network, then from the `upkie` directory run:
 
@@ -55,6 +55,12 @@ The `UPKIE_NAME` environment variable should contain the Raspberry Pi's hostname
 
 ```sh
 export UPKIE_NAME=your_robot_hostname
+```
+
+Finally, connect via SSH to the robot and unpack the uploaded environment:
+
+```console
+pi@upkie:~$ make unpack_pixi_env
 ```
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
@@ -78,16 +84,16 @@ Connect via SSH to the robot and start the pi3hat spine:
 pi@upkie:~$ pi3hat_spine
 ```
 
-The spine is a fast program in charge of two-way communications between your agent's code (for us it will be the PID balancer here) and the robot's actuators.
+The spine is a fast program in charge of two-way communications between your agent's code (for us it will be the MPC balancer here) and the robot's actuators.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
-## 5.7) Run the PID balancer
+## 5.7) Run the MPC balancer
 
-Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the PID balancer:
+Take the Raspberry Pi in your hand (only touching the sides of the board) and put it upside-down (as it will be when the assembled robot stands upright). In a separate shell on the robot, run the MPC balancer:
 
 ```console
-pi@upkie:upkie$ make run_pid_balancer
+pi@upkie:upkie$ make run_mpc_balancer
 ```
 
 Rotate the Raspberry Pi in your hands: the qdd100 servos should stay still while the two mj5208 servos turn in opposite directions.
