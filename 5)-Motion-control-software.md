@@ -37,7 +37,8 @@ In your local copy of `upkie`, build Raspberry Pi targets by:
 $ make pack_pixi_env
 ```
 
-Running this for the first time requires an Internet connection.
+Running this requires the `pixi` package manager, available [here](https://pixi.sh/latest/installation/). 
+Downloading the dependencies also requires an Internet connection on first use.
 
 <sub>Ask questions about this step in [Software discussions](https://github.com/upkie/upkie/discussions/categories/software).</sub>
 
