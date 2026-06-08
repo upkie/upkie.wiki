@@ -1,1 +1,0 @@
-Moved to the [Tips And Tricks](https://github.com/orgs/upkie/discussions/categories/tips-and-tricks) section of the discussion forum.
