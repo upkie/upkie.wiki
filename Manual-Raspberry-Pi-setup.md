@@ -65,10 +65,10 @@ upkie_tool update
 
 Following step 1.4) from [[1) Getting started]], you should already have cloned the main `upkie` repository.
 
-1. Go to the `tools/setup` directory in your local copy of the repository
-2. Copy the following script to your raspi: `scp configure_cpu_isolation.py pi@192.168.XXX.YYY:~`
+1. Go to the `tools/` directory in your local copy of the repository
+2. Copy the following script to your raspi: `scp configure_cpu_isolation pi@192.168.XXX.YYY:~`
 3. Run the script on the raspi:
 
 ```console
-pi@raspberrypi:~$ python configure_cpu_isolation.py
+pi@raspberrypi:~$ ./configure_cpu_isolation
 ```

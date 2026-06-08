@@ -21,8 +21,8 @@ In the following instructions, we will run everything from this directory.
 Go to the tools directory on the robot and run the servo configuration script:
 
 ```console
-pi@upkie:~$ cd tools/setup
-pi@upkie:tools$ python configure_servos.py
+pi@upkie:~$ cd tools
+pi@upkie:tools$ ./configure_servos
 ```
 
 Check that the output lines are only `OK` or `AOK`.
